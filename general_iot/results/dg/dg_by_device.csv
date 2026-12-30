@@ -1,0 +1,30 @@
+protocol,category,tested_on,product,rf,erm,randomize,mixup,mixstyle,groupdro,vrex
+new model,camera,Deakin,Netatmo camera,0.63,0.55,0.54,0.55,0.72,0.56,0.56
+new model,camera,Deakin,Samsung Pan/Tilt,0.92,1.0,0.98,1.0,1.0,1.0,1.0
+new model,camera,Deakin,TP-Link Tapo,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+new model,camera,UNSW,Dropcam,0.0,0.2,0.03,0.37,0.0,0.2,0.21
+new model,camera,UNSW,Insteon camera,1.0,0.94,0.47,0.98,1.0,1.0,0.69
+new model,camera,UNSW,Netatmo camera,0.87,0.47,0.41,0.57,0.48,0.53,0.47
+new model,camera,UNSW,Samsung SmartCam,0.04,0.85,0.79,0.85,0.86,0.86,0.82
+new model,camera,UNSW,TP-Link camera,0.01,0.07,0.39,0.06,0.06,0.08,0.07
+new model,plug,Deakin,Topersun plug,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+new model,plug,UNSW,Belkin Wemo switch,0.0,0.0,0.0,0.01,0.02,0.03,0.0
+new model,plug,UNSW,TP-Link plug,0.15,0.01,0.78,0.0,0.02,0.37,0.01
+new model,plug,UNSW,iHome plug,0.0,0.0,0.83,0.0,0.0,0.0,0.0
+new model,speaker,Deakin,Echo Show,0.0,0.01,0.0,0.0,0.01,0.0,0.0
+new model,speaker,UNSW,Amazon Echo,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+new model,speaker,UNSW,Triby speaker,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"new model, new network",camera,Deakin,Netatmo camera,1.0,0.95,0.9,0.99,0.94,0.96,0.69
+"new model, new network",camera,Deakin,Samsung Pan/Tilt,1.0,1.0,1.0,1.0,1.0,1.0,0.76
+"new model, new network",camera,Deakin,TP-Link Tapo,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"new model, new network",camera,UNSW,Dropcam,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"new model, new network",camera,UNSW,Insteon camera,0.45,0.45,0.44,0.53,0.52,0.46,0.43
+"new model, new network",camera,UNSW,Netatmo camera,0.88,0.0,0.0,0.1,0.01,0.0,0.01
+"new model, new network",camera,UNSW,Samsung SmartCam,0.84,0.8,0.82,0.79,0.79,0.8,0.74
+"new model, new network",camera,UNSW,TP-Link camera,0.02,0.45,0.14,0.68,0.57,0.39,0.46
+"new model, new network",plug,Deakin,Topersun plug,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"new model, new network",plug,UNSW,Belkin Wemo switch,0.0,0.0,0.08,0.0,0.0,0.0,0.0
+"new model, new network",plug,UNSW,TP-Link plug,0.0,0.0,0.07,0.0,0.0,0.0,0.0
+"new model, new network",plug,UNSW,iHome plug,0.01,0.0,0.47,0.0,0.0,0.0,0.0
+"new model, new network",speaker,Deakin,Echo Show,0.0,0.02,0.0,0.02,0.0,0.02,0.02
+"new model, new network",speaker,UNSW,Triby speaker,0.01,0.01,0.01,0.0,0.0,0.01,0.01

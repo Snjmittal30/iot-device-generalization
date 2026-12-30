@@ -1,0 +1,151 @@
+1. HOW BIG IS THE SHIFT? mean KS distance over 32 flow features (0 same, 1 no overlap), and service-mix distance
+                                              mean_ks             service_distance            
+                                                 mean   min   max             mean   min   max
+comparison                                                                                    
+same device, other days (Deakin)                 0.17  0.09  0.37             0.10  0.00  0.19
+same device, other days (UNSW)                   0.07  0.02  0.14             0.07  0.00  0.29
+two units of one model, same network and days    0.14  0.07  0.24             0.16  0.03  0.35
+same product, other network                      0.45  0.32  0.67             0.60  0.43  0.70
+same brand, other network                        0.40  0.35  0.52             0.72  0.43  1.00
+same type only, other network                    0.59  0.56  0.62             0.86  0.78  0.94
+different types, same network (UNSW)             0.38  0.18  0.57             0.71  0.21  1.00
+different types, same network (Deakin)           0.49  0.28  0.83             0.79  0.31  1.00
+different types, other network                   0.47  0.27  0.80             0.83  0.43  1.00
+
+closest UNSW type for each Deakin type
+                 deakin            closest_unsw  rank_of_true_match  ks_true  ks_closest
+Netatmo weather station Netatmo weather station                   1     0.67        0.67
+         Netatmo camera Netatmo weather station                   2     0.32        0.31
+         Pix-Star frame          Samsung camera                   2     0.37        0.34
+            Amazon Echo          Samsung camera                   3     0.35        0.30
+        SmartThings hub          Samsung camera                   5     0.37        0.27
+             HP printer         SmartThings hub                   6     0.52        0.44
+         Samsung camera          Samsung camera                   1     0.39        0.39
+         TP-Link camera             Amazon Echo                   7     0.37        0.28
+             Smart plug Netatmo weather station                   7     0.56        0.31
+          Motion sensor Netatmo weather station                   8     0.62        0.36
+
+2. SERVICE MIX, % of flows
+svc                             DHCP  DNS  HTTP  HTTPS  NTP  discovery  internet TCP app  internet UDP app  local TCP app  local UDP app  multicast control  other  ping/ICMP
+type                    ds                                                                                                                                                   
+Amazon Echo             Deakin     0   17     9     25    0          3                 0                 0             31              0                  0      0         14
+                        UNSW       0   25    21      7   23          0                 0                 2              0              0                  0      0         21
+HP printer              Deakin     0    1     0      0    0          2                 0                96              0              0                  0      0          1
+                        UNSW       0    0     0      0    0          0                 1                 0              3              0                 94      0          0
+Motion sensor           Deakin     0    3     0     35    0          0                32                 0              0             29                  0      0          1
+                        UNSW       0    1     0      0    0          9                 5                 0             63              0                 23      0          1
+Netatmo camera          Deakin     0    2     0      3    8         37                 0                 4              0              0                 40      0          4
+                        UNSW       0    2     0     13    4          0                 0                 2              0              0                 58      0         20
+Netatmo weather station Deakin    10    0     0      0    0          0                90                 0              0              0                  0      0          0
+                        UNSW      42   20     0      0    0          0                20                 0              0              0                  0      0         17
+Pix-Star frame          Deakin     2    3     1     26    0         65                 0                 0              0              0                  0      0          3
+                        UNSW       0   44     0      9    0         20                 0                 0              0              0                 27      0          0
+Samsung camera          Deakin     2    5     1      0    4         46                21                 0              7             14                  0      0          0
+                        UNSW       0   17     9      0    0          1                 8                 0             19             15                 30      0          0
+Smart plug              Deakin     2   33     0     21    0          0                28                 0              0             16                  0      0          0
+                        UNSW       0    1     0      0    0          0                 9                 0             51             10                 27      0          1
+SmartThings hub         Deakin     0   56     0     26    0          0                 0                 0              0              0                  0      0         18
+                        UNSW       1   43     0     14   42          0                 0                 0              0              0                  0      0          0
+TP-Link camera          Deakin     1    0     0     30   69          0                 0                 0              0              0                  0      0          0
+                        UNSW       0    7     6      0    0          0                 4                26              0              0                 51      0          5
+
+3. SHIFT LEFT AFTER MATCHING THE SERVICE MIX
+                   type  raw  unsw_flows_in_common  deakin_flows_in_common  same_service_mix                                                                  services
+Netatmo weather station 0.67                  0.62                    1.00              0.63                                                    DHCP, internet TCP app
+         Netatmo camera 0.32                  1.00                    0.63              0.39     multicast control, ping/ICMP, HTTPS, NTP, DNS, internet UDP app, DHCP
+         Pix-Star frame 0.37                  0.73                    0.96              0.40                                               DNS, discovery, HTTPS, DHCP
+            Amazon Echo 0.35                  0.74                    0.68              0.45           DNS, HTTP, ping/ICMP, HTTPS, discovery, multicast control, DHCP
+        SmartThings hub 0.37                  0.58                    0.82              0.61                                                          DNS, HTTPS, DHCP
+             HP printer 0.52                  0.01                    0.03              0.36                     local UDP app, discovery, ping/ICMP, DNS, DHCP, HTTPS
+         Samsung camera 0.39                  0.61                    0.99              0.32 local TCP app, DNS, local UDP app, internet TCP app, discovery, NTP, DHCP
+         TP-Link camera 0.37                  0.00                    0.01              0.31                                                                      DHCP
+             Smart plug 0.56                  0.22                    1.00              0.54                         local UDP app, internet TCP app, DNS, HTTPS, DHCP
+          Motion sensor 0.62                  0.05                    0.61              0.60                                           internet TCP app, local UDP app
+per service, mean KS between the matching devices
+         service  pairs  mean_ks  packet size  volume  timing  TTL and TCP window  TCP flags and protocol
+           HTTPS      6     0.67         0.78    0.72    0.68                0.70                    0.42
+             DNS      7     0.38         0.59    0.58    0.53                0.09                    0.00
+             NTP      2     0.09         0.02    0.03    0.24                0.05                    0.00
+            DHCP      9     0.32         0.41    0.62    0.43                0.05                    0.00
+       discovery      4     0.29         0.31    0.28    0.62                0.05                    0.00
+internet TCP app      4     0.84         0.88    0.95    0.94                0.80                    0.51
+            HTTP      1     0.64         0.50    0.67    0.94                0.58                    0.30
+
+4. MEDIANS ON THE SAME SERVICE
+                                                 pkts_up  pkts_down  bytes_up  bytes_down  len_down_max  len_up_max  duration  iat_mean    rtt  ttl_up  ttl_down  win_up_first  win_down_first      n
+svc              type                    ds                                                                                                                                                          
+DNS              Amazon Echo             Deakin      1.0        1.0      69.0       162.0         162.0        69.0     0.016     0.016    NaN    64.0      64.0           0.0             0.0  12069
+                                         UNSW        2.0        2.0     122.0       166.0          89.0        61.0     0.002     0.001    NaN    64.0      56.0           0.0             0.0   8481
+                 HP printer              Deakin      1.0        0.0      82.0         0.0           0.0        82.0     0.000     0.000    NaN    64.0       0.0           0.0             0.0    925
+                                         UNSW        1.0        1.0      64.0       141.0         141.0        63.5     0.207     0.207    NaN    64.0      64.0           0.0             0.0     60
+                 Netatmo camera          Deakin      1.0        1.0      64.0       106.0         106.0        64.0     0.016     0.016    NaN    64.0      64.0           0.0             0.0    208
+                                         UNSW        1.0        1.0      64.0       254.0         254.0        64.0     0.315     0.315    NaN    64.0      64.0           0.0             0.0    452
+                 Pix-Star frame          Deakin      1.0        1.0      67.0       137.0         137.0        67.0     0.016     0.016    NaN    64.0      64.0           0.0             0.0     45
+                                         UNSW        1.0        1.0      64.0        68.0          68.0        64.0     0.000     0.000    NaN    64.0      64.0           0.0             0.0   2349
+                 Samsung camera          Deakin      1.0        1.0      58.0       122.0         122.0        58.0     0.016     0.016    NaN    64.0      64.0           0.0             0.0     88
+                                         UNSW        1.0        1.0      70.0       395.0         262.0        69.0     0.004     0.002    NaN    64.0      64.0           0.0             0.0   9231
+                 Smart plug              Deakin      2.0        1.0     118.0       107.0         107.0        59.0     0.028     0.020    NaN   255.0      64.0           0.0             0.0   1588
+                                         UNSW        2.0        2.0     135.0       531.0         429.0        75.0     0.010     0.005    NaN    64.0      64.0           0.0             0.0    700
+                 SmartThings hub         Deakin      1.0        1.0      94.0        74.0          74.0        74.0     0.001     0.001    NaN    64.0      64.0           0.0             0.0   9975
+                                         UNSW        1.0        1.0      58.0       524.0         524.0        58.0     0.004     0.004    NaN   100.0      64.0           0.0             0.0   1194
+HTTPS            Amazon Echo             Deakin     11.0       11.0    1457.0      2948.0        1400.0       544.0     0.363     0.015  0.017    64.0     243.0       65535.0          8190.0  17417
+                                         UNSW       14.0       11.0    3539.0      3684.0         243.0       557.0     3.454     0.569  0.210    64.0     208.0        4380.0          8190.0   2290
+                 HP printer              Deakin     16.0       12.0    5746.0      5081.0        1420.0      1420.0     1.223     0.046  0.212    64.0     231.0       29200.0         26847.0     33
+                                         UNSW       17.0       14.0    1749.0      5060.0        1500.0       638.0     1.498     0.050  0.196    64.0     236.0        8688.0          4380.0     25
+                 Netatmo camera          Deakin     12.0       11.0    1365.0      6982.0        1420.0       343.0     1.496     0.067  0.274    64.0      33.0       14560.0         65160.0    316
+                                         UNSW       12.0       11.0    1361.0      4826.0        1496.0       343.0     1.802     0.099  0.306    64.0      45.0       14560.0         28960.0   2658
+                 Pix-Star frame          Deakin     60.0       30.0    4050.0      2490.0          83.0        83.0  1742.038    19.573  0.261    64.0      49.0         405.0           346.0    385
+                                         UNSW       14.0       13.0    1569.0      5495.0        1500.0       394.0    68.717     2.757  0.306    64.0      49.0       14600.0         14480.0    470
+                 Smart plug              Deakin     10.0       11.0    1212.0      1161.0         445.0       397.0     2.173     0.108  0.282   255.0     238.0        4380.0         65535.0   1036
+                                         UNSW       60.0       48.0    4470.0      4437.0         109.0       109.0  1740.173    15.415  0.207   255.0      33.0       13586.0         29480.0    249
+                 SmartThings hub         Deakin     10.0       12.0    1248.0      6784.0        1420.0       569.0     0.834     0.039  0.002    64.0     245.0       64240.0         65535.0   4674
+                                         UNSW      241.0      235.0   13050.0     12545.0         109.0       125.0  1791.446     3.773  0.205   100.0      32.0        3072.0         19832.0    385
+NTP              Netatmo camera          Deakin      1.0        1.0      76.0        76.0          76.0        76.0     0.014     0.014    NaN    64.0      53.0           0.0             0.0    693
+                                         UNSW        1.0        1.0      76.0        76.0          76.0        76.0     0.015     0.015    NaN    64.0      52.0           0.0             0.0    811
+                 Samsung camera          Deakin      1.0        1.0      76.0        76.0          76.0        76.0     0.014     0.014    NaN    64.0      53.0           0.0             0.0     65
+                                         UNSW        1.0        1.0      76.0        76.0          76.0        76.0     0.051     0.051    NaN    64.0      51.0           0.0             0.0     38
+internet TCP app Motion sensor           Deakin     10.0       11.0    1045.0      1121.0         386.0       205.0     2.479     0.131  0.281   255.0     237.0        4380.0          4096.0     60
+                                         UNSW        2.0        1.0     252.0       132.0         132.0       200.0     0.217     0.108  0.212    64.0      32.0        2920.0           501.0   2764
+                 Netatmo weather station Deakin     81.0       84.0    4388.0      3894.0          66.0       210.0  1776.168    10.775    NaN   255.0      31.5        2490.0         65535.0    384
+                                         UNSW       10.0       10.0     835.0       492.0          64.0       301.0    14.633     0.770  0.307   255.0      45.0        3000.0         29200.0    953
+                 Samsung camera          Deakin     60.0       30.0    5970.0      5190.0         173.0       147.0  1741.790    19.571  0.170    64.0     232.0        1321.0           135.0    386
+                                         UNSW        4.0        3.0     216.0       164.0          60.0        60.0    10.483     1.747  0.137    64.0      43.0        5840.0         42408.0   4496
+                 Smart plug              Deakin     37.5       31.0    3271.0      3270.0         188.0       269.0   764.437    10.093  0.284   255.0     237.0        4380.0          4096.0   1384
+                                         UNSW        2.0        1.0     252.0       132.0         132.0       200.0     0.218     0.109  0.216    64.0      32.0        2920.0           289.0   4870
+largest incoming internet TCP packet per device
+ds
+Deakin    {1420.0: 11, 573.0: 2, 896.0: 2, 128.0: 1, 514...
+UNSW      {1500.0: 13, 986.0: 1, 770.0: 1, 719.0: 1, 149...
+incoming TTL > 128 share {'Deakin': 0.84, 'UNSW': 0.04}  DNS answered by local resolver {'Deakin': 1.0, 'UNSW': 0.79}
+
+5. MODEL TEST: device type from single flows, macro F1 (10 types, chance about 0.10)
+direction                                           UNSW  Deakin  UNSW -> Deakin  Deakin -> UNSW
+test                                                                                            
+within network, later days                          0.81    0.94             NaN             NaN
+across networks                                      NaN     NaN            0.24            0.16
+repair only packet size                              NaN     NaN            0.29            0.32
+repair all except packet size                        NaN     NaN            0.72            0.92
+repair only volume                                   NaN     NaN            0.25            0.22
+repair all except volume                             NaN     NaN            0.76            0.93
+repair only timing                                   NaN     NaN            0.22            0.16
+repair all except timing                             NaN     NaN            0.76            0.91
+repair only TTL and TCP window                       NaN     NaN            0.36            0.22
+repair all except TTL and TCP window                 NaN     NaN            0.74            0.87
+repair only TCP flags and protocol                   NaN     NaN            0.24            0.15
+repair all except TCP flags and protocol             NaN     NaN            0.82            0.99
+only HTTPS flows (6 types)                           NaN     NaN            0.34            0.44
+only DNS flows (7 types)                             NaN     NaN            0.06            0.12
+training flows resampled to the target service mix   NaN     NaN            0.29            0.20
+
+6. CAN A MODEL TELL THE NETWORK from a flow of the matching device? AUC (0.5 = no), and top features. Control: tell early from late days of one network
+                   type  auc_network  auc_days_unsw  auc_days_deakin                          top features
+Netatmo weather station          1.0           0.69             1.00     duration, win_down_max, psh_count
+         Netatmo camera          1.0           0.52             0.90          byte_rate, iat_max, pkt_rate
+         Pix-Star frame          1.0           0.71             0.80      iat_min, len_up_std, iat_up_mean
+            Amazon Echo          1.0           0.51             0.67 ttl_down, len_down_max, len_down_mean
+        SmartThings hub          1.0           0.64              NaN             ttl_up, bytes_up, iat_min
+             HP printer          1.0           0.54             1.00   ttl_down, len_up_max, len_down_mean
+         Samsung camera          1.0           0.65             0.94            pkts_up, bytes_up, iat_max
+         TP-Link camera          1.0           0.66             0.83     len_up_max, len_up_mean, bytes_up
+             Smart plug          1.0           0.57             0.86        ttl_up, ttl_down, payload_down
+          Motion sensor          1.0           0.59             0.84            ttl_up, duration, pkt_rate

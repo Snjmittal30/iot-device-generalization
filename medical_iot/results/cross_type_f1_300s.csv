@@ -1,0 +1,81 @@
+features,split,f1
+all,"ICU, other bed",0.9206674018127718
+all,"CIC, later half",1.0
+all,ICU -> CIC,0.1124469850405852
+all,CIC -> ICU,0.1
+timing and counts,"ICU, other bed",0.537753648856595
+timing and counts,"CIC, later half",0.822478198695165
+timing and counts,ICU -> CIC,0.058795411089866155
+timing and counts,CIC -> ICU,0.098828125
+packet size,"ICU, other bed",0.8200644270593649
+packet size,"CIC, later half",1.0
+packet size,ICU -> CIC,0.13328895921732722
+packet size,CIC -> ICU,0.1125
+value size only (topic name removed),"ICU, other bed",0.23507379248658317
+value size only (topic name removed),"CIC, later half",0.632176996039423
+value size only (topic name removed),ICU -> CIC,0.0935718549688768
+value size only (topic name removed),CIC -> ICU,0.11356968215158925
+all,"ICU, other bed",0.9169222059725433
+all,"CIC, later half",1.0
+all,ICU -> CIC,0.1
+all,CIC -> ICU,0.1
+timing and counts,"ICU, other bed",0.5551217981575673
+timing and counts,"CIC, later half",0.8259056874137687
+timing and counts,ICU -> CIC,0.05392156862745098
+timing and counts,CIC -> ICU,0.05
+packet size,"ICU, other bed",0.8200644270593649
+packet size,"CIC, later half",1.0
+packet size,ICU -> CIC,0.041666666666666664
+packet size,CIC -> ICU,0.13452216066481995
+value size only (topic name removed),"ICU, other bed",0.23507379248658317
+value size only (topic name removed),"CIC, later half",0.632176996039423
+value size only (topic name removed),ICU -> CIC,0.1054005400540054
+value size only (topic name removed),CIC -> ICU,0.11356968215158925
+all,"ICU, other bed",0.9177965696781634
+all,"CIC, later half",1.0
+all,ICU -> CIC,0.1
+all,CIC -> ICU,0.1
+timing and counts,"ICU, other bed",0.5487606543875055
+timing and counts,"CIC, later half",0.8189635056638767
+timing and counts,ICU -> CIC,0.05988593155893536
+timing and counts,CIC -> ICU,0.05
+packet size,"ICU, other bed",0.8200644270593649
+packet size,"CIC, later half",1.0
+packet size,ICU -> CIC,0.11288918302076228
+packet size,CIC -> ICU,0.2375
+value size only (topic name removed),"ICU, other bed",0.23507379248658317
+value size only (topic name removed),"CIC, later half",0.632176996039423
+value size only (topic name removed),ICU -> CIC,0.0927107112244955
+value size only (topic name removed),CIC -> ICU,0.11356968215158925
+all,"ICU, other bed",0.9132080030422149
+all,"CIC, later half",1.0
+all,ICU -> CIC,0.10002501250625312
+all,CIC -> ICU,0.1
+timing and counts,"ICU, other bed",0.5434651576820053
+timing and counts,"CIC, later half",0.8202354173322733
+timing and counts,ICU -> CIC,0.06060606060606061
+timing and counts,CIC -> ICU,0.098828125
+packet size,"ICU, other bed",0.8200644270593649
+packet size,"CIC, later half",1.0
+packet size,ICU -> CIC,0.13384312944352725
+packet size,CIC -> ICU,0.1125
+value size only (topic name removed),"ICU, other bed",0.23507379248658317
+value size only (topic name removed),"CIC, later half",0.632176996039423
+value size only (topic name removed),ICU -> CIC,0.09244964358839769
+value size only (topic name removed),CIC -> ICU,0.11356968215158925
+all,"ICU, other bed",0.9335286299428792
+all,"CIC, later half",1.0
+all,ICU -> CIC,0.10000010000010001
+all,CIC -> ICU,0.1
+timing and counts,"ICU, other bed",0.5401363200137359
+timing and counts,"CIC, later half",0.8198390339139582
+timing and counts,ICU -> CIC,0.055825242718446605
+timing and counts,CIC -> ICU,0.05
+packet size,"ICU, other bed",0.8200644270593649
+packet size,"CIC, later half",1.0
+packet size,ICU -> CIC,0.042290108063175395
+packet size,CIC -> ICU,0.2375
+value size only (topic name removed),"ICU, other bed",0.23507379248658317
+value size only (topic name removed),"CIC, later half",0.632176996039423
+value size only (topic name removed),ICU -> CIC,0.10545801018096532
+value size only (topic name removed),CIC -> ICU,0.11356968215158925

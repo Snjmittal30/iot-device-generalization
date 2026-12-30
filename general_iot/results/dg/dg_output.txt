@@ -1,0 +1,77 @@
+      selection               protocol    method  balanced_recall  gain_vs_erm  ci_low  ci_high  devices  better  worse  above_half
+held-out models              new model        rf            0.157       -0.014  -0.114    0.051       15       4      4           4
+held-out models              new model       erm            0.171        0.000   0.000    0.000       15       0      0           4
+held-out models              new model randomize            0.284        0.113  -0.028    0.254       15       3      4           5
+held-out models              new model     mixup            0.184        0.013   0.000    0.028       15       2      0           5
+held-out models              new model  mixstyle            0.176        0.005  -0.020    0.022       15       2      1           4
+held-out models              new model  groupdro            0.209        0.038   0.003    0.097       15       3      0           5
+held-out models              new model      vrex            0.160       -0.011  -0.036    0.001       15       0      1           4
+held-out models new model, new network        rf            0.176        0.020  -0.060    0.090       14       2      1           4
+held-out models new model, new network       erm            0.156        0.000   0.000    0.000       14       0      0           3
+held-out models new model, new network randomize            0.190        0.034  -0.020    0.105       14       3      1           3
+held-out models new model, new network     mixup            0.174        0.018   0.002    0.036       14       3      0           5
+held-out models new model, new network  mixstyle            0.160        0.004  -0.004    0.017       14       2      0           5
+held-out models new model, new network  groupdro            0.155       -0.001  -0.007    0.001       14       0      1           3
+held-out models new model, new network      vrex            0.133       -0.023  -0.044   -0.002       14       0      3           3
+     later days              new model        rf            0.158       -0.015  -0.099    0.047       15       3      3           4
+     later days              new model       erm            0.172        0.000   0.000    0.000       15       0      0           4
+     later days              new model randomize            0.301        0.128  -0.016    0.267       15       4      1           6
+     later days              new model     mixup            0.186        0.014  -0.000    0.038       15       1      0           5
+     later days              new model  mixstyle            0.176        0.004  -0.024    0.024       15       1      1           5
+     later days              new model  groupdro            0.178        0.006  -0.001    0.014       15       1      0           4
+     later days              new model      vrex            0.163       -0.009  -0.028    0.001       15       0      1           4
+     later days new model, new network        rf            0.176        0.018  -0.070    0.093       14       2      1           4
+     later days new model, new network       erm            0.158        0.000   0.000    0.000       14       0      0           4
+     later days new model, new network randomize            0.185        0.027  -0.000    0.065       14       2      0           4
+     later days new model, new network     mixup            0.167        0.009   0.001    0.019       14       2      0           5
+     later days new model, new network  mixstyle            0.167        0.009   0.001    0.019       14       2      0           5
+     later days new model, new network  groupdro            0.162        0.004   0.000    0.012       14       1      0           4
+     later days new model, new network      vrex            0.158        0.001  -0.006    0.008       14       1      0           4
+method                                                          rf   erm  randomize  mixup  mixstyle  groupdro  vrex
+protocol               category tested_on product                                                                   
+new model              camera   Deakin    Netatmo camera      0.63  0.55       0.54   0.55      0.72      0.56  0.56
+                                          Samsung Pan/Tilt    0.92  1.00       0.98   1.00      1.00      1.00  1.00
+                                          TP-Link Tapo        0.00  0.00       0.00   0.00      0.00      0.00  0.00
+                                UNSW      Dropcam             0.00  0.20       0.03   0.37      0.00      0.20  0.21
+                                          Insteon camera      1.00  0.94       0.47   0.98      1.00      1.00  0.69
+                                          Netatmo camera      0.87  0.47       0.41   0.57      0.48      0.53  0.47
+                                          Samsung SmartCam    0.04  0.85       0.79   0.85      0.86      0.86  0.82
+                                          TP-Link camera      0.01  0.07       0.39   0.06      0.06      0.08  0.07
+                       plug     Deakin    Topersun plug       0.00  0.00       0.00   0.00      0.00      0.00  0.00
+                                UNSW      Belkin Wemo switch  0.00  0.00       0.00   0.01      0.02      0.03  0.00
+                                          TP-Link plug        0.15  0.01       0.78   0.00      0.02      0.37  0.01
+                                          iHome plug          0.00  0.00       0.83   0.00      0.00      0.00  0.00
+                       speaker  Deakin    Echo Show           0.00  0.01       0.00   0.00      0.01      0.00  0.00
+                                UNSW      Amazon Echo         0.00  0.00       0.00   0.00      0.00      0.00  0.00
+                                          Triby speaker       0.00  0.00       0.00   0.00      0.00      0.00  0.00
+new model, new network camera   Deakin    Netatmo camera      1.00  0.95       0.90   0.99      0.94      0.96  0.69
+                                          Samsung Pan/Tilt    1.00  1.00       1.00   1.00      1.00      1.00  0.76
+                                          TP-Link Tapo        0.00  0.00       0.00   0.00      0.00      0.00  0.00
+                                UNSW      Dropcam             0.00  0.00       0.00   0.00      0.00      0.00  0.00
+                                          Insteon camera      0.45  0.45       0.44   0.53      0.52      0.46  0.43
+                                          Netatmo camera      0.88  0.00       0.00   0.10      0.01      0.00  0.01
+                                          Samsung SmartCam    0.84  0.80       0.82   0.79      0.79      0.80  0.74
+                                          TP-Link camera      0.02  0.45       0.14   0.68      0.57      0.39  0.46
+                       plug     Deakin    Topersun plug       0.00  0.00       0.00   0.00      0.00      0.00  0.00
+                                UNSW      Belkin Wemo switch  0.00  0.00       0.08   0.00      0.00      0.00  0.00
+                                          TP-Link plug        0.00  0.00       0.07   0.00      0.00      0.00  0.00
+                                          iHome plug          0.01  0.00       0.47   0.00      0.00      0.00  0.00
+                       speaker  Deakin    Echo Show           0.00  0.02       0.00   0.02      0.00      0.02  0.02
+                                UNSW      Triby speaker       0.01  0.01       0.01   0.00      0.00      0.01  0.01
+mean score on the validation devices
+ protocol                   new model  new model, new network
+method    selection                                         
+erm       held-out models       0.21                    0.52
+          later days            0.99                    1.00
+groupdro  held-out models       0.26                    0.54
+          later days            0.99                    1.00
+mixstyle  held-out models       0.23                    0.52
+          later days            0.99                    1.00
+mixup     held-out models       0.23                    0.55
+          later days            0.99                    1.00
+randomize held-out models       0.32                    0.50
+          later days            1.00                    1.00
+rf        held-out models       0.20                    0.32
+          later days            0.99                    1.00
+vrex      held-out models       0.24                    0.53
+          later days            0.99                    1.00

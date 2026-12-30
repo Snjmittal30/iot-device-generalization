@@ -1,0 +1,98 @@
+test,tested_on,device,fpr
+"later days, same devices",Deakin,Echo Show A,0.05439814814814815
+"later days, same devices",Deakin,HP Envy,0.03414351851851852
+"later days, same devices",Deakin,Netatmo indoor camera,0.00925925925925926
+"later days, same devices",Deakin,Netatmo weather,0.009259259259259259
+"later days, same devices",Deakin,Perfk motion A,0.1111111111111111
+"later days, same devices",Deakin,Perfk motion B,0.35897435897435903
+"later days, same devices",Deakin,Pix-Star frame,0.01273148148148148
+"later days, same devices",Deakin,Ring doorbell,0.018518518518518517
+"later days, same devices",Deakin,Samsung camera,0.0
+"later days, same devices",Deakin,Samsung monitor,0.9984567901234568
+"later days, same devices",Deakin,TP-Link Tapo camera,0.006944444444444445
+"later days, same devices",Deakin,Topersun plug A,0.0
+"later days, same devices",Deakin,Topersun plug B,0.0
+"later days, same devices",UNSW,Amazon Echo,0.0011574074074074073
+"later days, same devices",UNSW,Belkin Wemo motion,0.016203703703703703
+"later days, same devices",UNSW,Belkin Wemo switch,0.003472222222222222
+"later days, same devices",UNSW,Dropcam,0.001736111111111111
+"later days, same devices",UNSW,HP printer,0.07233796296296297
+"later days, same devices",UNSW,Insteon camera,0.012152777777777778
+"later days, same devices",UNSW,LiFX bulb,0.0
+"later days, same devices",UNSW,Nest Protect,0.0
+"later days, same devices",UNSW,Netatmo Welcome,0.020833333333333332
+"later days, same devices",UNSW,Netatmo weather,0.034722222222222224
+"later days, same devices",UNSW,Pix-Star frame,0.16153846153846155
+"later days, same devices",UNSW,Samsung SmartCam,0.08391203703703703
+"later days, same devices",UNSW,SmartThings hub,0.0
+"later days, same devices",UNSW,TP-Link camera,0.02672292545710267
+"later days, same devices",UNSW,TP-Link plug,0.034722222222222224
+"later days, same devices",UNSW,Triby speaker,0.01678240740740741
+"later days, same devices",UNSW,Withings Aura sleep,0.032407407407407406
+"later days, same devices",UNSW,Withings baby monitor,0.003472222222222222
+"later days, same devices",UNSW,Withings scale,0.0
+"later days, same devices",UNSW,iHome plug,0.04081632653061224
+"other network, shared types",Deakin,Aeotec hub,1.0
+"other network, shared types",Deakin,Echo Show A,0.9722222222222222
+"other network, shared types",Deakin,Echo Show B,0.7237654320987654
+"other network, shared types",Deakin,HP Envy,1.0
+"other network, shared types",Deakin,Netatmo indoor camera,0.9991319444444443
+"other network, shared types",Deakin,Netatmo weather,1.0
+"other network, shared types",Deakin,Perfk motion A,1.0
+"other network, shared types",Deakin,Perfk motion B,1.0
+"other network, shared types",Deakin,Pix-Star frame,0.3822337962962963
+"other network, shared types",Deakin,Samsung camera,0.9230324074074074
+"other network, shared types",Deakin,TP-Link Tapo camera,0.6712962962962963
+"other network, shared types",Deakin,Topersun plug A,1.0
+"other network, shared types",Deakin,Topersun plug B,1.0
+"other network, shared types",UNSW,Amazon Echo,0.7268518518518517
+"other network, shared types",UNSW,Belkin Wemo motion,0.9849537037037037
+"other network, shared types",UNSW,Belkin Wemo switch,1.0
+"other network, shared types",UNSW,HP printer,0.9988425925925926
+"other network, shared types",UNSW,Netatmo Welcome,0.7485532407407408
+"other network, shared types",UNSW,Netatmo weather,0.9470486111111112
+"other network, shared types",UNSW,Pix-Star frame,0.9963427377220481
+"other network, shared types",UNSW,Samsung SmartCam,0.5431134259259259
+"other network, shared types",UNSW,SmartThings hub,1.0
+"other network, shared types",UNSW,TP-Link camera,0.7486674866748667
+"other network, shared types",UNSW,TP-Link plug,0.251929012345679
+"other network, shared types",UNSW,iHome plug,0.06566604127579738
+"unseen device, same network",Deakin,Aeotec hub,0.6234567901234568
+"unseen device, same network",Deakin,Echo Show A,0.45515046296296297
+"unseen device, same network",Deakin,Echo Show B,0.009259259259259259
+"unseen device, same network",Deakin,Galaxy Watch,0.9747474747474748
+"unseen device, same network",Deakin,HP Envy,0.9927662037037037
+"unseen device, same network",Deakin,Netatmo indoor camera,0.9933449074074074
+"unseen device, same network",Deakin,Netatmo weather,0.9971064814814815
+"unseen device, same network",Deakin,Perfk motion A,0.041666666666666664
+"unseen device, same network",Deakin,Perfk motion B,0.17333333333333334
+"unseen device, same network",Deakin,Pix-Star frame,0.009837962962962963
+"unseen device, same network",Deakin,Ring doorbell,0.9962962962962963
+"unseen device, same network",Deakin,Samsung camera,1.0
+"unseen device, same network",Deakin,Samsung monitor,0.962121212121212
+"unseen device, same network",Deakin,TP-Link Tapo camera,0.6788194444444445
+"unseen device, same network",Deakin,Topersun plug A,0.0
+"unseen device, same network",Deakin,Topersun plug B,0.0005787037037037037
+"unseen device, same network",Deakin,Withings BP B,0.0
+"unseen device, same network",Deakin,Withings Body+ B,0.2222222222222222
+"unseen device, same network",UNSW,Amazon Echo,0.9985532407407408
+"unseen device, same network",UNSW,Belkin Wemo motion,0.9901620370370371
+"unseen device, same network",UNSW,Belkin Wemo switch,0.9997106481481483
+"unseen device, same network",UNSW,Blipcare BP,0.3333333333333333
+"unseen device, same network",UNSW,Dropcam,1.0
+"unseen device, same network",UNSW,HP printer,0.9872685185185185
+"unseen device, same network",UNSW,Insteon camera,1.0
+"unseen device, same network",UNSW,LiFX bulb,1.0
+"unseen device, same network",UNSW,Nest Protect,1.0
+"unseen device, same network",UNSW,Netatmo Welcome,0.9988425925925926
+"unseen device, same network",UNSW,Netatmo weather,1.0
+"unseen device, same network",UNSW,Pix-Star frame,1.0
+"unseen device, same network",UNSW,Samsung SmartCam,1.0
+"unseen device, same network",UNSW,SmartThings hub,1.0
+"unseen device, same network",UNSW,TP-Link camera,0.7068470684706846
+"unseen device, same network",UNSW,TP-Link plug,1.0
+"unseen device, same network",UNSW,Triby speaker,1.0
+"unseen device, same network",UNSW,Withings Aura sleep,0.9741512345679012
+"unseen device, same network",UNSW,Withings baby monitor,1.0
+"unseen device, same network",UNSW,Withings scale,1.0
+"unseen device, same network",UNSW,iHome plug,0.975609756097561

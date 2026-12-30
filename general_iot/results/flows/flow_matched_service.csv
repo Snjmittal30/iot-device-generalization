@@ -1,0 +1,11 @@
+type,raw,unsw_flows_in_common,deakin_flows_in_common,same_service_mix,services
+Netatmo weather station,0.67,0.62,1.0,0.63,"DHCP, internet TCP app"
+Netatmo camera,0.32,1.0,0.63,0.39,"multicast control, ping/ICMP, HTTPS, NTP, DNS, internet UDP app, DHCP"
+Pix-Star frame,0.37,0.73,0.96,0.4,"DNS, discovery, HTTPS, DHCP"
+Amazon Echo,0.35,0.74,0.68,0.45,"DNS, HTTP, ping/ICMP, HTTPS, discovery, multicast control, DHCP"
+SmartThings hub,0.37,0.58,0.82,0.61,"DNS, HTTPS, DHCP"
+HP printer,0.52,0.01,0.03,0.36,"local UDP app, discovery, ping/ICMP, DNS, DHCP, HTTPS"
+Samsung camera,0.39,0.61,0.99,0.32,"local TCP app, DNS, local UDP app, internet TCP app, discovery, NTP, DHCP"
+TP-Link camera,0.37,0.0,0.01,0.31,DHCP
+Smart plug,0.56,0.22,1.0,0.54,"local UDP app, internet TCP app, DNS, HTTPS, DHCP"
+Motion sensor,0.62,0.05,0.61,0.6,"internet TCP app, local UDP app"

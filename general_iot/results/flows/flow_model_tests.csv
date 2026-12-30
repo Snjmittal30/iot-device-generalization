@@ -1,0 +1,151 @@
+test,direction,f1
+"within network, later days",UNSW,0.8131181567749621
+"within network, later days",Deakin,0.9454339892754187
+across networks,UNSW -> Deakin,0.22404314677158416
+repair only packet size,UNSW -> Deakin,0.2872813735510039
+repair all except packet size,UNSW -> Deakin,0.7276610823749723
+repair only volume,UNSW -> Deakin,0.2543622089482103
+repair all except volume,UNSW -> Deakin,0.7376496729735543
+repair only timing,UNSW -> Deakin,0.21752207058317827
+repair all except timing,UNSW -> Deakin,0.7469886669138928
+repair only TTL and TCP window,UNSW -> Deakin,0.36215116561020577
+repair all except TTL and TCP window,UNSW -> Deakin,0.7530260291033989
+repair only TCP flags and protocol,UNSW -> Deakin,0.22152694882244414
+repair all except TCP flags and protocol,UNSW -> Deakin,0.8131167602347018
+only HTTPS flows (6 types),UNSW -> Deakin,0.34215857230168734
+only DNS flows (7 types),UNSW -> Deakin,0.05614686583618843
+training flows resampled to the target service mix,UNSW -> Deakin,0.2884931199242561
+across networks,Deakin -> UNSW,0.16451588587865731
+repair only packet size,Deakin -> UNSW,0.288641155645902
+repair all except packet size,Deakin -> UNSW,0.9339665474950598
+repair only volume,Deakin -> UNSW,0.24466106423614625
+repair all except volume,Deakin -> UNSW,0.9419252250395855
+repair only timing,Deakin -> UNSW,0.15238245540105808
+repair all except timing,Deakin -> UNSW,0.8875703476362302
+repair only TTL and TCP window,Deakin -> UNSW,0.21459036772185716
+repair all except TTL and TCP window,Deakin -> UNSW,0.8479272491442439
+repair only TCP flags and protocol,Deakin -> UNSW,0.15295496452412133
+repair all except TCP flags and protocol,Deakin -> UNSW,0.9898226459913587
+only HTTPS flows (6 types),Deakin -> UNSW,0.43056789605106444
+only DNS flows (7 types),Deakin -> UNSW,0.1153232870324834
+training flows resampled to the target service mix,Deakin -> UNSW,0.19374763880437088
+"within network, later days",UNSW,0.8044118877691186
+"within network, later days",Deakin,0.9411487761930353
+across networks,UNSW -> Deakin,0.25348551018971877
+repair only packet size,UNSW -> Deakin,0.3047942274829619
+repair all except packet size,UNSW -> Deakin,0.7437260412445689
+repair only volume,UNSW -> Deakin,0.24024948080157085
+repair all except volume,UNSW -> Deakin,0.7784867087373877
+repair only timing,UNSW -> Deakin,0.2183378188480892
+repair all except timing,UNSW -> Deakin,0.777008665214497
+repair only TTL and TCP window,UNSW -> Deakin,0.35896700977819634
+repair all except TTL and TCP window,UNSW -> Deakin,0.7430689106363928
+repair only TCP flags and protocol,UNSW -> Deakin,0.2399546754043902
+repair all except TCP flags and protocol,UNSW -> Deakin,0.8394419918952909
+only HTTPS flows (6 types),UNSW -> Deakin,0.2961441160766481
+only DNS flows (7 types),UNSW -> Deakin,0.05497152299270003
+training flows resampled to the target service mix,UNSW -> Deakin,0.24720553080638014
+across networks,Deakin -> UNSW,0.16215262476916373
+repair only packet size,Deakin -> UNSW,0.3151017132998109
+repair all except packet size,Deakin -> UNSW,0.930688982545391
+repair only volume,Deakin -> UNSW,0.21794419385289285
+repair all except volume,Deakin -> UNSW,0.9293380626741413
+repair only timing,Deakin -> UNSW,0.16720959313452682
+repair all except timing,Deakin -> UNSW,0.9090681408335822
+repair only TTL and TCP window,Deakin -> UNSW,0.25080683393126557
+repair all except TTL and TCP window,Deakin -> UNSW,0.9103200730082254
+repair only TCP flags and protocol,Deakin -> UNSW,0.15412311649032737
+repair all except TCP flags and protocol,Deakin -> UNSW,0.9918289167413643
+only HTTPS flows (6 types),Deakin -> UNSW,0.440653401118791
+only DNS flows (7 types),Deakin -> UNSW,0.16946435973642232
+training flows resampled to the target service mix,Deakin -> UNSW,0.1974830610765902
+"within network, later days",UNSW,0.8193017068201579
+"within network, later days",Deakin,0.941433609853584
+across networks,UNSW -> Deakin,0.23539621604852132
+repair only packet size,UNSW -> Deakin,0.28597283482925406
+repair all except packet size,UNSW -> Deakin,0.7424760763276514
+repair only volume,UNSW -> Deakin,0.24187506277037393
+repair all except volume,UNSW -> Deakin,0.7508306107948066
+repair only timing,UNSW -> Deakin,0.216155540591686
+repair all except timing,UNSW -> Deakin,0.7505611687008759
+repair only TTL and TCP window,UNSW -> Deakin,0.3349893158615765
+repair all except TTL and TCP window,UNSW -> Deakin,0.7639846594829456
+repair only TCP flags and protocol,UNSW -> Deakin,0.2296575366785482
+repair all except TCP flags and protocol,UNSW -> Deakin,0.8132964092773414
+only HTTPS flows (6 types),UNSW -> Deakin,0.366039476049866
+only DNS flows (7 types),UNSW -> Deakin,0.05103729119539084
+training flows resampled to the target service mix,UNSW -> Deakin,0.2881304285102822
+across networks,Deakin -> UNSW,0.1878776025037482
+repair only packet size,Deakin -> UNSW,0.3194901797534411
+repair all except packet size,Deakin -> UNSW,0.932872403926462
+repair only volume,Deakin -> UNSW,0.23951262746119245
+repair all except volume,Deakin -> UNSW,0.9289635471346246
+repair only timing,Deakin -> UNSW,0.16030459335147845
+repair all except timing,Deakin -> UNSW,0.9329187289363542
+repair only TTL and TCP window,Deakin -> UNSW,0.24137474431330377
+repair all except TTL and TCP window,Deakin -> UNSW,0.9232017166266759
+repair only TCP flags and protocol,Deakin -> UNSW,0.1707215400973616
+repair all except TCP flags and protocol,Deakin -> UNSW,0.9921592104973961
+only HTTPS flows (6 types),Deakin -> UNSW,0.4082721751893417
+only DNS flows (7 types),Deakin -> UNSW,0.10098036691849342
+training flows resampled to the target service mix,Deakin -> UNSW,0.2111842426305135
+"within network, later days",UNSW,0.807605076791772
+"within network, later days",Deakin,0.9427487134409372
+across networks,UNSW -> Deakin,0.22042576565313188
+repair only packet size,UNSW -> Deakin,0.27978572125254136
+repair all except packet size,UNSW -> Deakin,0.7249170146471002
+repair only volume,UNSW -> Deakin,0.2407505486735418
+repair all except volume,UNSW -> Deakin,0.7637852259645258
+repair only timing,UNSW -> Deakin,0.20555172390759444
+repair all except timing,UNSW -> Deakin,0.7824231056809599
+repair only TTL and TCP window,UNSW -> Deakin,0.37294354344458674
+repair all except TTL and TCP window,UNSW -> Deakin,0.7150901133517684
+repair only TCP flags and protocol,UNSW -> Deakin,0.21223418678159622
+repair all except TCP flags and protocol,UNSW -> Deakin,0.8179956973991536
+only HTTPS flows (6 types),UNSW -> Deakin,0.36270256448441235
+only DNS flows (7 types),UNSW -> Deakin,0.09520514906712567
+training flows resampled to the target service mix,UNSW -> Deakin,0.32006070647724566
+across networks,Deakin -> UNSW,0.14778856910726004
+repair only packet size,Deakin -> UNSW,0.33127883417367543
+repair all except packet size,Deakin -> UNSW,0.9005546258226623
+repair only volume,Deakin -> UNSW,0.19197031708667062
+repair all except volume,Deakin -> UNSW,0.881963942307603
+repair only timing,Deakin -> UNSW,0.15441928271241648
+repair all except timing,Deakin -> UNSW,0.9145755942602453
+repair only TTL and TCP window,Deakin -> UNSW,0.20311311449636366
+repair all except TTL and TCP window,Deakin -> UNSW,0.8698219518603411
+repair only TCP flags and protocol,Deakin -> UNSW,0.14473337963856164
+repair all except TCP flags and protocol,Deakin -> UNSW,0.9923311273777958
+only HTTPS flows (6 types),Deakin -> UNSW,0.4504067182530022
+only DNS flows (7 types),Deakin -> UNSW,0.11987215703105683
+training flows resampled to the target service mix,Deakin -> UNSW,0.18826806211596853
+"within network, later days",UNSW,0.8076046221201129
+"within network, later days",Deakin,0.9481254011343508
+across networks,UNSW -> Deakin,0.27972525325365266
+repair only packet size,UNSW -> Deakin,0.29834031853865606
+repair all except packet size,UNSW -> Deakin,0.6799617127913888
+repair only volume,UNSW -> Deakin,0.27770702894279514
+repair all except volume,UNSW -> Deakin,0.7626396443769834
+repair only timing,UNSW -> Deakin,0.24985746487645852
+repair all except timing,UNSW -> Deakin,0.7504440355833523
+repair only TTL and TCP window,UNSW -> Deakin,0.34960304062605596
+repair all except TTL and TCP window,UNSW -> Deakin,0.7372610315825855
+repair only TCP flags and protocol,UNSW -> Deakin,0.2816977151545714
+repair all except TCP flags and protocol,UNSW -> Deakin,0.8410410616925633
+only HTTPS flows (6 types),UNSW -> Deakin,0.31685043981113026
+only DNS flows (7 types),UNSW -> Deakin,0.055161786603620075
+training flows resampled to the target service mix,UNSW -> Deakin,0.3166886591191709
+across networks,Deakin -> UNSW,0.1325207048409046
+repair only packet size,Deakin -> UNSW,0.3493929038320884
+repair all except packet size,Deakin -> UNSW,0.8793733973322148
+repair only volume,Deakin -> UNSW,0.2030049971757514
+repair all except volume,Deakin -> UNSW,0.9452959266114334
+repair only timing,Deakin -> UNSW,0.16492193790617599
+repair all except timing,Deakin -> UNSW,0.9227395645523089
+repair only TTL and TCP window,Deakin -> UNSW,0.20040276749224023
+repair all except TTL and TCP window,Deakin -> UNSW,0.7916179376861925
+repair only TCP flags and protocol,Deakin -> UNSW,0.1378765617561158
+repair all except TCP flags and protocol,Deakin -> UNSW,0.99048481819062
+only HTTPS flows (6 types),Deakin -> UNSW,0.46930031933468835
+only DNS flows (7 types),Deakin -> UNSW,0.11602539484663486
+training flows resampled to the target service mix,Deakin -> UNSW,0.2007630179615202

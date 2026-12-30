@@ -1,0 +1,481 @@
+features,split,seed,type,fpr
+all,"ICU, other bed",0,AirFlow,0.009174311926605505
+all,"ICU, other bed",0,BloodPressure,0.03211009174311927
+all,"ICU, other bed",0,Body Temperature,0.0
+all,"ICU, other bed",0,ECG,0.009174311926605505
+all,"ICU, other bed",0,EMG,0.009174311926605505
+all,"ICU, other bed",0,Glucometer,0.009174311926605505
+all,"ICU, other bed",0,InfusionPump,0.009174311926605505
+all,"ICU, other bed",0,Pulsoximeter,0.009174311926605505
+all,"CIC, later half",0,AirFlow,0.0875
+all,"CIC, later half",0,BloodPressure,0.215
+all,"CIC, later half",0,Body Temperature,0.2125
+all,"CIC, later half",0,ECG,0.21
+all,"CIC, later half",0,EMG,0.215
+all,"CIC, later half",0,Glucometer,0.2075
+all,"CIC, later half",0,InfusionPump,0.0625
+all,"CIC, later half",0,Pulsoximeter,0.0075
+all,ICU -> CIC,0,AirFlow,1.0
+all,ICU -> CIC,0,BloodPressure,1.0
+all,ICU -> CIC,0,Body Temperature,1.0
+all,ICU -> CIC,0,ECG,1.0
+all,ICU -> CIC,0,EMG,0.995
+all,ICU -> CIC,0,Glucometer,1.0
+all,ICU -> CIC,0,InfusionPump,0.0125
+all,ICU -> CIC,0,Pulsoximeter,1.0
+all,CIC -> ICU,0,AirFlow,1.0
+all,CIC -> ICU,0,BloodPressure,0.11
+all,CIC -> ICU,0,Body Temperature,0.1975
+all,CIC -> ICU,0,ECG,1.0
+all,CIC -> ICU,0,EMG,1.0
+all,CIC -> ICU,0,Glucometer,0.1975
+all,CIC -> ICU,0,InfusionPump,0.1975
+all,CIC -> ICU,0,Pulsoximeter,1.0
+timing and counts,"ICU, other bed",0,AirFlow,0.027522935779816515
+timing and counts,"ICU, other bed",0,BloodPressure,0.03669724770642202
+timing and counts,"ICU, other bed",0,Body Temperature,0.013761467889908258
+timing and counts,"ICU, other bed",0,ECG,0.009174311926605505
+timing and counts,"ICU, other bed",0,EMG,0.01834862385321101
+timing and counts,"ICU, other bed",0,Glucometer,0.009174311926605505
+timing and counts,"ICU, other bed",0,InfusionPump,0.027522935779816515
+timing and counts,"ICU, other bed",0,Pulsoximeter,0.027522935779816515
+timing and counts,"CIC, later half",0,AirFlow,0.025
+timing and counts,"CIC, later half",0,BloodPressure,0.25
+timing and counts,"CIC, later half",0,Body Temperature,0.2125
+timing and counts,"CIC, later half",0,ECG,0.24
+timing and counts,"CIC, later half",0,EMG,0.235
+timing and counts,"CIC, later half",0,Glucometer,0.215
+timing and counts,"CIC, later half",0,InfusionPump,0.065
+timing and counts,"CIC, later half",0,Pulsoximeter,0.0075
+timing and counts,ICU -> CIC,0,AirFlow,1.0
+timing and counts,ICU -> CIC,0,BloodPressure,1.0
+timing and counts,ICU -> CIC,0,Body Temperature,1.0
+timing and counts,ICU -> CIC,0,ECG,1.0
+timing and counts,ICU -> CIC,0,EMG,0.3725
+timing and counts,ICU -> CIC,0,Glucometer,1.0
+timing and counts,ICU -> CIC,0,InfusionPump,0.0525
+timing and counts,ICU -> CIC,0,Pulsoximeter,1.0
+timing and counts,CIC -> ICU,0,AirFlow,1.0
+timing and counts,CIC -> ICU,0,BloodPressure,0.02
+timing and counts,CIC -> ICU,0,Body Temperature,0.0175
+timing and counts,CIC -> ICU,0,ECG,1.0
+timing and counts,CIC -> ICU,0,EMG,1.0
+timing and counts,CIC -> ICU,0,Glucometer,0.0175
+timing and counts,CIC -> ICU,0,InfusionPump,0.01
+timing and counts,CIC -> ICU,0,Pulsoximeter,1.0
+packet size,"ICU, other bed",0,AirFlow,0.009174311926605505
+packet size,"ICU, other bed",0,BloodPressure,0.0
+packet size,"ICU, other bed",0,Body Temperature,0.0
+packet size,"ICU, other bed",0,ECG,0.0
+packet size,"ICU, other bed",0,EMG,0.0
+packet size,"ICU, other bed",0,Glucometer,0.0
+packet size,"ICU, other bed",0,InfusionPump,0.0
+packet size,"ICU, other bed",0,Pulsoximeter,0.009174311926605505
+packet size,"CIC, later half",0,AirFlow,0.0775
+packet size,"CIC, later half",0,BloodPressure,0.0075
+packet size,"CIC, later half",0,Body Temperature,0.0125
+packet size,"CIC, later half",0,ECG,0.0125
+packet size,"CIC, later half",0,EMG,0.0
+packet size,"CIC, later half",0,Glucometer,0.0025
+packet size,"CIC, later half",0,InfusionPump,0.0
+packet size,"CIC, later half",0,Pulsoximeter,0.0
+packet size,ICU -> CIC,0,AirFlow,1.0
+packet size,ICU -> CIC,0,BloodPressure,1.0
+packet size,ICU -> CIC,0,Body Temperature,1.0
+packet size,ICU -> CIC,0,ECG,1.0
+packet size,ICU -> CIC,0,EMG,0.995
+packet size,ICU -> CIC,0,Glucometer,1.0
+packet size,ICU -> CIC,0,InfusionPump,0.0
+packet size,ICU -> CIC,0,Pulsoximeter,1.0
+packet size,CIC -> ICU,0,AirFlow,1.0
+packet size,CIC -> ICU,0,BloodPressure,0.11
+packet size,CIC -> ICU,0,Body Temperature,0.1975
+packet size,CIC -> ICU,0,ECG,1.0
+packet size,CIC -> ICU,0,EMG,1.0
+packet size,CIC -> ICU,0,Glucometer,0.1975
+packet size,CIC -> ICU,0,InfusionPump,0.1975
+packet size,CIC -> ICU,0,Pulsoximeter,1.0
+all,"ICU, other bed",1,AirFlow,0.009174311926605505
+all,"ICU, other bed",1,BloodPressure,0.0
+all,"ICU, other bed",1,Body Temperature,0.0
+all,"ICU, other bed",1,ECG,0.0
+all,"ICU, other bed",1,EMG,0.0
+all,"ICU, other bed",1,Glucometer,0.0
+all,"ICU, other bed",1,InfusionPump,0.0
+all,"ICU, other bed",1,Pulsoximeter,0.009174311926605505
+all,"CIC, later half",1,AirFlow,0.0875
+all,"CIC, later half",1,BloodPressure,0.175
+all,"CIC, later half",1,Body Temperature,0.17
+all,"CIC, later half",1,ECG,0.17
+all,"CIC, later half",1,EMG,0.165
+all,"CIC, later half",1,Glucometer,0.1675
+all,"CIC, later half",1,InfusionPump,0.0525
+all,"CIC, later half",1,Pulsoximeter,0.01
+all,ICU -> CIC,1,AirFlow,1.0
+all,ICU -> CIC,1,BloodPressure,1.0
+all,ICU -> CIC,1,Body Temperature,1.0
+all,ICU -> CIC,1,ECG,1.0
+all,ICU -> CIC,1,EMG,0.9975
+all,ICU -> CIC,1,Glucometer,1.0
+all,ICU -> CIC,1,InfusionPump,0.03
+all,ICU -> CIC,1,Pulsoximeter,1.0
+all,CIC -> ICU,1,AirFlow,1.0
+all,CIC -> ICU,1,BloodPressure,0.11
+all,CIC -> ICU,1,Body Temperature,0.1975
+all,CIC -> ICU,1,ECG,1.0
+all,CIC -> ICU,1,EMG,1.0
+all,CIC -> ICU,1,Glucometer,0.1975
+all,CIC -> ICU,1,InfusionPump,0.1975
+all,CIC -> ICU,1,Pulsoximeter,1.0
+timing and counts,"ICU, other bed",1,AirFlow,0.027522935779816515
+timing and counts,"ICU, other bed",1,BloodPressure,0.01834862385321101
+timing and counts,"ICU, other bed",1,Body Temperature,0.013761467889908258
+timing and counts,"ICU, other bed",1,ECG,0.009174311926605505
+timing and counts,"ICU, other bed",1,EMG,0.009174311926605505
+timing and counts,"ICU, other bed",1,Glucometer,0.013761467889908258
+timing and counts,"ICU, other bed",1,InfusionPump,0.022935779816513763
+timing and counts,"ICU, other bed",1,Pulsoximeter,0.022935779816513763
+timing and counts,"CIC, later half",1,AirFlow,0.0125
+timing and counts,"CIC, later half",1,BloodPressure,0.195
+timing and counts,"CIC, later half",1,Body Temperature,0.17
+timing and counts,"CIC, later half",1,ECG,0.1875
+timing and counts,"CIC, later half",1,EMG,0.1825
+timing and counts,"CIC, later half",1,Glucometer,0.1675
+timing and counts,"CIC, later half",1,InfusionPump,0.055
+timing and counts,"CIC, later half",1,Pulsoximeter,0.0125
+timing and counts,ICU -> CIC,1,AirFlow,1.0
+timing and counts,ICU -> CIC,1,BloodPressure,1.0
+timing and counts,ICU -> CIC,1,Body Temperature,1.0
+timing and counts,ICU -> CIC,1,ECG,1.0
+timing and counts,ICU -> CIC,1,EMG,0.1775
+timing and counts,ICU -> CIC,1,Glucometer,1.0
+timing and counts,ICU -> CIC,1,InfusionPump,0.0275
+timing and counts,ICU -> CIC,1,Pulsoximeter,1.0
+timing and counts,CIC -> ICU,1,AirFlow,1.0
+timing and counts,CIC -> ICU,1,BloodPressure,0.0175
+timing and counts,CIC -> ICU,1,Body Temperature,0.01
+timing and counts,CIC -> ICU,1,ECG,1.0
+timing and counts,CIC -> ICU,1,EMG,1.0
+timing and counts,CIC -> ICU,1,Glucometer,0.01
+timing and counts,CIC -> ICU,1,InfusionPump,0.005
+timing and counts,CIC -> ICU,1,Pulsoximeter,1.0
+packet size,"ICU, other bed",1,AirFlow,0.009174311926605505
+packet size,"ICU, other bed",1,BloodPressure,0.0
+packet size,"ICU, other bed",1,Body Temperature,0.0
+packet size,"ICU, other bed",1,ECG,0.0
+packet size,"ICU, other bed",1,EMG,0.0
+packet size,"ICU, other bed",1,Glucometer,0.0
+packet size,"ICU, other bed",1,InfusionPump,0.0
+packet size,"ICU, other bed",1,Pulsoximeter,0.009174311926605505
+packet size,"CIC, later half",1,AirFlow,0.075
+packet size,"CIC, later half",1,BloodPressure,0.0075
+packet size,"CIC, later half",1,Body Temperature,0.0075
+packet size,"CIC, later half",1,ECG,0.015
+packet size,"CIC, later half",1,EMG,0.0025
+packet size,"CIC, later half",1,Glucometer,0.0075
+packet size,"CIC, later half",1,InfusionPump,0.0
+packet size,"CIC, later half",1,Pulsoximeter,0.0
+packet size,ICU -> CIC,1,AirFlow,1.0
+packet size,ICU -> CIC,1,BloodPressure,1.0
+packet size,ICU -> CIC,1,Body Temperature,1.0
+packet size,ICU -> CIC,1,ECG,1.0
+packet size,ICU -> CIC,1,EMG,0.9975
+packet size,ICU -> CIC,1,Glucometer,1.0
+packet size,ICU -> CIC,1,InfusionPump,0.0
+packet size,ICU -> CIC,1,Pulsoximeter,1.0
+packet size,CIC -> ICU,1,AirFlow,1.0
+packet size,CIC -> ICU,1,BloodPressure,0.11
+packet size,CIC -> ICU,1,Body Temperature,0.1975
+packet size,CIC -> ICU,1,ECG,1.0
+packet size,CIC -> ICU,1,EMG,1.0
+packet size,CIC -> ICU,1,Glucometer,0.1975
+packet size,CIC -> ICU,1,InfusionPump,0.1975
+packet size,CIC -> ICU,1,Pulsoximeter,1.0
+all,"ICU, other bed",2,AirFlow,0.009174311926605505
+all,"ICU, other bed",2,BloodPressure,0.0
+all,"ICU, other bed",2,Body Temperature,0.0
+all,"ICU, other bed",2,ECG,0.009174311926605505
+all,"ICU, other bed",2,EMG,0.009174311926605505
+all,"ICU, other bed",2,Glucometer,0.0
+all,"ICU, other bed",2,InfusionPump,0.0
+all,"ICU, other bed",2,Pulsoximeter,0.009174311926605505
+all,"CIC, later half",2,AirFlow,0.055
+all,"CIC, later half",2,BloodPressure,0.19
+all,"CIC, later half",2,Body Temperature,0.1875
+all,"CIC, later half",2,ECG,0.185
+all,"CIC, later half",2,EMG,0.18
+all,"CIC, later half",2,Glucometer,0.1875
+all,"CIC, later half",2,InfusionPump,0.05
+all,"CIC, later half",2,Pulsoximeter,0.0175
+all,ICU -> CIC,2,AirFlow,1.0
+all,ICU -> CIC,2,BloodPressure,1.0
+all,ICU -> CIC,2,Body Temperature,1.0
+all,ICU -> CIC,2,ECG,1.0
+all,ICU -> CIC,2,EMG,1.0
+all,ICU -> CIC,2,Glucometer,1.0
+all,ICU -> CIC,2,InfusionPump,0.03
+all,ICU -> CIC,2,Pulsoximeter,1.0
+all,CIC -> ICU,2,AirFlow,1.0
+all,CIC -> ICU,2,BloodPressure,0.0975
+all,CIC -> ICU,2,Body Temperature,0.1925
+all,CIC -> ICU,2,ECG,1.0
+all,CIC -> ICU,2,EMG,1.0
+all,CIC -> ICU,2,Glucometer,0.1925
+all,CIC -> ICU,2,InfusionPump,0.1925
+all,CIC -> ICU,2,Pulsoximeter,1.0
+timing and counts,"ICU, other bed",2,AirFlow,0.022935779816513763
+timing and counts,"ICU, other bed",2,BloodPressure,0.027522935779816515
+timing and counts,"ICU, other bed",2,Body Temperature,0.009174311926605505
+timing and counts,"ICU, other bed",2,ECG,0.009174311926605505
+timing and counts,"ICU, other bed",2,EMG,0.009174311926605505
+timing and counts,"ICU, other bed",2,Glucometer,0.013761467889908258
+timing and counts,"ICU, other bed",2,InfusionPump,0.01834862385321101
+timing and counts,"ICU, other bed",2,Pulsoximeter,0.01834862385321101
+timing and counts,"CIC, later half",2,AirFlow,0.02
+timing and counts,"CIC, later half",2,BloodPressure,0.2175
+timing and counts,"CIC, later half",2,Body Temperature,0.19
+timing and counts,"CIC, later half",2,ECG,0.2075
+timing and counts,"CIC, later half",2,EMG,0.2125
+timing and counts,"CIC, later half",2,Glucometer,0.1925
+timing and counts,"CIC, later half",2,InfusionPump,0.055
+timing and counts,"CIC, later half",2,Pulsoximeter,0.02
+timing and counts,ICU -> CIC,2,AirFlow,1.0
+timing and counts,ICU -> CIC,2,BloodPressure,1.0
+timing and counts,ICU -> CIC,2,Body Temperature,1.0
+timing and counts,ICU -> CIC,2,ECG,1.0
+timing and counts,ICU -> CIC,2,EMG,0.255
+timing and counts,ICU -> CIC,2,Glucometer,1.0
+timing and counts,ICU -> CIC,2,InfusionPump,0.03
+timing and counts,ICU -> CIC,2,Pulsoximeter,1.0
+timing and counts,CIC -> ICU,2,AirFlow,1.0
+timing and counts,CIC -> ICU,2,BloodPressure,0.0175
+timing and counts,CIC -> ICU,2,Body Temperature,0.015
+timing and counts,CIC -> ICU,2,ECG,1.0
+timing and counts,CIC -> ICU,2,EMG,1.0
+timing and counts,CIC -> ICU,2,Glucometer,0.015
+timing and counts,CIC -> ICU,2,InfusionPump,0.0075
+timing and counts,CIC -> ICU,2,Pulsoximeter,1.0
+packet size,"ICU, other bed",2,AirFlow,0.009174311926605505
+packet size,"ICU, other bed",2,BloodPressure,0.0
+packet size,"ICU, other bed",2,Body Temperature,0.0
+packet size,"ICU, other bed",2,ECG,0.0
+packet size,"ICU, other bed",2,EMG,0.0
+packet size,"ICU, other bed",2,Glucometer,0.0
+packet size,"ICU, other bed",2,InfusionPump,0.0
+packet size,"ICU, other bed",2,Pulsoximeter,0.009174311926605505
+packet size,"CIC, later half",2,AirFlow,0.04
+packet size,"CIC, later half",2,BloodPressure,0.005
+packet size,"CIC, later half",2,Body Temperature,0.015
+packet size,"CIC, later half",2,ECG,0.0125
+packet size,"CIC, later half",2,EMG,0.0
+packet size,"CIC, later half",2,Glucometer,0.0125
+packet size,"CIC, later half",2,InfusionPump,0.0
+packet size,"CIC, later half",2,Pulsoximeter,0.0
+packet size,ICU -> CIC,2,AirFlow,1.0
+packet size,ICU -> CIC,2,BloodPressure,1.0
+packet size,ICU -> CIC,2,Body Temperature,1.0
+packet size,ICU -> CIC,2,ECG,1.0
+packet size,ICU -> CIC,2,EMG,1.0
+packet size,ICU -> CIC,2,Glucometer,1.0
+packet size,ICU -> CIC,2,InfusionPump,0.0
+packet size,ICU -> CIC,2,Pulsoximeter,1.0
+packet size,CIC -> ICU,2,AirFlow,1.0
+packet size,CIC -> ICU,2,BloodPressure,0.0975
+packet size,CIC -> ICU,2,Body Temperature,0.1925
+packet size,CIC -> ICU,2,ECG,1.0
+packet size,CIC -> ICU,2,EMG,1.0
+packet size,CIC -> ICU,2,Glucometer,0.1925
+packet size,CIC -> ICU,2,InfusionPump,0.1925
+packet size,CIC -> ICU,2,Pulsoximeter,1.0
+all,"ICU, other bed",3,AirFlow,0.009174311926605505
+all,"ICU, other bed",3,BloodPressure,0.03669724770642202
+all,"ICU, other bed",3,Body Temperature,0.0045871559633027525
+all,"ICU, other bed",3,ECG,0.009174311926605505
+all,"ICU, other bed",3,EMG,0.009174311926605505
+all,"ICU, other bed",3,Glucometer,0.027522935779816515
+all,"ICU, other bed",3,InfusionPump,0.009174311926605505
+all,"ICU, other bed",3,Pulsoximeter,0.009174311926605505
+all,"CIC, later half",3,AirFlow,0.025
+all,"CIC, later half",3,BloodPressure,0.2225
+all,"CIC, later half",3,Body Temperature,0.225
+all,"CIC, later half",3,ECG,0.22
+all,"CIC, later half",3,EMG,0.215
+all,"CIC, later half",3,Glucometer,0.225
+all,"CIC, later half",3,InfusionPump,0.0475
+all,"CIC, later half",3,Pulsoximeter,0.01
+all,ICU -> CIC,3,AirFlow,1.0
+all,ICU -> CIC,3,BloodPressure,1.0
+all,ICU -> CIC,3,Body Temperature,1.0
+all,ICU -> CIC,3,ECG,1.0
+all,ICU -> CIC,3,EMG,0.995
+all,ICU -> CIC,3,Glucometer,1.0
+all,ICU -> CIC,3,InfusionPump,0.03
+all,ICU -> CIC,3,Pulsoximeter,1.0
+all,CIC -> ICU,3,AirFlow,1.0
+all,CIC -> ICU,3,BloodPressure,0.1025
+all,CIC -> ICU,3,Body Temperature,0.195
+all,CIC -> ICU,3,ECG,1.0
+all,CIC -> ICU,3,EMG,1.0
+all,CIC -> ICU,3,Glucometer,0.195
+all,CIC -> ICU,3,InfusionPump,0.195
+all,CIC -> ICU,3,Pulsoximeter,1.0
+timing and counts,"ICU, other bed",3,AirFlow,0.027522935779816515
+timing and counts,"ICU, other bed",3,BloodPressure,0.03669724770642202
+timing and counts,"ICU, other bed",3,Body Temperature,0.009174311926605505
+timing and counts,"ICU, other bed",3,ECG,0.009174311926605505
+timing and counts,"ICU, other bed",3,EMG,0.009174311926605505
+timing and counts,"ICU, other bed",3,Glucometer,0.009174311926605505
+timing and counts,"ICU, other bed",3,InfusionPump,0.027522935779816515
+timing and counts,"ICU, other bed",3,Pulsoximeter,0.03211009174311927
+timing and counts,"CIC, later half",3,AirFlow,0.0175
+timing and counts,"CIC, later half",3,BloodPressure,0.2375
+timing and counts,"CIC, later half",3,Body Temperature,0.225
+timing and counts,"CIC, later half",3,ECG,0.2275
+timing and counts,"CIC, later half",3,EMG,0.2225
+timing and counts,"CIC, later half",3,Glucometer,0.225
+timing and counts,"CIC, later half",3,InfusionPump,0.05
+timing and counts,"CIC, later half",3,Pulsoximeter,0.01
+timing and counts,ICU -> CIC,3,AirFlow,1.0
+timing and counts,ICU -> CIC,3,BloodPressure,1.0
+timing and counts,ICU -> CIC,3,Body Temperature,1.0
+timing and counts,ICU -> CIC,3,ECG,1.0
+timing and counts,ICU -> CIC,3,EMG,0.3525
+timing and counts,ICU -> CIC,3,Glucometer,1.0
+timing and counts,ICU -> CIC,3,InfusionPump,0.0425
+timing and counts,ICU -> CIC,3,Pulsoximeter,1.0
+timing and counts,CIC -> ICU,3,AirFlow,1.0
+timing and counts,CIC -> ICU,3,BloodPressure,0.0275
+timing and counts,CIC -> ICU,3,Body Temperature,0.0275
+timing and counts,CIC -> ICU,3,ECG,1.0
+timing and counts,CIC -> ICU,3,EMG,1.0
+timing and counts,CIC -> ICU,3,Glucometer,0.015
+timing and counts,CIC -> ICU,3,InfusionPump,0.015
+timing and counts,CIC -> ICU,3,Pulsoximeter,1.0
+packet size,"ICU, other bed",3,AirFlow,0.009174311926605505
+packet size,"ICU, other bed",3,BloodPressure,0.0
+packet size,"ICU, other bed",3,Body Temperature,0.0
+packet size,"ICU, other bed",3,ECG,0.0
+packet size,"ICU, other bed",3,EMG,0.0
+packet size,"ICU, other bed",3,Glucometer,0.0
+packet size,"ICU, other bed",3,InfusionPump,0.0
+packet size,"ICU, other bed",3,Pulsoximeter,0.009174311926605505
+packet size,"CIC, later half",3,AirFlow,0.0275
+packet size,"CIC, later half",3,BloodPressure,0.01
+packet size,"CIC, later half",3,Body Temperature,0.015
+packet size,"CIC, later half",3,ECG,0.01
+packet size,"CIC, later half",3,EMG,0.0025
+packet size,"CIC, later half",3,Glucometer,0.0075
+packet size,"CIC, later half",3,InfusionPump,0.0
+packet size,"CIC, later half",3,Pulsoximeter,0.0
+packet size,ICU -> CIC,3,AirFlow,1.0
+packet size,ICU -> CIC,3,BloodPressure,1.0
+packet size,ICU -> CIC,3,Body Temperature,1.0
+packet size,ICU -> CIC,3,ECG,1.0
+packet size,ICU -> CIC,3,EMG,0.995
+packet size,ICU -> CIC,3,Glucometer,1.0
+packet size,ICU -> CIC,3,InfusionPump,0.0
+packet size,ICU -> CIC,3,Pulsoximeter,1.0
+packet size,CIC -> ICU,3,AirFlow,1.0
+packet size,CIC -> ICU,3,BloodPressure,0.1025
+packet size,CIC -> ICU,3,Body Temperature,0.195
+packet size,CIC -> ICU,3,ECG,1.0
+packet size,CIC -> ICU,3,EMG,1.0
+packet size,CIC -> ICU,3,Glucometer,0.195
+packet size,CIC -> ICU,3,InfusionPump,0.195
+packet size,CIC -> ICU,3,Pulsoximeter,1.0
+all,"ICU, other bed",4,AirFlow,0.009174311926605505
+all,"ICU, other bed",4,BloodPressure,0.009174311926605505
+all,"ICU, other bed",4,Body Temperature,0.0
+all,"ICU, other bed",4,ECG,0.009174311926605505
+all,"ICU, other bed",4,EMG,0.009174311926605505
+all,"ICU, other bed",4,Glucometer,0.0
+all,"ICU, other bed",4,InfusionPump,0.0
+all,"ICU, other bed",4,Pulsoximeter,0.009174311926605505
+all,"CIC, later half",4,AirFlow,0.0525
+all,"CIC, later half",4,BloodPressure,0.17
+all,"CIC, later half",4,Body Temperature,0.1875
+all,"CIC, later half",4,ECG,0.1625
+all,"CIC, later half",4,EMG,0.17
+all,"CIC, later half",4,Glucometer,0.1875
+all,"CIC, later half",4,InfusionPump,0.0525
+all,"CIC, later half",4,Pulsoximeter,0.015
+all,ICU -> CIC,4,AirFlow,1.0
+all,ICU -> CIC,4,BloodPressure,1.0
+all,ICU -> CIC,4,Body Temperature,1.0
+all,ICU -> CIC,4,ECG,1.0
+all,ICU -> CIC,4,EMG,0.9975
+all,ICU -> CIC,4,Glucometer,1.0
+all,ICU -> CIC,4,InfusionPump,0.0575
+all,ICU -> CIC,4,Pulsoximeter,1.0
+all,CIC -> ICU,4,AirFlow,1.0
+all,CIC -> ICU,4,BloodPressure,0.1225
+all,CIC -> ICU,4,Body Temperature,0.1925
+all,CIC -> ICU,4,ECG,1.0
+all,CIC -> ICU,4,EMG,1.0
+all,CIC -> ICU,4,Glucometer,0.1925
+all,CIC -> ICU,4,InfusionPump,0.1925
+all,CIC -> ICU,4,Pulsoximeter,1.0
+timing and counts,"ICU, other bed",4,AirFlow,0.03211009174311927
+timing and counts,"ICU, other bed",4,BloodPressure,0.03211009174311927
+timing and counts,"ICU, other bed",4,Body Temperature,0.01834862385321101
+timing and counts,"ICU, other bed",4,ECG,0.009174311926605505
+timing and counts,"ICU, other bed",4,EMG,0.009174311926605505
+timing and counts,"ICU, other bed",4,Glucometer,0.0045871559633027525
+timing and counts,"ICU, other bed",4,InfusionPump,0.022935779816513763
+timing and counts,"ICU, other bed",4,Pulsoximeter,0.027522935779816515
+timing and counts,"CIC, later half",4,AirFlow,0.01
+timing and counts,"CIC, later half",4,BloodPressure,0.1925
+timing and counts,"CIC, later half",4,Body Temperature,0.19
+timing and counts,"CIC, later half",4,ECG,0.1825
+timing and counts,"CIC, later half",4,EMG,0.1925
+timing and counts,"CIC, later half",4,Glucometer,0.185
+timing and counts,"CIC, later half",4,InfusionPump,0.0575
+timing and counts,"CIC, later half",4,Pulsoximeter,0.015
+timing and counts,ICU -> CIC,4,AirFlow,1.0
+timing and counts,ICU -> CIC,4,BloodPressure,1.0
+timing and counts,ICU -> CIC,4,Body Temperature,1.0
+timing and counts,ICU -> CIC,4,ECG,1.0
+timing and counts,ICU -> CIC,4,EMG,0.355
+timing and counts,ICU -> CIC,4,Glucometer,1.0
+timing and counts,ICU -> CIC,4,InfusionPump,0.065
+timing and counts,ICU -> CIC,4,Pulsoximeter,1.0
+timing and counts,CIC -> ICU,4,AirFlow,1.0
+timing and counts,CIC -> ICU,4,BloodPressure,0.0225
+timing and counts,CIC -> ICU,4,Body Temperature,0.02
+timing and counts,CIC -> ICU,4,ECG,1.0
+timing and counts,CIC -> ICU,4,EMG,1.0
+timing and counts,CIC -> ICU,4,Glucometer,0.02
+timing and counts,CIC -> ICU,4,InfusionPump,0.01
+timing and counts,CIC -> ICU,4,Pulsoximeter,1.0
+packet size,"ICU, other bed",4,AirFlow,0.009174311926605505
+packet size,"ICU, other bed",4,BloodPressure,0.0
+packet size,"ICU, other bed",4,Body Temperature,0.0
+packet size,"ICU, other bed",4,ECG,0.0
+packet size,"ICU, other bed",4,EMG,0.0
+packet size,"ICU, other bed",4,Glucometer,0.0
+packet size,"ICU, other bed",4,InfusionPump,0.0
+packet size,"ICU, other bed",4,Pulsoximeter,0.009174311926605505
+packet size,"CIC, later half",4,AirFlow,0.065
+packet size,"CIC, later half",4,BloodPressure,0.0075
+packet size,"CIC, later half",4,Body Temperature,0.0075
+packet size,"CIC, later half",4,ECG,0.01
+packet size,"CIC, later half",4,EMG,0.0
+packet size,"CIC, later half",4,Glucometer,0.01
+packet size,"CIC, later half",4,InfusionPump,0.0
+packet size,"CIC, later half",4,Pulsoximeter,0.0
+packet size,ICU -> CIC,4,AirFlow,1.0
+packet size,ICU -> CIC,4,BloodPressure,1.0
+packet size,ICU -> CIC,4,Body Temperature,1.0
+packet size,ICU -> CIC,4,ECG,1.0
+packet size,ICU -> CIC,4,EMG,0.9975
+packet size,ICU -> CIC,4,Glucometer,1.0
+packet size,ICU -> CIC,4,InfusionPump,0.0
+packet size,ICU -> CIC,4,Pulsoximeter,1.0
+packet size,CIC -> ICU,4,AirFlow,1.0
+packet size,CIC -> ICU,4,BloodPressure,0.115
+packet size,CIC -> ICU,4,Body Temperature,0.1925
+packet size,CIC -> ICU,4,ECG,1.0
+packet size,CIC -> ICU,4,EMG,1.0
+packet size,CIC -> ICU,4,Glucometer,0.1925
+packet size,CIC -> ICU,4,InfusionPump,0.1925
+packet size,CIC -> ICU,4,Pulsoximeter,1.0

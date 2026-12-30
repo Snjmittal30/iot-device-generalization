@@ -1,0 +1,131 @@
+split,types,features,f1
+"UNSW, later days",10,all,0.9956202597088712
+"UNSW, later days",10,volume,0.9627805619742279
+"UNSW, later days",10,packet size,0.9859365838271638
+"UNSW, later days",10,timing,0.9446417098707578
+"UNSW, later days",10,protocol mix,0.9943026195021296
+"UNSW, later days",10,TCP/IP header,0.9886605435877334
+"Deakin, 2023 to 2024",9,all,0.855240522459382
+"Deakin, 2023 to 2024",9,volume,0.8476532491315415
+"Deakin, 2023 to 2024",9,packet size,0.8449851845200682
+"Deakin, 2023 to 2024",9,timing,0.8384739254304471
+"Deakin, 2023 to 2024",9,protocol mix,1.0
+"Deakin, 2023 to 2024",9,TCP/IP header,0.8518518518518517
+UNSW -> Deakin,10,all,0.06754451345755694
+UNSW -> Deakin,10,volume,0.1607825429437071
+UNSW -> Deakin,10,packet size,0.16708809715830922
+UNSW -> Deakin,10,timing,0.1323100984947711
+UNSW -> Deakin,10,protocol mix,0.06666666666666667
+UNSW -> Deakin,10,TCP/IP header,0.30931760609286163
+UNSW -> Deakin,10,"all, each network rescaled",0.043835616438356165
+Deakin -> UNSW,10,all,0.16933603386597995
+Deakin -> UNSW,10,volume,0.2023969979990538
+Deakin -> UNSW,10,packet size,0.11806617708258989
+Deakin -> UNSW,10,timing,0.061995319851440175
+Deakin -> UNSW,10,protocol mix,0.09321160016825945
+Deakin -> UNSW,10,TCP/IP header,0.33825349153998274
+Deakin -> UNSW,10,"all, each network rescaled",0.17646030552686384
+"UNSW, later days",10,all,0.9973838989796289
+"UNSW, later days",10,volume,0.955834724991447
+"UNSW, later days",10,packet size,0.9851209853034337
+"UNSW, later days",10,timing,0.9517821728456273
+"UNSW, later days",10,protocol mix,0.9935632172106867
+"UNSW, later days",10,TCP/IP header,0.9917010841282738
+"Deakin, 2023 to 2024",9,all,0.855240522459382
+"Deakin, 2023 to 2024",9,volume,0.8476532491315415
+"Deakin, 2023 to 2024",9,packet size,0.8449851845200682
+"Deakin, 2023 to 2024",9,timing,0.8238320943305227
+"Deakin, 2023 to 2024",9,protocol mix,0.998838531710504
+"Deakin, 2023 to 2024",9,TCP/IP header,0.8769230769230769
+UNSW -> Deakin,10,all,0.07070183059382298
+UNSW -> Deakin,10,volume,0.16244528749853268
+UNSW -> Deakin,10,packet size,0.21781654335567063
+UNSW -> Deakin,10,timing,0.130108672490944
+UNSW -> Deakin,10,protocol mix,0.06666666666666667
+UNSW -> Deakin,10,TCP/IP header,0.2672594536055847
+UNSW -> Deakin,10,"all, each network rescaled",0.06602769923803134
+Deakin -> UNSW,10,all,0.15371367882540216
+Deakin -> UNSW,10,volume,0.19579551014993873
+Deakin -> UNSW,10,packet size,0.13198494222663013
+Deakin -> UNSW,10,timing,0.06130919732621696
+Deakin -> UNSW,10,protocol mix,0.1252868436446138
+Deakin -> UNSW,10,TCP/IP header,0.34954361331816103
+Deakin -> UNSW,10,"all, each network rescaled",0.239390933534201
+"UNSW, later days",10,all,0.9956202597088712
+"UNSW, later days",10,volume,0.9583153339292976
+"UNSW, later days",10,packet size,0.9861619706698683
+"UNSW, later days",10,timing,0.9363073486642403
+"UNSW, later days",10,protocol mix,0.9943339378096528
+"UNSW, later days",10,TCP/IP header,0.9901940486374986
+"Deakin, 2023 to 2024",9,all,0.855240522459382
+"Deakin, 2023 to 2024",9,volume,0.8378854501892126
+"Deakin, 2023 to 2024",9,packet size,0.8449851845200682
+"Deakin, 2023 to 2024",9,timing,0.8403193117360723
+"Deakin, 2023 to 2024",9,protocol mix,0.998838531710504
+"Deakin, 2023 to 2024",9,TCP/IP header,0.8769230769230769
+UNSW -> Deakin,10,all,0.08281331591298066
+UNSW -> Deakin,10,volume,0.16607712541856257
+UNSW -> Deakin,10,packet size,0.21056007010284108
+UNSW -> Deakin,10,timing,0.12996175095622609
+UNSW -> Deakin,10,protocol mix,0.06666666666666667
+UNSW -> Deakin,10,TCP/IP header,0.2843528551340463
+UNSW -> Deakin,10,"all, each network rescaled",0.05381688414988069
+Deakin -> UNSW,10,all,0.1468797103714102
+Deakin -> UNSW,10,volume,0.2029380877085854
+Deakin -> UNSW,10,packet size,0.12660224497874362
+Deakin -> UNSW,10,timing,0.0685912556766943
+Deakin -> UNSW,10,protocol mix,0.09673773112971103
+Deakin -> UNSW,10,TCP/IP header,0.38244026448961593
+Deakin -> UNSW,10,"all, each network rescaled",0.21650154653789225
+"UNSW, later days",10,all,0.9973838989796289
+"UNSW, later days",10,volume,0.964116488683068
+"UNSW, later days",10,packet size,0.9845840827159279
+"UNSW, later days",10,timing,0.9521484449207651
+"UNSW, later days",10,protocol mix,0.9925468609317679
+"UNSW, later days",10,TCP/IP header,0.9917010841282738
+"Deakin, 2023 to 2024",9,all,0.8617840375586855
+"Deakin, 2023 to 2024",9,volume,0.8273973183849708
+"Deakin, 2023 to 2024",9,packet size,0.8449851845200682
+"Deakin, 2023 to 2024",9,timing,0.8238320943305227
+"Deakin, 2023 to 2024",9,protocol mix,1.0
+"Deakin, 2023 to 2024",9,TCP/IP header,0.8518518518518517
+UNSW -> Deakin,10,all,0.06765653046140852
+UNSW -> Deakin,10,volume,0.15621495777890682
+UNSW -> Deakin,10,packet size,0.21952720407043808
+UNSW -> Deakin,10,timing,0.12996175095622609
+UNSW -> Deakin,10,protocol mix,0.06666666666666667
+UNSW -> Deakin,10,TCP/IP header,0.22047430484589406
+UNSW -> Deakin,10,"all, each network rescaled",0.0624390243902439
+Deakin -> UNSW,10,all,0.19371514963024397
+Deakin -> UNSW,10,volume,0.19971657440824142
+Deakin -> UNSW,10,packet size,0.12162179990204214
+Deakin -> UNSW,10,timing,0.061580676951018896
+Deakin -> UNSW,10,protocol mix,0.09367724692659528
+Deakin -> UNSW,10,TCP/IP header,0.3599142283407384
+Deakin -> UNSW,10,"all, each network rescaled",0.27348444286891643
+"UNSW, later days",10,all,0.9984202523090786
+"UNSW, later days",10,volume,0.9612713609738476
+"UNSW, later days",10,packet size,0.9864407802660393
+"UNSW, later days",10,timing,0.9561115292068976
+"UNSW, later days",10,protocol mix,0.9927650594883651
+"UNSW, later days",10,TCP/IP header,0.9921137280959176
+"Deakin, 2023 to 2024",9,all,0.8518518518518517
+"Deakin, 2023 to 2024",9,volume,0.8476532491315415
+"Deakin, 2023 to 2024",9,packet size,0.8449851845200682
+"Deakin, 2023 to 2024",9,timing,0.8358557592117882
+"Deakin, 2023 to 2024",9,protocol mix,0.998838531710504
+"Deakin, 2023 to 2024",9,TCP/IP header,0.8518518518518517
+UNSW -> Deakin,10,all,0.09181701771867734
+UNSW -> Deakin,10,volume,0.1594104587518959
+UNSW -> Deakin,10,packet size,0.21228076762619943
+UNSW -> Deakin,10,timing,0.130108672490944
+UNSW -> Deakin,10,protocol mix,0.06666666666666667
+UNSW -> Deakin,10,TCP/IP header,0.28684985217722736
+UNSW -> Deakin,10,"all, each network rescaled",0.06347107438016529
+Deakin -> UNSW,10,all,0.17456906296949984
+Deakin -> UNSW,10,volume,0.1959025894266176
+Deakin -> UNSW,10,packet size,0.11681544564641547
+Deakin -> UNSW,10,timing,0.0699960060761333
+Deakin -> UNSW,10,protocol mix,0.08393000080010116
+Deakin -> UNSW,10,TCP/IP header,0.3470320228456842
+Deakin -> UNSW,10,"all, each network rescaled",0.26891230411562617

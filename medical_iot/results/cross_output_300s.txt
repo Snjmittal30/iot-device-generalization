@@ -1,0 +1,66 @@
+window 300.0 s | windows ICU 832 CIC 4192
+                 publishes         size_up_max        value_size      
+ds                     CIC     ICU         CIC    ICU        CIC   ICU
+type                                                                  
+AirFlow             295.06  148.54       20.00  12.62       1.83  1.00
+BloodPressure        10.00    1.00       51.95  19.39      28.11  2.39
+Body Temperature     75.01    1.00       22.00  17.47       2.00  2.47
+ECG                  10.00  150.00       15.00  10.00       2.68  3.00
+EMG                   5.00  150.00       14.00   9.00       1.83  2.00
+Glucometer           60.01    1.00       25.00  17.00       2.87  3.00
+InfusionPump          1.25    1.00       19.00  18.00       2.00  2.00
+Pulsoximeter        295.05  148.54       21.00  18.62       2.00  2.00
+
+1. SENSOR TYPE RECOGNITION, macro F1 (8 types, chance about 0.125)
+split                                 CIC -> ICU  CIC, later half  ICU -> CIC  ICU, other bed
+features                                                                                     
+all                                        0.100            1.000       0.102           0.920
+packet size                                0.167            1.000       0.093           0.820
+timing and counts                          0.070            0.821       0.058           0.545
+value size only (topic name removed)       0.114            0.632       0.098           0.235
+max sd over seeds 0.065
+recall by type, all features
+dir               CIC -> ICU  ICU -> CIC
+type                                    
+AirFlow                  1.0         0.0
+BloodPressure            0.0         1.0
+Body Temperature         0.0         0.0
+ECG                      0.0         0.0
+EMG                      0.0         0.0
+Glucometer               0.0         0.0
+InfusionPump             1.0         0.0
+Pulsoximeter             0.0         1.0
+
+2. FEATURE STABILITY: distance between distributions (KS, 0 = same, 1 = no overlap)
+     feature  same_type_other_bed  same_type_other_dataset  diff_type_other_dataset  rank_corr_of_type_means
+     pkts_up                 0.03                     0.91                     0.96                     0.01
+    pkts_all                 0.03                     0.91                     0.96                     0.01
+   publishes                 0.03                     0.91                     0.96                     0.01
+ iat_up_mean                 0.27                     0.91                     0.96                     0.07
+  iat_up_max                 0.21                     0.93                     0.97                     0.02
+  iat_up_std                 0.25                     0.86                     0.93                     0.45
+iat_all_mean                 0.27                     0.91                     0.96                     0.07
+  ping_share                 0.03                     0.91                     0.96                    -0.05
+size_up_mean                 0.04                     1.00                     0.98                    -0.29
+ size_up_max                 0.04                     1.00                     0.97                     0.71
+ size_up_std                 0.16                     0.97                     0.95                     0.62
+    bytes_up                 0.02                     1.00                     0.99                     0.36
+  value_size                 0.01                     0.63                     0.76                     0.77
+
+3. FALSE ALARMS of a normal-only kNN detector (1% target)
+split              CIC -> ICU  CIC, later half  ICU -> CIC  ICU, other bed
+features                                                                  
+all                     0.951            0.097       0.906           0.015
+packet size             0.941            0.009       0.830           0.008
+timing and counts       0.646            0.119       0.909           0.020
+by type, all features
+split             CIC -> ICU  CIC, later half  ICU -> CIC  ICU, other bed
+type                                                                     
+AirFlow                 1.00             0.01        1.00            0.04
+BloodPressure           0.61             0.21        1.00            0.02
+Body Temperature        1.00             0.01        1.00            0.00
+ECG                     1.00             0.20        1.00            0.01
+EMG                     1.00             0.21        1.00            0.01
+Glucometer              1.00             0.08        1.00            0.00
+InfusionPump            1.00             0.05        0.25            0.00
+Pulsoximeter            1.00             0.01        1.00            0.04

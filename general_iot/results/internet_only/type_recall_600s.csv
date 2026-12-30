@@ -1,0 +1,11 @@
+type,Deakin -> UNSW,"Deakin, 2023 to 2024",UNSW -> Deakin,"UNSW, later days",match
+Amazon Echo family,0.25,1.0,0.0,1.0,same brand
+HP printer,0.0,1.0,0.0,1.0,same brand
+Motion sensor,0.0,1.0,0.0,0.93,same type only
+Netatmo indoor camera,0.78,1.0,0.99,1.0,same product
+Netatmo weather station,0.0,1.0,0.98,1.0,same product
+Pix-Star photo frame,0.43,1.0,1.0,1.0,same product
+Samsung camera,0.01,1.0,0.0,1.0,same brand
+Smart plug,0.22,1.0,0.41,0.53,same type only
+SmartThings hub,0.06,,0.0,1.0,same brand
+TP-Link camera,0.0,1.0,0.01,1.0,same brand

@@ -1,0 +1,146 @@
+window 600.0 s; windows 29953 devices {'Deakin': 18, 'UNSW': 21}
+type                     ds      device               
+Amazon Echo family       Deakin  Echo Show A              1152
+                                 Echo Show B               432
+                         UNSW    Amazon Echo              1152
+HP printer               Deakin  HP Envy                  1152
+                         UNSW    HP printer               1152
+Motion sensor            Deakin  Perfk motion A             24
+                                 Perfk motion B             25
+                         UNSW    Belkin Wemo motion       1152
+Netatmo indoor camera    Deakin  Netatmo indoor camera    1152
+                         UNSW    Netatmo Welcome          1152
+Netatmo weather station  Deakin  Netatmo weather          1152
+                         UNSW    Netatmo weather           902
+Pix-Star photo frame     Deakin  Pix-Star frame           1152
+                         UNSW    Pix-Star frame            483
+Samsung camera           Deakin  Samsung camera           1152
+                         UNSW    Samsung SmartCam         1152
+Smart plug               Deakin  Topersun plug A          1152
+                                 Topersun plug B          1152
+                         UNSW    Belkin Wemo switch       1152
+                                 TP-Link plug              864
+                                 iHome plug                533
+SmartThings hub          Deakin  Aeotec hub                432
+                         UNSW    SmartThings hub          1152
+TP-Link camera           Deakin  TP-Link Tapo camera      1152
+                         UNSW    TP-Link camera            813
+
+1. DEVICE TYPE RECOGNITION, macro F1 over types present in both train and test
+UNSW -> Deakin 
+ col_0                    Netatmo indoor camera  Netatmo weather station  Pix-Star photo frame  Samsung camera  Smart plug  SmartThings hub  TP-Link camera
+type                                                                                                                                                      
+Amazon Echo family                           1                        0                   203              96           0                0               0
+HP printer                                 257                        0                     0               5           0               38               0
+Motion sensor                                0                       34                     3               5           3                1               3
+Netatmo indoor camera                      296                        0                     0               0           0                4               0
+Netatmo weather station                      0                      297                     0               3           0                0               0
+Pix-Star photo frame                         0                        0                   300               0           0                0               0
+Samsung camera                               0                        0                     0               0           0                0             300
+Smart plug                                   0                        0                     0              45         109                0             146
+SmartThings hub                              0                        0                     0             300           0                0               0
+TP-Link camera                               0                        0                     0               1         279                0              20
+Deakin -> UNSW 
+ col_0                    Amazon Echo family  HP printer  Motion sensor  Netatmo indoor camera  Netatmo weather station  Pix-Star photo frame  Samsung camera  Smart plug  SmartThings hub  TP-Link camera
+type                                                                                                                                                                                                     
+Amazon Echo family                      190         110              0                      0                        0                     0               0           0                0               0
+HP printer                                1           0              0                      0                       55                     0             242           0                0               2
+Motion sensor                             1           0              0                      0                        0                     0             299           0                0               0
+Netatmo indoor camera                     4          57              0                    201                        0                     0               0           0               38               0
+Netatmo weather station                   0           0            282                      0                        1                     0               0          17                0               0
+Pix-Star photo frame                      0           0             98                      0                       32                   169               1           0                0               0
+Samsung camera                           36           7             46                      0                        4                     0               0           2                0             205
+Smart plug                                1           0              0                      0                        0                     0             235          62                0               2
+SmartThings hub                           0          34              0                      0                      266                     0               0           0                0               0
+TP-Link camera                            0           0              0                     24                        0                     0              82         194                0               0
+split                       Deakin -> UNSW  Deakin, 2023 to 2024  UNSW -> Deakin  UNSW, later days
+features                                                                                          
+TCP/IP header                         0.07                  1.00            0.16              0.90
+all                                   0.20                  1.00            0.27              0.94
+all, each network rescaled            0.15                   NaN            0.24               NaN
+packet size                           0.29                  0.97            0.21              0.93
+protocol mix                          0.24                  0.73            0.16              0.56
+timing                                0.10                  1.00            0.09              0.93
+volume                                0.17                  0.94            0.04              0.93
+types per split {'Deakin -> UNSW': 10, 'Deakin, 2023 to 2024': 9, 'UNSW -> Deakin': 10, 'UNSW, later days': 10} max seed sd 0.044
+split                    Deakin -> UNSW  Deakin, 2023 to 2024  UNSW -> Deakin  UNSW, later days           match
+type                                                                                                           
+Amazon Echo family                 0.25                   1.0            0.00              1.00      same brand
+HP printer                         0.00                   1.0            0.00              1.00      same brand
+Samsung camera                     0.01                   1.0            0.00              1.00      same brand
+SmartThings hub                    0.06                   NaN            0.00              1.00      same brand
+TP-Link camera                     0.00                   1.0            0.01              1.00      same brand
+Netatmo indoor camera              0.78                   1.0            0.99              1.00    same product
+Netatmo weather station            0.00                   1.0            0.98              1.00    same product
+Pix-Star photo frame               0.43                   1.0            1.00              1.00    same product
+Motion sensor                      0.00                   1.0            0.00              0.93  same type only
+Smart plug                         0.22                   1.0            0.41              0.53  same type only
+
+2. SECOND UNIT OF THE SAME MODEL (Deakin; unit A in training, unit B held out), recall
+Echo Show B 432 1.0
+Topersun plug B 1152 1.0
+Perfk motion B 25 1.0
+
+3. FEATURE STABILITY (KS distance; 0 = same distribution)
+         feature         group  same_type  same_product  diff_type  rank_corr  gain
+     https_share  protocol mix       0.44          0.04       0.69       0.80  0.25
+window_up_median TCP/IP header       0.78          0.51       0.95       0.22  0.17
+         n_peers  protocol mix       0.46          0.18       0.63       0.76  0.16
+       tcp_share  protocol mix       0.37          0.04       0.53       0.19  0.16
+      push_share TCP/IP header       0.70          0.70       0.84       0.51  0.15
+   ttl_up_median TCP/IP header       0.37          0.32       0.51       0.29  0.13
+   down_up_ratio        volume       0.67          0.92       0.80      -0.01  0.13
+     iat_all_std        timing       0.77          0.93       0.90       0.19  0.13
+   len_up_median   packet size       0.75          0.75       0.87       0.93  0.12
+      http_share  protocol mix       0.19          0.01       0.29       0.58  0.11
+       udp_share  protocol mix       0.44          0.27       0.54       0.19  0.10
+         pkts_up        volume       0.83          0.92       0.92       0.55  0.09
+        bytes_up        volume       0.82          0.71       0.90       0.56  0.08
+     iat_up_mean        timing       0.84          0.93       0.92      -0.22  0.08
+      len_up_max   packet size       0.77          0.67       0.84       0.12  0.07
+      len_up_std   packet size       0.81          0.88       0.87       0.26  0.07
+   len_down_mean   packet size       0.82          0.89       0.89      -0.22  0.07
+      iat_up_std        timing       0.84          0.93       0.90      -0.03  0.06
+   window_up_max TCP/IP header       0.82          0.62       0.88      -0.20  0.06
+  n_remote_ports  protocol mix       0.49          0.18       0.54       0.64  0.06
+    len_down_max   packet size       0.80          0.76       0.85      -0.07  0.05
+     active_bins        timing       0.87          0.99       0.91       0.55  0.04
+   payload_share   packet size       0.78          0.99       0.82       0.20  0.04
+       pkts_down        volume       0.83          0.89       0.86       0.12  0.03
+   iat_up_median        timing       0.81          0.88       0.84       0.33  0.03
+      bytes_down        volume       0.87          0.89       0.89       0.01  0.02
+       ntp_share  protocol mix       0.32          0.08       0.34      -0.21  0.02
+     len_up_mean   packet size       0.87          0.95       0.88       0.26  0.01
+      icmp_share  protocol mix       0.24          0.33       0.24        NaN  0.00
+       dns_share  protocol mix       0.10          0.00       0.10        NaN  0.00
+ discovery_share  protocol mix       0.00          0.00       0.00        NaN  0.00
+     local_share  protocol mix       0.00          0.00       0.00        NaN  0.00
+      iat_up_max        timing       0.94          0.88       0.94       0.05 -0.00
+   fin_rst_share TCP/IP header       0.58          0.69       0.56      -0.23 -0.02
+    len_down_std   packet size       0.75          0.84       0.72      -0.27 -0.03
+       syn_share TCP/IP header       0.64          0.70       0.59      -0.30 -0.05
+               same_type  same_product  diff_type  gain
+group                                                  
+TCP/IP header       0.65          0.59       0.72  0.07
+packet size         0.79          0.84       0.84  0.05
+protocol mix        0.28          0.10       0.35  0.08
+timing              0.85          0.92       0.90  0.06
+volume              0.81          0.87       0.87  0.07
+
+4. DO "STABLE" FEATURES HELP? pick 10 features on 5 types, test cross-network on the other 5 (20 random splits)
+                         mean                           std               
+split          Deakin -> UNSW UNSW -> Deakin Deakin -> UNSW UNSW -> Deakin
+features                                                                  
+10 most stable           0.32           0.33           0.14           0.19
+10 random                0.31           0.30           0.13           0.14
+all                      0.37           0.36           0.17           0.18
+
+5. FALSE ALARMS of a normal-only detector (kNN, 1% target)
+                                        mean  median    min    max  count
+test                        tested_on                                    
+later days, same devices    Deakin     0.136   0.014  0.000  0.998     13
+                            UNSW       0.043   0.013  0.000  0.467     20
+other network, shared types Deakin     0.912   1.000  0.057  1.000     13
+                            UNSW       0.363   0.322  0.004  1.000     12
+unseen device, same network Deakin     0.315   0.045  0.000  1.000     18
+                            UNSW       0.803   1.000  0.008  1.000     21
