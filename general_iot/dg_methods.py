@@ -1,8 +1,8 @@
 """Domain generalization methods on camera / plug / speaker recognition for unseen device models.
 usage: python -I dg_methods.py DATA.npz OUT_DIR METHOD   (METHOD: rf erm randomize mixup mixstyle groupdro vrex)
 Domain = one product in one network. The test brand is always absent from training in every network.
- new model               train on both networks without the test brand
- new model, new network  train on the other network only, without the test brand
+ new model               train on all networks without the test brand
+ new model, new network  train on the other networks only, without the test brand
 Settings are chosen inside each training set by leaving out one more brand at a time; the test device is never used.
 Every neural method gets the same network, the same number of settings (3 x 2 stopping points) and 5 seeds."""
 import os, sys, time, numpy as np, pandas as pd
@@ -20,9 +20,9 @@ OUTER, INNER = [], {}
 for b in BR:
     m = brand != b
     if full(m): OUTER.append(('new model', b, m, brand == b))
-for s in ('UNSW', 'Deakin'):
+for s in sorted(set(ds)):                # s is the unseen network; training uses all the others
     for b in BR:
-        m = (ds == s) & (brand != b); t = (ds != s) & (brand == b)
+        m = (ds != s) & (brand != b); t = (ds == s) & (brand == b)
         if t.any() and full(m): OUTER.append(('new model, new network', b, m, t))
 def score(rec):                       # recall per unit -> mean per category -> mean over categories
     return np.mean([np.mean([r for u, r in rec.items() if ucat[u] == c]) for c in {ucat[u] for u in rec}])
@@ -40,7 +40,7 @@ def add(m):
 PLAN = []
 for pr, b, m, t in OUTER:
     inn = [(j, add(m & (brand != j)), m & (brand == j)) for j in sorted(set(brand[m])) if full(m & (brand != j))]
-    PLAN.append(dict(protocol=pr, brand=b, train=add(m), test=t, inner=inn, src=ds[m][0] if pr != 'new model' else 'both', early=add(m & ~late), latev=m & late))
+    PLAN.append(dict(protocol=pr, brand=b, train=add(m), test=t, inner=inn, src='+'.join(sorted(set(ds[m]))), early=add(m & ~late), latev=m & late))
 outer_ids = {p['train'] for p in PLAN}
 def unit_recall(pred, m): return {u: float((pred[m & (uid == u)] == y[m & (uid == u)]).mean()) for u in sorted(set(uid[m]))}
 

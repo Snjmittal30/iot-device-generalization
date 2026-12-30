@@ -1,0 +1,9 @@
+type,ds,DHCP,DNS,HTTP,HTTPS,NTP,discovery,internet TCP app,internet UDP app,local TCP app,local UDP app,multicast control,ping/ICMP
+Amazon Echo,CIC,0,29,12,35,2,1,0,0,14,1,0,6
+Amazon Echo,Deakin,0,17,9,25,0,3,0,0,31,0,0,14
+Netatmo camera,CIC,0,2,0,18,69,5,0,3,0,0,0,3
+Netatmo camera,Deakin,0,2,0,3,8,37,0,4,0,0,40,4
+Netatmo weather station,CIC,0,1,0,0,0,64,33,0,0,0,0,2
+Netatmo weather station,Deakin,10,0,0,0,0,0,90,0,0,0,0,0
+Smart plug,CIC,1,16,0,20,0,0,31,0,0,31,0,2
+Smart plug,Deakin,2,33,0,21,0,0,28,0,0,16,0,0

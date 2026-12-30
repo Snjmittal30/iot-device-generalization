@@ -1,0 +1,181 @@
+tested_on,trained_on,type,recall
+CIC,Deakin,Amazon Echo family,1.0
+CIC,Deakin,Netatmo indoor camera,0.52
+CIC,Deakin,Netatmo weather station,1.0
+CIC,Deakin,Smart plug,0.9166666666666666
+CIC,UNSW,Amazon Echo family,0.2966666666666667
+CIC,UNSW,Netatmo indoor camera,1.0
+CIC,UNSW,Netatmo weather station,0.0
+CIC,UNSW,Smart plug,0.34
+CIC,Deakin + UNSW,Amazon Echo family,0.9566666666666667
+CIC,Deakin + UNSW,Netatmo indoor camera,1.0
+CIC,Deakin + UNSW,Netatmo weather station,0.99
+CIC,Deakin + UNSW,Smart plug,0.9933333333333333
+Deakin,CIC,Amazon Echo family,1.0
+Deakin,CIC,Netatmo indoor camera,1.0
+Deakin,CIC,Netatmo weather station,1.0
+Deakin,CIC,Smart plug,1.0
+Deakin,UNSW,Amazon Echo family,0.0
+Deakin,UNSW,Netatmo indoor camera,1.0
+Deakin,UNSW,Netatmo weather station,0.0
+Deakin,UNSW,Smart plug,0.0
+Deakin,CIC + UNSW,Amazon Echo family,0.2733333333333333
+Deakin,CIC + UNSW,Netatmo indoor camera,1.0
+Deakin,CIC + UNSW,Netatmo weather station,1.0
+Deakin,CIC + UNSW,Smart plug,1.0
+UNSW,CIC,Amazon Echo family,0.9966666666666667
+UNSW,CIC,Netatmo indoor camera,1.0
+UNSW,CIC,Netatmo weather station,0.0
+UNSW,CIC,Smart plug,0.4533333333333333
+UNSW,Deakin,Amazon Echo family,0.9933333333333333
+UNSW,Deakin,Netatmo indoor camera,0.8366666666666667
+UNSW,Deakin,Netatmo weather station,1.0
+UNSW,Deakin,Smart plug,0.06333333333333334
+UNSW,CIC + Deakin,Amazon Echo family,0.9966666666666667
+UNSW,CIC + Deakin,Netatmo indoor camera,1.0
+UNSW,CIC + Deakin,Netatmo weather station,0.0
+UNSW,CIC + Deakin,Smart plug,0.9566666666666667
+CIC,Deakin,Amazon Echo family,1.0
+CIC,Deakin,Netatmo indoor camera,0.66
+CIC,Deakin,Netatmo weather station,1.0
+CIC,Deakin,Smart plug,0.9166666666666666
+CIC,UNSW,Amazon Echo family,0.4066666666666667
+CIC,UNSW,Netatmo indoor camera,1.0
+CIC,UNSW,Netatmo weather station,0.0
+CIC,UNSW,Smart plug,0.62
+CIC,Deakin + UNSW,Amazon Echo family,0.9533333333333334
+CIC,Deakin + UNSW,Netatmo indoor camera,1.0
+CIC,Deakin + UNSW,Netatmo weather station,0.4533333333333333
+CIC,Deakin + UNSW,Smart plug,0.9966666666666667
+Deakin,CIC,Amazon Echo family,1.0
+Deakin,CIC,Netatmo indoor camera,1.0
+Deakin,CIC,Netatmo weather station,0.98
+Deakin,CIC,Smart plug,1.0
+Deakin,UNSW,Amazon Echo family,0.0
+Deakin,UNSW,Netatmo indoor camera,1.0
+Deakin,UNSW,Netatmo weather station,0.0
+Deakin,UNSW,Smart plug,0.8266666666666667
+Deakin,CIC + UNSW,Amazon Echo family,1.0
+Deakin,CIC + UNSW,Netatmo indoor camera,1.0
+Deakin,CIC + UNSW,Netatmo weather station,1.0
+Deakin,CIC + UNSW,Smart plug,1.0
+UNSW,CIC,Amazon Echo family,0.99
+UNSW,CIC,Netatmo indoor camera,1.0
+UNSW,CIC,Netatmo weather station,0.0
+UNSW,CIC,Smart plug,0.94
+UNSW,Deakin,Amazon Echo family,1.0
+UNSW,Deakin,Netatmo indoor camera,0.8533333333333334
+UNSW,Deakin,Netatmo weather station,0.056666666666666664
+UNSW,Deakin,Smart plug,0.16333333333333333
+UNSW,CIC + Deakin,Amazon Echo family,0.9966666666666667
+UNSW,CIC + Deakin,Netatmo indoor camera,1.0
+UNSW,CIC + Deakin,Netatmo weather station,0.0
+UNSW,CIC + Deakin,Smart plug,0.93
+CIC,Deakin,Amazon Echo family,1.0
+CIC,Deakin,Netatmo indoor camera,0.7733333333333333
+CIC,Deakin,Netatmo weather station,1.0
+CIC,Deakin,Smart plug,0.9166666666666666
+CIC,UNSW,Amazon Echo family,0.6166666666666667
+CIC,UNSW,Netatmo indoor camera,1.0
+CIC,UNSW,Netatmo weather station,0.0
+CIC,UNSW,Smart plug,0.9233333333333333
+CIC,Deakin + UNSW,Amazon Echo family,0.9666666666666667
+CIC,Deakin + UNSW,Netatmo indoor camera,1.0
+CIC,Deakin + UNSW,Netatmo weather station,0.9766666666666667
+CIC,Deakin + UNSW,Smart plug,1.0
+Deakin,CIC,Amazon Echo family,1.0
+Deakin,CIC,Netatmo indoor camera,1.0
+Deakin,CIC,Netatmo weather station,0.9666666666666667
+Deakin,CIC,Smart plug,1.0
+Deakin,UNSW,Amazon Echo family,0.17333333333333334
+Deakin,UNSW,Netatmo indoor camera,1.0
+Deakin,UNSW,Netatmo weather station,0.0
+Deakin,UNSW,Smart plug,0.8366666666666667
+Deakin,CIC + UNSW,Amazon Echo family,0.26666666666666666
+Deakin,CIC + UNSW,Netatmo indoor camera,1.0
+Deakin,CIC + UNSW,Netatmo weather station,1.0
+Deakin,CIC + UNSW,Smart plug,1.0
+UNSW,CIC,Amazon Echo family,0.9833333333333333
+UNSW,CIC,Netatmo indoor camera,1.0
+UNSW,CIC,Netatmo weather station,0.0
+UNSW,CIC,Smart plug,0.4633333333333333
+UNSW,Deakin,Amazon Echo family,0.9766666666666667
+UNSW,Deakin,Netatmo indoor camera,0.85
+UNSW,Deakin,Netatmo weather station,0.56
+UNSW,Deakin,Smart plug,0.0
+UNSW,CIC + Deakin,Amazon Echo family,0.3933333333333333
+UNSW,CIC + Deakin,Netatmo indoor camera,1.0
+UNSW,CIC + Deakin,Netatmo weather station,0.0
+UNSW,CIC + Deakin,Smart plug,0.9633333333333334
+CIC,Deakin,Amazon Echo family,1.0
+CIC,Deakin,Netatmo indoor camera,0.5466666666666666
+CIC,Deakin,Netatmo weather station,1.0
+CIC,Deakin,Smart plug,0.9166666666666666
+CIC,UNSW,Amazon Echo family,0.46
+CIC,UNSW,Netatmo indoor camera,1.0
+CIC,UNSW,Netatmo weather station,0.0
+CIC,UNSW,Smart plug,1.0
+CIC,Deakin + UNSW,Amazon Echo family,0.98
+CIC,Deakin + UNSW,Netatmo indoor camera,1.0
+CIC,Deakin + UNSW,Netatmo weather station,0.48
+CIC,Deakin + UNSW,Smart plug,1.0
+Deakin,CIC,Amazon Echo family,1.0
+Deakin,CIC,Netatmo indoor camera,1.0
+Deakin,CIC,Netatmo weather station,0.9933333333333333
+Deakin,CIC,Smart plug,1.0
+Deakin,UNSW,Amazon Echo family,0.03
+Deakin,UNSW,Netatmo indoor camera,1.0
+Deakin,UNSW,Netatmo weather station,0.0
+Deakin,UNSW,Smart plug,0.7866666666666666
+Deakin,CIC + UNSW,Amazon Echo family,0.96
+Deakin,CIC + UNSW,Netatmo indoor camera,1.0
+Deakin,CIC + UNSW,Netatmo weather station,1.0
+Deakin,CIC + UNSW,Smart plug,1.0
+UNSW,CIC,Amazon Echo family,0.9933333333333333
+UNSW,CIC,Netatmo indoor camera,1.0
+UNSW,CIC,Netatmo weather station,0.0
+UNSW,CIC,Smart plug,0.9766666666666667
+UNSW,Deakin,Amazon Echo family,1.0
+UNSW,Deakin,Netatmo indoor camera,0.89
+UNSW,Deakin,Netatmo weather station,0.23666666666666666
+UNSW,Deakin,Smart plug,0.16
+UNSW,CIC + Deakin,Amazon Echo family,0.9933333333333333
+UNSW,CIC + Deakin,Netatmo indoor camera,1.0
+UNSW,CIC + Deakin,Netatmo weather station,0.0
+UNSW,CIC + Deakin,Smart plug,0.8933333333333333
+CIC,Deakin,Amazon Echo family,1.0
+CIC,Deakin,Netatmo indoor camera,0.77
+CIC,Deakin,Netatmo weather station,1.0
+CIC,Deakin,Smart plug,0.9166666666666666
+CIC,UNSW,Amazon Echo family,0.25333333333333335
+CIC,UNSW,Netatmo indoor camera,1.0
+CIC,UNSW,Netatmo weather station,0.0
+CIC,UNSW,Smart plug,0.9233333333333333
+CIC,Deakin + UNSW,Amazon Echo family,0.9366666666666666
+CIC,Deakin + UNSW,Netatmo indoor camera,1.0
+CIC,Deakin + UNSW,Netatmo weather station,1.0
+CIC,Deakin + UNSW,Smart plug,0.97
+Deakin,CIC,Amazon Echo family,1.0
+Deakin,CIC,Netatmo indoor camera,1.0
+Deakin,CIC,Netatmo weather station,0.9833333333333333
+Deakin,CIC,Smart plug,1.0
+Deakin,UNSW,Amazon Echo family,0.0
+Deakin,UNSW,Netatmo indoor camera,1.0
+Deakin,UNSW,Netatmo weather station,0.0
+Deakin,UNSW,Smart plug,0.9833333333333333
+Deakin,CIC + UNSW,Amazon Echo family,0.27
+Deakin,CIC + UNSW,Netatmo indoor camera,1.0
+Deakin,CIC + UNSW,Netatmo weather station,1.0
+Deakin,CIC + UNSW,Smart plug,1.0
+UNSW,CIC,Amazon Echo family,0.9966666666666667
+UNSW,CIC,Netatmo indoor camera,1.0
+UNSW,CIC,Netatmo weather station,0.0
+UNSW,CIC,Smart plug,0.66
+UNSW,Deakin,Amazon Echo family,0.35
+UNSW,Deakin,Netatmo indoor camera,0.92
+UNSW,Deakin,Netatmo weather station,0.06333333333333334
+UNSW,Deakin,Smart plug,0.043333333333333335
+UNSW,CIC + Deakin,Amazon Echo family,0.9966666666666667
+UNSW,CIC + Deakin,Netatmo indoor camera,1.0
+UNSW,CIC + Deakin,Netatmo weather station,0.0
+UNSW,CIC + Deakin,Smart plug,0.98

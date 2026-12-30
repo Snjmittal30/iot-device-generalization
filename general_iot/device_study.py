@@ -18,7 +18,7 @@ TYPE = {'Netatmo weather':'Netatmo weather station','Netatmo Welcome':'Netatmo i
 TIER = {'Netatmo weather station':'same product','Netatmo indoor camera':'same product','Pix-Star photo frame':'same product','Amazon Echo family':'same brand','SmartThings hub':'same brand','HP printer':'same brand',
  'Samsung camera':'same brand','TP-Link camera':'same brand','Smart plug':'same type only','Motion sensor':'same type only'}
 WAN = 'wan' in sys.argv
-X = pd.concat([windows(f, W, WAN) for f in sorted(glob.glob(P + '/*.parquet'))], ignore_index=True)
+X = pd.concat([windows(f, W, WAN) for n in ('Deakin', 'UNSW') for f in sorted(glob.glob(f'{P}/{n}_*.parquet'))], ignore_index=True)     # these two networks only; cross_network.py covers three
 GROUPS = {'volume': ['pkts_up', 'pkts_down', 'bytes_up', 'bytes_down', 'down_up_ratio'],
  'packet size': [c for c in X if c.startswith('len_')] + ['payload_share'], 'timing': [c for c in X if c.startswith('iat_')] + ['active_bins'],
  'protocol mix': ['tcp_share', 'udp_share', 'icmp_share', 'local_share', 'https_share', 'http_share', 'dns_share', 'ntp_share', 'discovery_share', 'n_peers', 'n_remote_ports'],

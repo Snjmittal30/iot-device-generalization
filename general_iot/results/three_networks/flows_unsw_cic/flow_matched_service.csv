@@ -1,0 +1,6 @@
+type,raw,flows_in_common_a,flows_in_common_b,same_service_mix,services
+Netatmo weather station,0.5,0.2,0.33,0.86,internet TCP app
+Netatmo camera,0.28,0.42,0.95,0.46,"ping/ICMP, HTTPS, NTP, DNS, internet UDP app"
+Amazon Echo,0.28,0.97,0.86,0.42,"DNS, NTP, HTTP, ping/ICMP, HTTPS, discovery"
+Smart plug,0.53,0.22,1.0,0.56,"local UDP app, internet TCP app, DNS, ping/ICMP, HTTPS, DHCP"
+Nest camera,0.4,0.86,0.98,0.43,HTTPS

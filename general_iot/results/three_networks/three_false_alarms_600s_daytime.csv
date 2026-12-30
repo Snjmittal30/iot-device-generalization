@@ -1,0 +1,91 @@
+tested_on,trained_on,device,fpr
+CIC,Deakin,CIC Amazon Alexa Echo Dot 1,0.11706349206349205
+CIC,Deakin,CIC Amazon Alexa Echo Dot 2,0.1359126984126984
+CIC,Deakin,CIC Amazon Alexa Echo Spot,0.16765873015873015
+CIC,Deakin,CIC Amazon Alexa Echo Studio,0.003968253968253968
+CIC,Deakin,CIC Amazon Plug,0.06994535519125683
+CIC,Deakin,CIC Gosund ESP_032979 Plug,0.001984126984126984
+CIC,Deakin,CIC Gosund ESP_039AAF Socket,0.0
+CIC,Deakin,CIC Gosund ESP_0C3994 Plug,0.0
+CIC,Deakin,CIC Gosund ESP_10098F Socket,0.0
+CIC,Deakin,CIC Gosund ESP_10ACD8 Plug,0.000992063492063492
+CIC,Deakin,CIC Gosund ESP_147FF9 Plug,0.0
+CIC,Deakin,CIC Gosund ESP_1ACEE1 Socket,0.0
+CIC,Deakin,CIC Netatmo Camera,0.574404761904762
+CIC,Deakin,CIC Netatmo Weather Station,0.01984126984126984
+CIC,Deakin,CIC Teckin Plug 1,0.0
+CIC,Deakin,CIC Teckin Plug 2,0.0
+CIC,Deakin,CIC Yutron Plug 1,0.0
+CIC,Deakin,CIC Yutron Plug 2,0.0
+CIC,Deakin + UNSW,CIC Amazon Alexa Echo Dot 1,0.07043650793650794
+CIC,Deakin + UNSW,CIC Amazon Alexa Echo Dot 2,0.057539682539682536
+CIC,Deakin + UNSW,CIC Amazon Alexa Echo Spot,0.09226190476190477
+CIC,Deakin + UNSW,CIC Amazon Alexa Echo Studio,0.005952380952380952
+CIC,Deakin + UNSW,CIC Amazon Plug,0.015300546448087433
+CIC,Deakin + UNSW,CIC Gosund ESP_032979 Plug,0.003968253968253968
+CIC,Deakin + UNSW,CIC Gosund ESP_039AAF Socket,0.000992063492063492
+CIC,Deakin + UNSW,CIC Gosund ESP_0C3994 Plug,0.001984126984126984
+CIC,Deakin + UNSW,CIC Gosund ESP_10098F Socket,0.0
+CIC,Deakin + UNSW,CIC Gosund ESP_10ACD8 Plug,0.003968253968253968
+CIC,Deakin + UNSW,CIC Gosund ESP_147FF9 Plug,0.0023148148148148147
+CIC,Deakin + UNSW,CIC Gosund ESP_1ACEE1 Socket,0.001984126984126984
+CIC,Deakin + UNSW,CIC Netatmo Camera,0.4384920634920635
+CIC,Deakin + UNSW,CIC Netatmo Weather Station,0.06448412698412699
+CIC,Deakin + UNSW,CIC Teckin Plug 1,0.0
+CIC,Deakin + UNSW,CIC Teckin Plug 2,0.0
+CIC,Deakin + UNSW,CIC Yutron Plug 1,0.0
+CIC,Deakin + UNSW,CIC Yutron Plug 2,0.0
+CIC,UNSW,CIC Amazon Alexa Echo Dot 1,0.8601190476190476
+CIC,UNSW,CIC Amazon Alexa Echo Dot 2,0.8422619047619048
+CIC,UNSW,CIC Amazon Alexa Echo Spot,0.9732142857142857
+CIC,UNSW,CIC Amazon Alexa Echo Studio,0.7549603174603176
+CIC,UNSW,CIC Amazon Plug,0.48306010928961746
+CIC,UNSW,CIC Gosund ESP_032979 Plug,1.0
+CIC,UNSW,CIC Gosund ESP_039AAF Socket,1.0
+CIC,UNSW,CIC Gosund ESP_0C3994 Plug,1.0
+CIC,UNSW,CIC Gosund ESP_10098F Socket,1.0
+CIC,UNSW,CIC Gosund ESP_10ACD8 Plug,1.0
+CIC,UNSW,CIC Gosund ESP_147FF9 Plug,1.0
+CIC,UNSW,CIC Gosund ESP_1ACEE1 Socket,1.0
+CIC,UNSW,CIC Netatmo Camera,0.4494047619047619
+CIC,UNSW,CIC Netatmo Weather Station,1.0
+CIC,UNSW,CIC Teckin Plug 1,1.0
+CIC,UNSW,CIC Teckin Plug 2,1.0
+CIC,UNSW,CIC Yutron Plug 1,1.0
+CIC,UNSW,CIC Yutron Plug 2,1.0
+Deakin,CIC,Echo Show A,0.8663194444444445
+Deakin,CIC,Echo Show B,0.3703703703703704
+Deakin,CIC,Netatmo indoor camera,1.0
+Deakin,CIC,Netatmo weather,0.0
+Deakin,CIC,Topersun plug A,0.003472222222222222
+Deakin,CIC,Topersun plug B,0.0008680555555555555
+Deakin,CIC + UNSW,Echo Show A,0.3897569444444445
+Deakin,CIC + UNSW,Echo Show B,0.08796296296296297
+Deakin,CIC + UNSW,Netatmo indoor camera,0.9965277777777778
+Deakin,CIC + UNSW,Netatmo weather,0.0
+Deakin,CIC + UNSW,Topersun plug A,0.0
+Deakin,CIC + UNSW,Topersun plug B,0.0
+Deakin,UNSW,Echo Show A,0.9392361111111112
+Deakin,UNSW,Echo Show B,0.5925925925925926
+Deakin,UNSW,Netatmo indoor camera,0.9991319444444445
+Deakin,UNSW,Netatmo weather,1.0
+Deakin,UNSW,Topersun plug A,1.0
+Deakin,UNSW,Topersun plug B,1.0
+UNSW,CIC,Amazon Echo,0.9991319444444445
+UNSW,CIC,Belkin Wemo switch,1.0
+UNSW,CIC,Netatmo Welcome,0.7578125
+UNSW,CIC,Netatmo weather,1.0
+UNSW,CIC,TP-Link plug,1.0
+UNSW,CIC,iHome plug,0.9947643979057591
+UNSW,CIC + Deakin,Amazon Echo,0.9965277777777777
+UNSW,CIC + Deakin,Belkin Wemo switch,1.0
+UNSW,CIC + Deakin,Netatmo Welcome,0.6744791666666666
+UNSW,CIC + Deakin,Netatmo weather,1.0
+UNSW,CIC + Deakin,TP-Link plug,0.7939814814814815
+UNSW,CIC + Deakin,iHome plug,0.3054101221640489
+UNSW,Deakin,Amazon Echo,0.8463541666666666
+UNSW,Deakin,Belkin Wemo switch,1.0
+UNSW,Deakin,Netatmo Welcome,0.6397569444444445
+UNSW,Deakin,Netatmo weather,0.982638888888889
+UNSW,Deakin,TP-Link plug,0.26273148148148145
+UNSW,Deakin,iHome plug,0.07853403141361255

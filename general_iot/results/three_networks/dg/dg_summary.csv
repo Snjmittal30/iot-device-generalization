@@ -1,0 +1,29 @@
+selection,protocol,method,balanced_recall,gain_vs_erm,ci_low,ci_high,devices,better,worse,above_half
+held-out models,new model,rf,0.553,0.101,0.046,0.158,34,18,4,22
+held-out models,new model,erm,0.452,0.0,0.0,0.0,34,0,0,21
+held-out models,new model,randomize,0.526,0.074,-0.0,0.168,34,11,11,23
+held-out models,new model,mixup,0.443,-0.009,-0.071,0.046,34,9,5,20
+held-out models,new model,mixstyle,0.46,0.008,-0.018,0.03,34,7,4,20
+held-out models,new model,groupdro,0.439,-0.013,-0.06,0.022,34,6,3,20
+held-out models,new model,vrex,0.456,0.004,-0.013,0.023,34,5,3,21
+held-out models,"new model, new network",rf,0.42,0.104,0.035,0.186,34,14,3,18
+held-out models,"new model, new network",erm,0.316,0.0,0.0,0.0,34,0,0,12
+held-out models,"new model, new network",randomize,0.42,0.104,0.031,0.195,34,11,4,19
+held-out models,"new model, new network",mixup,0.329,0.013,-0.02,0.044,34,10,4,16
+held-out models,"new model, new network",mixstyle,0.332,0.017,-0.012,0.042,34,8,2,16
+held-out models,"new model, new network",groupdro,0.332,0.017,0.003,0.03,34,9,2,15
+held-out models,"new model, new network",vrex,0.301,-0.014,-0.051,0.019,34,4,8,13
+later days,new model,rf,0.567,0.102,0.058,0.143,34,18,5,23
+later days,new model,erm,0.465,0.0,0.0,0.0,34,0,0,22
+later days,new model,randomize,0.487,0.022,-0.028,0.07,34,10,9,20
+later days,new model,mixup,0.504,0.039,0.008,0.07,34,14,4,21
+later days,new model,mixstyle,0.46,-0.005,-0.039,0.023,34,9,4,20
+later days,new model,groupdro,0.472,0.007,-0.006,0.017,34,3,1,22
+later days,new model,vrex,0.468,0.003,-0.01,0.015,34,3,4,22
+later days,"new model, new network",rf,0.416,0.088,0.004,0.175,34,11,3,19
+later days,"new model, new network",erm,0.328,0.0,0.0,0.0,34,0,0,14
+later days,"new model, new network",randomize,0.394,0.066,0.006,0.144,34,9,4,17
+later days,"new model, new network",mixup,0.348,0.02,0.001,0.037,34,8,3,16
+later days,"new model, new network",mixstyle,0.337,0.009,-0.014,0.031,34,7,4,16
+later days,"new model, new network",groupdro,0.329,0.001,-0.003,0.004,34,1,0,14
+later days,"new model, new network",vrex,0.325,-0.002,-0.011,0.004,34,0,2,14

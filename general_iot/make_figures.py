@@ -48,13 +48,14 @@ for y, t in ((1, 'product'), (5, 'brand'), (8.5, 'type')): ax.text(4.62, y, t, r
 for s in ax.spines.values(): s.set_visible(False)
 fig.savefig(f'{OUT}/groups.pdf', bbox_inches='tight', pad_inches=.02); plt.close(fig)
 
-# Recall of every unseen device model
-D = pd.read_csv(f'{RES}/dg/dg_by_device.csv'); D = D[D.protocol == 'new model'].reset_index(drop=True)
-D['lab'] = D['product'].str.replace(' speaker| camera| plug| switch', '', regex=True) + np.where(D['product'] == 'Netatmo camera', ' (' + D.tested_on + ')', '')
+# Random forest recall of unseen device models, trained on two and on three networks
+D, D3 = [pd.read_csv(f'{RES}/{d}/dg_by_device.csv') for d in ('dg', 'three_networks/dg')]; k = ['protocol', 'category', 'tested_on', 'product']
+D = D.merge(D3[k + ['rf']], on=k, suffixes=('', '3')); D = D[D.protocol == 'new model'].reset_index(drop=True)
+D['lab'] = D['product'].str.replace(' speaker| camera| plug| switch', '', regex=True) + np.where(D['product'].isin(['Netatmo camera']), ' (' + D.tested_on + ')', '')
 y = np.arange(len(D)) + D.category.map({'camera': 0, 'plug': .7, 'speaker': 1.4})
-fig, ax = plt.subplots(figsize=(4.8, 3.2)); ax.hlines(y, D.erm, D.randomize, color='#bbbbbb', lw=1.5, zorder=1)
-ax.scatter(D.erm, y, s=38, color=BLUE, edgecolor='white', lw=.8, zorder=3, label='ERM'); ax.scatter(D.randomize, y, s=38, color=ORANGE, marker='D', edgecolor='white', lw=.8, zorder=2, label='Traffic randomization')
-ax.set_yticks(y, D.lab); ax.invert_yaxis(); ax.set_xlim(-.03, 1.03); ax.set_xlabel('Recall (model and brand absent from training)'); ax.grid(axis='x', color=GRID, lw=.5); ax.set_axisbelow(True)
+fig, ax = plt.subplots(figsize=(4.8, 3.2)); ax.hlines(y, D.rf, D.rf3, color='#bbbbbb', lw=1.5, zorder=1)
+ax.scatter(D.rf, y, s=38, color=BLUE, edgecolor='white', lw=.8, zorder=2, label='Two networks'); ax.scatter(D.rf3, y, s=30, color=ORANGE, marker='D', edgecolor='white', lw=.8, zorder=3, label='Three networks')
+ax.set_yticks(y, D.lab); ax.invert_yaxis(); ax.set_xlim(-.03, 1.03); ax.set_xlabel('Recall (brand absent from training)'); ax.grid(axis='x', color=GRID, lw=.5); ax.set_axisbelow(True)
 for c, g in D.groupby('category'): ax.text(1.06, y[g.index].mean(), c.capitalize() + 's', rotation=270, va='center', style='italic')
 for s in ('top', 'right', 'left'): ax.spines[s].set_visible(False)
 ax.legend(loc='lower center', bbox_to_anchor=(.5, 1), ncol=2, frameon=False, handletextpad=.2)

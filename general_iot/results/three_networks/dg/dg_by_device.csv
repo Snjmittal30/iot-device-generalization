@@ -1,0 +1,69 @@
+protocol,category,tested_on,product,rf,erm,randomize,mixup,mixstyle,groupdro,vrex
+new model,camera,CIC,Amcrest camera,1.0,0.91,0.82,0.88,1.0,0.9,0.97
+new model,camera,CIC,Arlo Q,0.89,0.91,0.66,0.94,0.96,0.68,0.72
+new model,camera,CIC,Borun camera,1.0,1.0,0.92,0.97,0.93,0.0,0.99
+new model,camera,CIC,D-Link camera,0.97,0.18,0.96,0.16,0.18,0.19,0.01
+new model,camera,CIC,HeimVision camera,1.0,0.51,0.96,0.96,0.41,0.67,0.55
+new model,camera,CIC,Home Eye camera,0.99,0.94,0.78,1.0,0.95,0.94,0.95
+new model,camera,CIC,Luohe camera,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+new model,camera,CIC,Nest camera,0.91,0.6,0.91,0.96,0.75,0.77,0.8
+new model,camera,CIC,Netatmo camera,0.99,0.88,0.74,0.87,0.88,0.9,0.93
+new model,camera,CIC,SimCam,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+new model,camera,Deakin,Netatmo camera,1.0,0.64,0.52,0.65,0.73,0.66,0.64
+new model,camera,Deakin,Samsung Pan/Tilt,0.98,1.0,1.0,1.0,1.0,1.0,1.0
+new model,camera,Deakin,TP-Link Tapo,0.0,0.1,0.07,0.54,0.15,0.14,0.16
+new model,camera,UNSW,Dropcam,0.83,0.6,0.82,0.97,0.76,0.76,0.8
+new model,camera,UNSW,Insteon camera,1.0,0.89,0.62,0.95,0.91,1.0,0.82
+new model,camera,UNSW,Netatmo camera,0.96,0.85,0.69,0.82,0.86,0.86,0.86
+new model,camera,UNSW,Samsung SmartCam,0.28,0.62,0.42,0.78,0.71,0.7,0.59
+new model,camera,UNSW,TP-Link camera,0.02,0.11,0.09,0.22,0.16,0.1,0.14
+new model,plug,CIC,Amazon plug,0.53,0.53,0.82,0.25,0.64,0.65,0.66
+new model,plug,CIC,Gosund plug,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+new model,plug,CIC,Teckin plug,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+new model,plug,CIC,Yutron plug,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+new model,plug,Deakin,Topersun plug,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+new model,plug,UNSW,Belkin Wemo switch,0.0,0.04,0.0,0.01,0.02,0.01,0.04
+new model,plug,UNSW,TP-Link plug,0.0,0.0,0.75,0.0,0.0,0.0,0.0
+new model,plug,UNSW,iHome plug,0.41,0.8,0.95,0.9,0.9,0.65,0.79
+new model,speaker,CIC,Echo Dot,0.82,0.66,0.73,0.69,0.69,0.63,0.66
+new model,speaker,CIC,Echo Spot,0.97,0.83,0.58,0.21,0.61,0.82,0.81
+new model,speaker,CIC,Echo Studio,0.96,0.8,0.92,0.78,0.76,0.76,0.79
+new model,speaker,CIC,Nest Mini,0.36,0.1,0.11,0.14,0.1,0.13,0.06
+new model,speaker,CIC,Sonos One,0.86,0.42,0.81,0.32,0.34,0.45,0.43
+new model,speaker,Deakin,Echo Show,0.94,0.78,0.72,0.69,0.8,0.78,0.77
+new model,speaker,UNSW,Amazon Echo,0.66,0.2,0.47,0.11,0.23,0.22,0.19
+new model,speaker,UNSW,Triby speaker,0.17,0.0,0.0,0.0,0.0,0.0,0.0
+"new model, new network",camera,CIC,Amcrest camera,0.97,0.78,0.93,0.54,0.55,0.78,0.62
+"new model, new network",camera,CIC,Arlo Q,1.0,0.88,0.88,0.95,0.97,0.98,0.83
+"new model, new network",camera,CIC,Borun camera,1.0,0.22,0.61,0.58,0.41,0.41,0.23
+"new model, new network",camera,CIC,D-Link camera,0.73,0.65,0.96,0.71,0.84,0.73,0.38
+"new model, new network",camera,CIC,HeimVision camera,0.32,0.45,0.74,0.79,0.79,0.53,0.43
+"new model, new network",camera,CIC,Home Eye camera,1.0,0.94,0.88,0.97,0.91,0.91,0.88
+"new model, new network",camera,CIC,Luohe camera,1.0,1.0,1.0,1.0,1.0,1.0,0.8
+"new model, new network",camera,CIC,Nest camera,0.0,0.0,0.74,0.34,0.03,0.09,0.19
+"new model, new network",camera,CIC,Netatmo camera,0.87,0.43,0.29,0.54,0.53,0.67,0.43
+"new model, new network",camera,CIC,SimCam,1.0,1.0,1.0,1.0,1.0,1.0,0.81
+"new model, new network",camera,Deakin,Netatmo camera,0.95,0.27,0.17,0.32,0.31,0.32,0.3
+"new model, new network",camera,Deakin,Samsung Pan/Tilt,0.98,1.0,0.99,1.0,1.0,1.0,1.0
+"new model, new network",camera,Deakin,TP-Link Tapo,0.0,0.04,0.03,0.11,0.07,0.07,0.05
+"new model, new network",camera,UNSW,Dropcam,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+"new model, new network",camera,UNSW,Insteon camera,1.0,1.0,1.0,1.0,1.0,1.0,0.97
+"new model, new network",camera,UNSW,Netatmo camera,0.89,0.86,0.9,0.89,0.88,0.84,0.9
+"new model, new network",camera,UNSW,Samsung SmartCam,0.76,0.42,0.61,0.7,0.53,0.55,0.78
+"new model, new network",camera,UNSW,TP-Link camera,1.0,0.74,0.27,0.75,0.73,0.8,0.52
+"new model, new network",plug,CIC,Amazon plug,0.29,0.49,0.85,0.49,0.66,0.49,0.19
+"new model, new network",plug,CIC,Gosund plug,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"new model, new network",plug,CIC,Teckin plug,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"new model, new network",plug,CIC,Yutron plug,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"new model, new network",plug,Deakin,Topersun plug,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"new model, new network",plug,UNSW,Belkin Wemo switch,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"new model, new network",plug,UNSW,TP-Link plug,0.0,0.0,0.21,0.0,0.0,0.0,0.0
+"new model, new network",plug,UNSW,iHome plug,0.41,0.15,0.98,0.23,0.23,0.16,0.21
+"new model, new network",speaker,CIC,Echo Dot,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"new model, new network",speaker,CIC,Echo Spot,0.0,0.0,0.0,0.0,0.0,0.0,0.01
+"new model, new network",speaker,CIC,Echo Studio,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"new model, new network",speaker,CIC,Nest Mini,0.46,0.26,0.25,0.15,0.28,0.2,0.23
+"new model, new network",speaker,CIC,Sonos One,0.55,0.43,0.61,0.19,0.22,0.37,0.58
+"new model, new network",speaker,Deakin,Echo Show,0.94,0.85,0.81,0.74,0.83,0.93,0.86
+"new model, new network",speaker,UNSW,Amazon Echo,0.11,0.18,0.58,0.22,0.15,0.2,0.2
+"new model, new network",speaker,UNSW,Triby speaker,0.87,0.01,0.01,0.01,0.02,0.01,0.01
