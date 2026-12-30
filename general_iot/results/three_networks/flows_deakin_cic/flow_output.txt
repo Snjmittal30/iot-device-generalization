@@ -2,100 +2,100 @@
                                               mean_ks             service_distance            
                                                  mean   min   max             mean   min   max
 comparison                                                                                    
-same device, other days (CIC)                    0.21  0.06  0.63             0.26  0.03  0.87
+same device, other days (CIC)                    0.17  0.05  0.51             0.23  0.02  0.80
 same device, other days (Deakin)                 0.18  0.10  0.37             0.11  0.02  0.16
-two units of one model, same network and days    0.10  0.03  0.24             0.09  0.01  0.35
-same product, other network                      0.42  0.33  0.51             0.71  0.67  0.76
-same brand, other network                        0.28  0.28  0.28             0.27  0.27  0.27
-same type only, other network                    0.26  0.26  0.26             0.19  0.19  0.19
+two units of one model, same network and days    0.09  0.03  0.24             0.09  0.00  0.35
+same product, other network                      0.40  0.29  0.51             0.69  0.66  0.73
+same brand, other network                        0.27  0.27  0.27             0.26  0.26  0.26
+same type only, other network                    0.28  0.28  0.28             0.19  0.19  0.19
 different types, same network (Deakin)           0.52  0.35  0.71             0.85  0.61  1.00
-different types, same network (CIC)              0.46  0.39  0.59             0.78  0.61  0.97
-different types, other network                   0.49  0.35  0.74             0.78  0.49  1.00
+different types, same network (CIC)              0.47  0.40  0.59             0.81  0.62  0.98
+different types, other network                   0.50  0.35  0.75             0.80  0.49  1.00
 
 closest type in the first network for each type of the second
                    type        closest  rank_of_true_match  ks_true  ks_closest
-Netatmo weather station Netatmo camera                   3     0.51        0.42
-         Netatmo camera Netatmo camera                   1     0.33        0.33
-            Amazon Echo    Amazon Echo                   1     0.28        0.28
-             Smart plug     Smart plug                   1     0.26        0.26
+Netatmo weather station Netatmo camera                   3     0.51        0.43
+         Netatmo camera Netatmo camera                   1     0.29        0.29
+            Amazon Echo    Amazon Echo                   1     0.27        0.27
+             Smart plug     Smart plug                   1     0.28        0.28
 
 2. SERVICE MIX, % of flows
 svc                             DHCP  DNS  HTTP  HTTPS  NTP  discovery  internet TCP app  internet UDP app  local TCP app  local UDP app  multicast control  ping/ICMP
 type                    ds                                                                                                                                            
-Amazon Echo             CIC        0   29    12     35    2          1                 0                 0             14              1                  0          6
+Amazon Echo             CIC        0   29    12     34    2          1                 0                 0             15              1                  0          6
                         Deakin     0   17     9     25    0          3                 0                 0             31              0                  0         14
-Netatmo camera          CIC        0    2     0     18   69          5                 0                 3              0              0                  0          3
+Netatmo camera          CIC        0    2     0     10   74          7                 0                 3              0              0                  0          4
                         Deakin     0    2     0      3    8         37                 0                 4              0              0                 40          4
-Netatmo weather station CIC        0    1     0      0    0         64                33                 0              0              0                  0          2
+Netatmo weather station CIC        0    1     0      0    0         64                34                 0              0              0                  0          1
                         Deakin    10    0     0      0    0          0                90                 0              0              0                  0          0
-Smart plug              CIC        1   16     0     20    0          0                31                 0              0             31                  0          2
+Smart plug              CIC        1   16     0     20    0          0                31                 0              0             31                  0          1
                         Deakin     2   33     0     21    0          0                28                 0              0             16                  0          0
 
 3. SHIFT LEFT AFTER MATCHING THE SERVICE MIX
                    type  raw  flows_in_common_a  flows_in_common_b  same_service_mix                                                             services
-Netatmo weather station 0.51               0.90               0.33              0.40                                                     internet TCP app
-         Netatmo camera 0.33               0.59               1.00              0.32              discovery, NTP, ping/ICMP, internet UDP app, HTTPS, DNS
-            Amazon Echo 0.28               1.00               0.98              0.31 local TCP app, HTTPS, DNS, ping/ICMP, HTTP, discovery, local UDP app
-             Smart plug 0.26               1.00               0.98              0.41                    DNS, internet TCP app, HTTPS, local UDP app, DHCP
+Netatmo weather station 0.51               0.90               0.34              0.41                                                     internet TCP app
+         Netatmo camera 0.29               0.59               1.00              0.30              discovery, NTP, ping/ICMP, internet UDP app, HTTPS, DNS
+            Amazon Echo 0.27               1.00               0.98              0.31 local TCP app, HTTPS, DNS, ping/ICMP, HTTP, discovery, local UDP app
+             Smart plug 0.28               1.00               0.99              0.41                    DNS, internet TCP app, HTTPS, local UDP app, DHCP
 per service, mean KS between the matching devices
          service  pairs  mean_ks  packet size  volume  timing  TTL and TCP window  TCP flags and protocol
-           HTTPS      3     0.50         0.57    0.53    0.58                0.43                    0.30
-             DNS      3     0.24         0.16    0.26    0.46                0.17                    0.00
-             NTP      1     0.35         0.31    0.47    0.63                0.16                    0.00
-            DHCP      1     0.35         0.33    0.35    0.67                0.17                    0.00
-       discovery      2     0.32         0.39    0.29    0.65                0.04                    0.00
-internet TCP app      2     0.51         0.57    0.57    0.63                0.40                    0.26
-            HTTP      1     0.48         0.48    0.48    0.69                0.39                    0.23
+           HTTPS      3     0.48         0.54    0.51    0.58                0.43                    0.28
+             DNS      3     0.23         0.12    0.24    0.46                0.17                    0.00
+             NTP      1     0.35         0.31    0.47    0.62                0.16                    0.00
+            DHCP      1     0.34         0.33    0.34    0.66                0.17                    0.00
+       discovery      2     0.32         0.39    0.30    0.65                0.04                    0.00
+internet TCP app      2     0.52         0.58    0.58    0.65                0.39                    0.27
+            HTTP      1     0.48         0.49    0.46    0.71                0.37                    0.22
 
 4. MEDIANS ON THE SAME SERVICE
                                                  pkts_up  pkts_down  bytes_up  bytes_down  len_down_max  len_up_max  duration  iat_mean    rtt  ttl_up  ttl_down  win_up_first  win_down_first      n
 svc              type                    ds                                                                                                                                                          
-DNS              Amazon Echo             CIC         1.0        1.0      71.0       139.0         139.0        71.0     0.032     0.032    NaN    64.0     128.0           0.0             0.0  10513
+DNS              Amazon Echo             CIC         1.0        1.0      71.0       139.0         139.0        71.0     0.031     0.031    NaN    64.0     128.0           0.0             0.0  29521
                                          Deakin      1.0        1.0      69.0       162.0         162.0        69.0     0.016     0.016    NaN    64.0      64.0           0.0             0.0  12069
-                 Netatmo camera          CIC         1.0        1.0      64.0       106.0         106.0        64.0     0.033     0.033  0.026    64.0     128.0           0.0             0.0    107
+                 Netatmo camera          CIC         1.0        1.0      64.0       106.0         106.0        64.0     0.029     0.028  0.026    64.0     128.0           0.0             0.0    222
                                          Deakin      1.0        1.0      64.0       106.0         106.0        64.0     0.016     0.016    NaN    64.0      64.0           0.0             0.0    208
-                 Smart plug              CIC         1.0        1.0      59.0       107.0         107.0        59.0     0.028     0.028    NaN   255.0     128.0           0.0             0.0    654
+                 Smart plug              CIC         1.0        1.0      59.0       107.0         107.0        59.0     0.028     0.028    NaN   255.0     128.0           0.0             0.0   1859
                                          Deakin      2.0        1.0     118.0       107.0         107.0        59.0     0.028     0.020    NaN   255.0      64.0           0.0             0.0   1588
-HTTPS            Amazon Echo             CIC        15.0       15.0    2278.0      6105.0        1480.0       687.0     0.324     0.012  0.030    64.0     228.0       29200.0          8190.0  12641
+HTTPS            Amazon Echo             CIC        16.0       15.0    2280.0      6120.0        1480.0       687.0     0.323     0.012  0.030    64.0     228.0       29200.0          8190.0  35144
                                          Deakin     11.0       11.0    1457.0      2948.0        1400.0       544.0     0.363     0.015  0.017    64.0     243.0       65535.0          8190.0  17417
-                 Netatmo camera          CIC        94.0       64.0  123116.0      9713.0        1496.0      1480.0     1.438     0.013  0.120    64.0      47.0       14560.0         65160.0    815
+                 Netatmo camera          CIC        13.0       16.0    2441.0      7113.0        1496.0      1126.0     1.361     0.029  0.120    64.0      47.0       14560.0         65160.0   1005
                                          Deakin     12.0       11.0    1365.0      6982.0        1420.0       343.0     1.496     0.067  0.274    64.0      33.0       14560.0         65160.0    316
-                 Smart plug              CIC         9.0        9.0    1213.0      1080.0         509.0       397.0     1.280     0.073  0.086   255.0     223.0        2920.0          2048.0    830
+                 Smart plug              CIC         9.0        9.0    1213.0      1080.0         509.0       397.0     1.189     0.068  0.086   255.0     223.0        2920.0          2048.0   2305
                                          Deakin     10.0       11.0    1212.0      1161.0         445.0       397.0     2.173     0.108  0.282   255.0     238.0        4380.0         65535.0   1036
-NTP              Netatmo camera          CIC         1.0        0.0      76.0         0.0           0.0        76.0     0.000     0.000    NaN    64.0       0.0           0.0             0.0   3115
+NTP              Netatmo camera          CIC         1.0        0.0      76.0         0.0           0.0        76.0     0.000     0.000    NaN    64.0       0.0           0.0             0.0   7501
                                          Deakin      1.0        1.0      76.0        76.0          76.0        76.0     0.014     0.014    NaN    64.0      53.0           0.0             0.0    693
-internet TCP app Netatmo weather station CIC        81.0       90.0    4371.0      4110.0          66.0       210.0  1767.548    10.447  0.120   255.0      47.0        2534.0         65535.0    119
+internet TCP app Netatmo weather station CIC        81.0       90.0    4371.0      4110.0          66.0       210.0  1763.832    10.447  0.119   255.0      47.0        2538.0         65535.0    350
                                          Deakin     81.0       84.0    4388.0      3894.0          66.0       210.0  1776.168    10.775    NaN   255.0      31.5        2490.0         65535.0    384
-                 Smart plug              CIC        60.0       30.0    4470.0      3270.0         109.0       109.0  1763.057    19.561  0.086   255.0     223.0        3207.0          2680.0   1259
+                 Smart plug              CIC        60.0       30.0    4470.0      3270.0         109.0       109.0  1761.462    19.555  0.086   255.0     223.0        3207.0          2680.0   3639
                                          Deakin     37.5       31.0    3271.0      3270.0         188.0       269.0   764.437    10.093  0.284   255.0     237.0        4380.0          4096.0   1384
 largest incoming internet TCP packet per device
 ds
-CIC       {1500.0: 16, 509.0: 8, 493.0: 6, 546.0: 1, 147...
+CIC       {1500.0: 17, 509.0: 8, 493.0: 6, 546.0: 1, 147...
 Deakin    {1420.0: 11, 573.0: 2, 896.0: 2, 128.0: 1, 514...
-incoming TTL > 128 share {'CIC': 0.66, 'Deakin': 0.84}  DNS answered by local resolver {'CIC': 0.91, 'Deakin': 1.0}
+incoming TTL > 128 share {'CIC': 0.67, 'Deakin': 0.84}  DNS answered by local resolver {'CIC': 0.91, 'Deakin': 1.0}
 
 5. MODEL TEST: device type from single flows, macro F1, 4 types, chance about 0.25
-direction                                           Deakin   CIC  Deakin -> CIC  CIC -> Deakin
-test                                                                                          
-within network, later days                            0.98  0.91            NaN            NaN
-across networks                                        NaN   NaN           0.78           0.73
-repair only packet size                                NaN   NaN           0.78           0.74
-repair all except packet size                          NaN   NaN           0.99           0.98
-repair only volume                                     NaN   NaN           0.90           0.76
-repair all except volume                               NaN   NaN           0.99           0.98
-repair only timing                                     NaN   NaN           0.79           0.74
-repair all except timing                               NaN   NaN           0.94           0.84
-repair only TTL and TCP window                         NaN   NaN           0.76           0.76
-repair all except TTL and TCP window                   NaN   NaN           0.98           0.95
-repair only TCP flags and protocol                     NaN   NaN           0.78           0.73
-repair all except TCP flags and protocol               NaN   NaN           0.99           0.99
-only HTTPS flows (3 types)                             NaN   NaN           0.61           0.96
-only DNS flows (3 types)                               NaN   NaN           0.92           0.97
-training flows resampled to the target service mix     NaN   NaN           0.80           0.92
+direction                                           Deakin  CIC  Deakin -> CIC  CIC -> Deakin
+test                                                                                         
+within network, later days                            0.98  0.9            NaN            NaN
+across networks                                        NaN  NaN           0.78           0.72
+repair only packet size                                NaN  NaN           0.78           0.69
+repair all except packet size                          NaN  NaN           0.99           0.98
+repair only volume                                     NaN  NaN           0.93           0.74
+repair all except volume                               NaN  NaN           0.99           0.98
+repair only timing                                     NaN  NaN           0.78           0.71
+repair all except timing                               NaN  NaN           0.95           0.86
+repair only TTL and TCP window                         NaN  NaN           0.76           0.75
+repair all except TTL and TCP window                   NaN  NaN           0.99           0.96
+repair only TCP flags and protocol                     NaN  NaN           0.78           0.73
+repair all except TCP flags and protocol               NaN  NaN           0.99           0.99
+only HTTPS flows (3 types)                             NaN  NaN           0.59           0.96
+only DNS flows (3 types)                               NaN  NaN           0.94           0.97
+training flows resampled to the target service mix     NaN  NaN           0.78           0.90
 
 6. CAN A MODEL TELL THE NETWORK from a flow of the matching device? AUC (0.5 = no), and top features. Control: tell early from late days of one network
-                   type  auc_network  auc_days_Deakin  auc_days_CIC                       top features
-Netatmo weather station         1.00             1.00          0.65 iat_min, len_down_mean, bytes_down
-         Netatmo camera         0.99             0.90          0.96    iat_min, byte_rate, iat_up_mean
-            Amazon Echo         1.00             0.67          0.64         ttl_down, iat_min, iat_max
-             Smart plug         1.00             0.86          0.72   ttl_down, iat_min, len_down_mean
+                   type  auc_network  auc_days_Deakin  auc_days_CIC                     top features
+Netatmo weather station          1.0             1.00          0.73 iat_min, len_down_mean, ttl_down
+         Netatmo camera          1.0             0.90          0.93     iat_min, byte_rate, bytes_up
+            Amazon Echo          1.0             0.67          0.64       iat_min, ttl_down, iat_max
+             Smart plug          1.0             0.86          0.61    ttl_down, iat_min, payload_up

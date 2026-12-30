@@ -1,359 +1,359 @@
 method,selection,protocol,trained_on,tested_on,product,category,seed,setting,validation,recall
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,0,"0.5, 400 steps",0.32320601851851855,0.2625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,0,"0.5, 400 steps",0.32320601851851855,0.225
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,0,"0.5, 400 steps",0.32320601851851855,0.38125
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,0,"0.5, 400 steps",0.32320601851851855,0.678125
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,0,"0.5, 400 steps",0.32320601851851855,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,1,"0.5, 400 steps",0.32320601851851855,0.703125
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,1,"0.5, 400 steps",0.32320601851851855,0.84375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,1,"0.5, 400 steps",0.32320601851851855,0.5125
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,1,"0.5, 400 steps",0.32320601851851855,0.875
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,1,"0.5, 400 steps",0.32320601851851855,0.6875
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,2,"0.5, 400 steps",0.32320601851851855,0.93125
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,2,"0.5, 400 steps",0.32320601851851855,0.5375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,2,"0.5, 400 steps",0.32320601851851855,0.95625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,2,"0.5, 400 steps",0.32320601851851855,0.915625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,2,"0.5, 400 steps",0.32320601851851855,0.3875
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,3,"0.5, 400 steps",0.32320601851851855,0.665625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,3,"0.5, 400 steps",0.32320601851851855,0.725
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,3,"0.5, 400 steps",0.32320601851851855,0.98125
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,3,"0.5, 400 steps",0.32320601851851855,0.8625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,3,"0.5, 400 steps",0.32320601851851855,0.05625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,4,"0.5, 400 steps",0.32320601851851855,0.8875
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,4,"0.5, 400 steps",0.32320601851851855,0.70625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,4,"0.5, 400 steps",0.32320601851851855,0.95625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,4,"0.5, 400 steps",0.32320601851851855,0.690625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,4,"0.5, 400 steps",0.32320601851851855,0.0375
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,0,"2.0, 400 steps",0.9874579810789049,0.271875
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,0,"2.0, 400 steps",0.9874579810789049,0.0625
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,0,"2.0, 400 steps",0.9874579810789049,0.41875
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,0,"2.0, 400 steps",0.9874579810789049,0.65
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,0,"2.0, 400 steps",0.9874579810789049,0.00625
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,1,"2.0, 400 steps",0.9874579810789049,0.88125
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,1,"2.0, 400 steps",0.9874579810789049,0.84375
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,1,"2.0, 400 steps",0.9874579810789049,0.75
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,1,"2.0, 400 steps",0.9874579810789049,0.86875
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,1,"2.0, 400 steps",0.9874579810789049,0.6875
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,2,"2.0, 400 steps",0.9874579810789049,0.925
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,2,"2.0, 400 steps",0.9874579810789049,0.45625
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,2,"2.0, 400 steps",0.9874579810789049,0.95625
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,2,"2.0, 400 steps",0.9874579810789049,0.890625
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,2,"2.0, 400 steps",0.9874579810789049,0.325
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,3,"2.0, 400 steps",0.9874579810789049,0.578125
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,3,"2.0, 400 steps",0.9874579810789049,0.69375
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,3,"2.0, 400 steps",0.9874579810789049,0.975
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,3,"2.0, 400 steps",0.9874579810789049,0.84375
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,3,"2.0, 400 steps",0.9874579810789049,0.0125
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,4,"2.0, 400 steps",0.9874579810789049,0.834375
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,4,"2.0, 400 steps",0.9874579810789049,0.63125
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,4,"2.0, 400 steps",0.9874579810789049,0.85625
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,4,"2.0, 400 steps",0.9874579810789049,0.634375
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,4,"2.0, 400 steps",0.9874579810789049,0.0375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,0,"0.5, 400 steps",0.44827422288359786,0.00625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,1,"0.5, 400 steps",0.44827422288359786,0.8125
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,2,"0.5, 400 steps",0.44827422288359786,0.625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,3,"0.5, 400 steps",0.44827422288359786,0.8125
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,4,"0.5, 400 steps",0.44827422288359786,0.9625
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,0,"0.1, 400 steps",0.9884430833525036,0.00625
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,1,"0.1, 400 steps",0.9884430833525036,0.8125
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,2,"0.1, 400 steps",0.9884430833525036,0.10625
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,3,"0.1, 400 steps",0.9884430833525036,0.8125
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,4,"0.1, 400 steps",0.9884430833525036,0.2625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,0,"0.1, 400 steps",0.5425551470588235,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,1,"0.1, 400 steps",0.5425551470588235,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,2,"0.1, 400 steps",0.5425551470588235,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,3,"0.1, 400 steps",0.5425551470588235,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,4,"0.1, 400 steps",0.5425551470588235,0.99375
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,0,"2.0, 400 steps",0.9877921512808022,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,1,"2.0, 400 steps",0.9877921512808022,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,2,"2.0, 400 steps",0.9877921512808022,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,3,"2.0, 400 steps",0.9877921512808022,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,4,"2.0, 400 steps",0.9877921512808022,0.8875
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,0,"0.1, 400 steps",0.5154258578431373,0.96875
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,1,"0.1, 400 steps",0.5154258578431373,0.98125
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,2,"0.1, 400 steps",0.5154258578431373,0.99375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,3,"0.1, 400 steps",0.5154258578431373,0.96875
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,4,"0.1, 400 steps",0.5154258578431373,0.8875
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,0,"0.1, 400 steps",0.9886787350809888,0.96875
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,1,"0.1, 400 steps",0.9886787350809888,0.98125
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,2,"0.1, 400 steps",0.9886787350809888,0.99375
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,3,"0.1, 400 steps",0.9886787350809888,0.96875
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,4,"0.1, 400 steps",0.9886787350809888,0.8875
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,0,"2.0, 400 steps",0.4988942625661375,0.06875
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,1,"2.0, 400 steps",0.4988942625661375,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,2,"2.0, 400 steps",0.4988942625661375,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,3,"2.0, 400 steps",0.4988942625661375,0.05625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,4,"2.0, 400 steps",0.4988942625661375,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,0,"2.0, 400 steps",0.990570987654321,0.06875
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,1,"2.0, 400 steps",0.990570987654321,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,2,"2.0, 400 steps",0.990570987654321,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,3,"2.0, 400 steps",0.990570987654321,0.05625
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,4,"2.0, 400 steps",0.990570987654321,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,0,"0.5, 100 steps",0.4498238357843138,0.975
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,1,"0.5, 100 steps",0.4498238357843138,0.975
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,2,"0.5, 100 steps",0.4498238357843138,0.9125
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,3,"0.5, 100 steps",0.4498238357843138,0.825
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,4,"0.5, 100 steps",0.4498238357843138,0.975
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,0,"2.0, 400 steps",0.9948785483396257,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,1,"2.0, 400 steps",0.9948785483396257,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,2,"2.0, 400 steps",0.9948785483396257,0.9875
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,3,"2.0, 400 steps",0.9948785483396257,0.9875
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,4,"2.0, 400 steps",0.9948785483396257,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,0,"0.5, 100 steps",0.47272518382352935,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,1,"0.5, 100 steps",0.47272518382352935,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,2,"0.5, 100 steps",0.47272518382352935,0.0125
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,3,"0.5, 100 steps",0.47272518382352935,0.8875
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,4,"0.5, 100 steps",0.47272518382352935,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,0,"0.1, 400 steps",0.985241235080989,0.725
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,1,"0.1, 400 steps",0.985241235080989,0.06875
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,2,"0.1, 400 steps",0.985241235080989,0.0125
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,3,"0.1, 400 steps",0.985241235080989,0.95
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,4,"0.1, 400 steps",0.985241235080989,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,0,"2.0, 400 steps",0.47773437500000004,0.7375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,0,"2.0, 400 steps",0.47773437500000004,0.7875
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,1,"2.0, 400 steps",0.47773437500000004,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,1,"2.0, 400 steps",0.47773437500000004,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,2,"2.0, 400 steps",0.47773437500000004,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,2,"2.0, 400 steps",0.47773437500000004,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,3,"2.0, 400 steps",0.47773437500000004,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,3,"2.0, 400 steps",0.47773437500000004,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,4,"2.0, 400 steps",0.47773437500000004,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,4,"2.0, 400 steps",0.47773437500000004,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,0,"0.1, 400 steps",0.9907018849206349,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,0,"0.1, 400 steps",0.9907018849206349,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,1,"0.1, 400 steps",0.9907018849206349,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,1,"0.1, 400 steps",0.9907018849206349,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,2,"0.1, 400 steps",0.9907018849206349,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,2,"0.1, 400 steps",0.9907018849206349,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,3,"0.1, 400 steps",0.9907018849206349,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,3,"0.1, 400 steps",0.9907018849206349,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,4,"0.1, 400 steps",0.9907018849206349,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,4,"0.1, 400 steps",0.9907018849206349,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,0,"2.0, 400 steps",0.4496858465608466,0.11875
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,1,"2.0, 400 steps",0.4496858465608466,0.075
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,2,"2.0, 400 steps",0.4496858465608466,0.125
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,3,"2.0, 400 steps",0.4496858465608466,0.10625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,4,"2.0, 400 steps",0.4496858465608466,0.09375
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,0,"2.0, 400 steps",0.9879924492945326,0.11875
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,1,"2.0, 400 steps",0.9879924492945326,0.075
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,2,"2.0, 400 steps",0.9879924492945326,0.125
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,3,"2.0, 400 steps",0.9879924492945326,0.10625
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,4,"2.0, 400 steps",0.9879924492945326,0.09375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,0,"0.5, 100 steps",0.41212469362745097,0.10625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,1,"0.5, 100 steps",0.41212469362745097,0.1625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,2,"0.5, 100 steps",0.41212469362745097,0.64375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,3,"0.5, 100 steps",0.41212469362745097,0.8
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,4,"0.5, 100 steps",0.41212469362745097,0.3125
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,0,"0.1, 400 steps",0.9872781748568992,0.81875
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,1,"0.1, 400 steps",0.9872781748568992,0.9
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,2,"0.1, 400 steps",0.9872781748568992,0.69375
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,3,"0.1, 400 steps",0.9872781748568992,0.99375
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,4,"0.1, 400 steps",0.9872781748568992,0.95625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,0,"2.0, 100 steps",0.49483762254901964,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,1,"2.0, 100 steps",0.49483762254901964,0.75625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,2,"2.0, 100 steps",0.49483762254901964,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,3,"2.0, 100 steps",0.49483762254901964,0.9875
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,4,"2.0, 100 steps",0.49483762254901964,0.99375
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,0,"2.0, 400 steps",0.9890942346141355,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,1,"2.0, 400 steps",0.9890942346141355,0.9875
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,2,"2.0, 400 steps",0.9890942346141355,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,3,"2.0, 400 steps",0.9890942346141355,0.9875
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,4,"2.0, 400 steps",0.9890942346141355,0.99375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,0,"2.0, 100 steps",0.4967294730392157,0.575
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,1,"2.0, 100 steps",0.4967294730392157,0.9875
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,2,"2.0, 100 steps",0.4967294730392157,0.99375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,3,"2.0, 100 steps",0.4967294730392157,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,4,"2.0, 100 steps",0.4967294730392157,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,0,"0.5, 400 steps",0.9881908034953112,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,1,"0.5, 400 steps",0.9881908034953112,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,2,"0.5, 400 steps",0.9881908034953112,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,3,"0.5, 400 steps",0.9881908034953112,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,4,"0.5, 400 steps",0.9881908034953112,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,0,"2.0, 400 steps",0.39279258578431375,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,1,"2.0, 400 steps",0.39279258578431375,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,2,"2.0, 400 steps",0.39279258578431375,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,3,"2.0, 400 steps",0.39279258578431375,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,4,"2.0, 400 steps",0.39279258578431375,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,0,"0.5, 400 steps",0.9890942346141355,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,1,"0.5, 400 steps",0.9890942346141355,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,2,"0.5, 400 steps",0.9890942346141355,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,3,"0.5, 400 steps",0.9890942346141355,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,4,"0.5, 400 steps",0.9890942346141355,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,0,"2.0, 400 steps",0.5509635416666666,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,0,"2.0, 400 steps",0.5509635416666666,0.9375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,0,"2.0, 400 steps",0.5509635416666666,0.95
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,1,"2.0, 400 steps",0.5509635416666666,0.83125
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,1,"2.0, 400 steps",0.5509635416666666,0.76875
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,1,"2.0, 400 steps",0.5509635416666666,0.88125
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,2,"2.0, 400 steps",0.5509635416666666,0.9625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,2,"2.0, 400 steps",0.5509635416666666,0.44375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,2,"2.0, 400 steps",0.5509635416666666,0.84375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,3,"2.0, 400 steps",0.5509635416666666,0.70625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,3,"2.0, 400 steps",0.5509635416666666,0.60625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,3,"2.0, 400 steps",0.5509635416666666,0.775
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,4,"2.0, 400 steps",0.5509635416666666,0.89375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,4,"2.0, 400 steps",0.5509635416666666,0.89375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,4,"2.0, 400 steps",0.5509635416666666,0.8375
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,0,"2.0, 400 steps",0.9911979166666667,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,0,"2.0, 400 steps",0.9911979166666667,0.9375
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,0,"2.0, 400 steps",0.9911979166666667,0.95
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,1,"2.0, 400 steps",0.9911979166666667,0.83125
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,1,"2.0, 400 steps",0.9911979166666667,0.76875
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,1,"2.0, 400 steps",0.9911979166666667,0.88125
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,2,"2.0, 400 steps",0.9911979166666667,0.9625
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,2,"2.0, 400 steps",0.9911979166666667,0.44375
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,2,"2.0, 400 steps",0.9911979166666667,0.84375
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,3,"2.0, 400 steps",0.9911979166666667,0.70625
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,3,"2.0, 400 steps",0.9911979166666667,0.60625
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,3,"2.0, 400 steps",0.9911979166666667,0.775
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,4,"2.0, 400 steps",0.9911979166666667,0.89375
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,4,"2.0, 400 steps",0.9911979166666667,0.89375
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,4,"2.0, 400 steps",0.9911979166666667,0.8375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,0,"0.1, 400 steps",0.5032552083333334,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,0,"0.1, 400 steps",0.5032552083333334,0.61875
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,1,"0.1, 400 steps",0.5032552083333334,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,1,"0.1, 400 steps",0.5032552083333334,0.69375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,2,"0.1, 400 steps",0.5032552083333334,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,2,"0.1, 400 steps",0.5032552083333334,0.7375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,3,"0.1, 400 steps",0.5032552083333334,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,3,"0.1, 400 steps",0.5032552083333334,0.90625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,4,"0.1, 400 steps",0.5032552083333334,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,4,"0.1, 400 steps",0.5032552083333334,0.5875
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,0,"2.0, 400 steps",0.9914627544858523,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,0,"2.0, 400 steps",0.9914627544858523,0.8125
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,1,"2.0, 400 steps",0.9914627544858523,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,1,"2.0, 400 steps",0.9914627544858523,0.7375
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,2,"2.0, 400 steps",0.9914627544858523,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,2,"2.0, 400 steps",0.9914627544858523,0.7125
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,3,"2.0, 400 steps",0.9914627544858523,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,3,"2.0, 400 steps",0.9914627544858523,0.89375
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,4,"2.0, 400 steps",0.9914627544858523,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,4,"2.0, 400 steps",0.9914627544858523,0.725
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,0,"2.0, 100 steps",0.4186197916666667,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,1,"2.0, 100 steps",0.4186197916666667,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,2,"2.0, 100 steps",0.4186197916666667,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,3,"2.0, 100 steps",0.4186197916666667,0.99375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,4,"2.0, 100 steps",0.4186197916666667,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,0,"0.1, 400 steps",0.9907310632586368,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,1,"0.1, 400 steps",0.9907310632586368,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,2,"0.1, 400 steps",0.9907310632586368,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,3,"0.1, 400 steps",0.9907310632586368,1.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,4,"0.1, 400 steps",0.9907310632586368,1.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,0,"2.0, 400 steps",0.35264550264550265,0.44375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,1,"2.0, 400 steps",0.35264550264550265,0.2625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,2,"2.0, 400 steps",0.35264550264550265,0.19375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,3,"2.0, 400 steps",0.35264550264550265,0.175
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,4,"2.0, 400 steps",0.35264550264550265,0.64375
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,0,"0.1, 400 steps",0.9919492010773713,0.5375
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,1,"0.1, 400 steps",0.9919492010773713,0.16875
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,2,"0.1, 400 steps",0.9919492010773713,0.1625
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,3,"0.1, 400 steps",0.9919492010773713,0.2125
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,4,"0.1, 400 steps",0.9919492010773713,0.8375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,0,"0.1, 100 steps",0.5231770833333333,0.05625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,0,"0.1, 100 steps",0.5231770833333333,0.075
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,1,"0.1, 100 steps",0.5231770833333333,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,1,"0.1, 100 steps",0.5231770833333333,0.05625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,2,"0.1, 100 steps",0.5231770833333333,0.05625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,2,"0.1, 100 steps",0.5231770833333333,0.14375
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,3,"0.1, 100 steps",0.5231770833333333,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,3,"0.1, 100 steps",0.5231770833333333,0.10625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,4,"0.1, 100 steps",0.5231770833333333,0.63125
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,4,"0.1, 100 steps",0.5231770833333333,0.40625
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,0,"0.1, 400 steps",0.9873685515873015,0.10625
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,0,"0.1, 400 steps",0.9873685515873015,0.10625
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,1,"0.1, 400 steps",0.9873685515873015,0.23125
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,1,"0.1, 400 steps",0.9873685515873015,0.1
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,2,"0.1, 400 steps",0.9873685515873015,0.2625
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,2,"0.1, 400 steps",0.9873685515873015,0.1625
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,3,"0.1, 400 steps",0.9873685515873015,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,3,"0.1, 400 steps",0.9873685515873015,0.1125
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,4,"0.1, 400 steps",0.9873685515873015,0.84375
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,4,"0.1, 400 steps",0.9873685515873015,0.3875
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,0,"2.0, 400 steps",0.4658688822751323,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,1,"2.0, 400 steps",0.4658688822751323,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,2,"2.0, 400 steps",0.4658688822751323,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,3,"2.0, 400 steps",0.4658688822751323,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,4,"2.0, 400 steps",0.4658688822751323,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,0,"2.0, 400 steps",0.9872305613066482,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,1,"2.0, 400 steps",0.9872305613066482,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,2,"2.0, 400 steps",0.9872305613066482,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,3,"2.0, 400 steps",0.9872305613066482,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,4,"2.0, 400 steps",0.9872305613066482,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,0,"2.0, 400 steps",0.6085937499999999,0.0026785714285714286
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,0,"2.0, 400 steps",0.6085937499999999,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,0,"2.0, 400 steps",0.6085937499999999,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,0,"2.0, 400 steps",0.6085937499999999,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,1,"2.0, 400 steps",0.6085937499999999,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,1,"2.0, 400 steps",0.6085937499999999,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,1,"2.0, 400 steps",0.6085937499999999,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,1,"2.0, 400 steps",0.6085937499999999,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,2,"2.0, 400 steps",0.6085937499999999,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,2,"2.0, 400 steps",0.6085937499999999,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,2,"2.0, 400 steps",0.6085937499999999,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,2,"2.0, 400 steps",0.6085937499999999,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,3,"2.0, 400 steps",0.6085937499999999,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,3,"2.0, 400 steps",0.6085937499999999,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,3,"2.0, 400 steps",0.6085937499999999,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,3,"2.0, 400 steps",0.6085937499999999,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,4,"2.0, 400 steps",0.6085937499999999,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,4,"2.0, 400 steps",0.6085937499999999,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,4,"2.0, 400 steps",0.6085937499999999,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,4,"2.0, 400 steps",0.6085937499999999,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,0,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,0,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,0,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,0,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,1,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,1,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,1,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,1,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,2,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,2,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,2,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,2,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,3,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,3,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,3,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,3,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,4,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,4,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,4,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,4,"0.1, 400 steps",0.9894549162257494,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,0,"0.1, 100 steps",0.5045014880952381,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,1,"0.1, 100 steps",0.5045014880952381,0.00625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,2,"0.1, 100 steps",0.5045014880952381,0.00625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,3,"0.1, 100 steps",0.5045014880952381,0.00625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,4,"0.1, 100 steps",0.5045014880952381,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,0,"2.0, 400 steps",0.98793720286021,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,1,"2.0, 400 steps",0.98793720286021,0.0125
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,2,"2.0, 400 steps",0.98793720286021,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,3,"2.0, 400 steps",0.98793720286021,0.0
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,4,"2.0, 400 steps",0.98793720286021,0.0
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,0,"2.0, 400 steps",0.479615162037037,0.75625
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,1,"2.0, 400 steps",0.479615162037037,0.95
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,2,"2.0, 400 steps",0.479615162037037,0.98125
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,3,"2.0, 400 steps",0.479615162037037,0.96875
-mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,4,"2.0, 400 steps",0.479615162037037,0.8375
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,0,"0.5, 400 steps",0.9905131891726094,0.63125
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,1,"0.5, 400 steps",0.9905131891726094,0.95
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,2,"0.5, 400 steps",0.9905131891726094,0.95
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,3,"0.5, 400 steps",0.9905131891726094,0.9375
-mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,4,"0.5, 400 steps",0.9905131891726094,0.85625
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Dot,speaker,0,"2.0, 100 steps",0.390625,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Spot,speaker,0,"2.0, 100 steps",0.390625,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Studio,speaker,0,"2.0, 100 steps",0.390625,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Dot,speaker,1,"2.0, 100 steps",0.390625,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Spot,speaker,1,"2.0, 100 steps",0.390625,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Studio,speaker,1,"2.0, 100 steps",0.390625,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Dot,speaker,2,"2.0, 100 steps",0.390625,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Spot,speaker,2,"2.0, 100 steps",0.390625,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Studio,speaker,2,"2.0, 100 steps",0.390625,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Dot,speaker,3,"2.0, 100 steps",0.390625,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Spot,speaker,3,"2.0, 100 steps",0.390625,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Studio,speaker,3,"2.0, 100 steps",0.390625,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Dot,speaker,4,"2.0, 100 steps",0.390625,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Spot,speaker,4,"2.0, 100 steps",0.390625,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Studio,speaker,4,"2.0, 100 steps",0.390625,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,0,"0.1, 400 steps",0.3225405092592592,0.1625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,0,"0.1, 400 steps",0.3225405092592592,0.94375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,0,"0.1, 400 steps",0.3225405092592592,0.43125
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,0,"0.1, 400 steps",0.3225405092592592,0.8375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,0,"0.1, 400 steps",0.3225405092592592,0.6625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,1,"0.1, 400 steps",0.3225405092592592,0.1625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,1,"0.1, 400 steps",0.3225405092592592,0.39375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,1,"0.1, 400 steps",0.3225405092592592,0.375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,1,"0.1, 400 steps",0.3225405092592592,0.609375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,1,"0.1, 400 steps",0.3225405092592592,0.6875
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,2,"0.1, 400 steps",0.3225405092592592,0.434375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,2,"0.1, 400 steps",0.3225405092592592,0.4875
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,2,"0.1, 400 steps",0.3225405092592592,0.91875
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,2,"0.1, 400 steps",0.3225405092592592,0.925
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,2,"0.1, 400 steps",0.3225405092592592,0.6875
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,3,"0.1, 400 steps",0.3225405092592592,0.1875
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,3,"0.1, 400 steps",0.3225405092592592,0.7625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,3,"0.1, 400 steps",0.3225405092592592,0.5
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,3,"0.1, 400 steps",0.3225405092592592,0.846875
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,3,"0.1, 400 steps",0.3225405092592592,0.1375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,4,"0.1, 400 steps",0.3225405092592592,0.125
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,4,"0.1, 400 steps",0.3225405092592592,0.225
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,4,"0.1, 400 steps",0.3225405092592592,0.3125
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,4,"0.1, 400 steps",0.3225405092592592,0.384375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,4,"0.1, 400 steps",0.3225405092592592,0.23125
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,0,"0.1, 400 steps",0.992418524008198,0.1625
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,0,"0.1, 400 steps",0.992418524008198,0.94375
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,0,"0.1, 400 steps",0.992418524008198,0.43125
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,0,"0.1, 400 steps",0.992418524008198,0.8375
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,0,"0.1, 400 steps",0.992418524008198,0.6625
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,1,"0.1, 400 steps",0.992418524008198,0.1625
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,1,"0.1, 400 steps",0.992418524008198,0.39375
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,1,"0.1, 400 steps",0.992418524008198,0.375
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,1,"0.1, 400 steps",0.992418524008198,0.609375
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,1,"0.1, 400 steps",0.992418524008198,0.6875
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,2,"0.1, 400 steps",0.992418524008198,0.434375
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,2,"0.1, 400 steps",0.992418524008198,0.4875
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,2,"0.1, 400 steps",0.992418524008198,0.91875
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,2,"0.1, 400 steps",0.992418524008198,0.925
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,2,"0.1, 400 steps",0.992418524008198,0.6875
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,3,"0.1, 400 steps",0.992418524008198,0.1875
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,3,"0.1, 400 steps",0.992418524008198,0.7625
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,3,"0.1, 400 steps",0.992418524008198,0.5
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,3,"0.1, 400 steps",0.992418524008198,0.846875
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,3,"0.1, 400 steps",0.992418524008198,0.1375
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Dot,speaker,4,"0.1, 400 steps",0.992418524008198,0.125
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Spot,speaker,4,"0.1, 400 steps",0.992418524008198,0.225
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Echo Studio,speaker,4,"0.1, 400 steps",0.992418524008198,0.3125
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Echo Show,speaker,4,"0.1, 400 steps",0.992418524008198,0.384375
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Amazon Echo,speaker,4,"0.1, 400 steps",0.992418524008198,0.23125
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,0,"0.5, 400 steps",0.4726521164021164,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,1,"0.5, 400 steps",0.4726521164021164,0.8375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,2,"0.5, 400 steps",0.4726521164021164,0.8375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,3,"0.5, 400 steps",0.4726521164021164,0.0375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,4,"0.5, 400 steps",0.4726521164021164,0.975
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,0,"0.1, 400 steps",0.9961693434471847,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,1,"0.1, 400 steps",0.9961693434471847,0.84375
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,2,"0.1, 400 steps",0.9961693434471847,0.8375
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,3,"0.1, 400 steps",0.9961693434471847,0.05
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amazon plug,plug,4,"0.1, 400 steps",0.9961693434471847,0.90625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,0,"0.1, 100 steps",0.5138097426470588,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,1,"0.1, 100 steps",0.5138097426470588,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,2,"0.1, 100 steps",0.5138097426470588,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,3,"0.1, 100 steps",0.5138097426470588,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,4,"0.1, 100 steps",0.5138097426470588,0.75625
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,0,"2.0, 400 steps",0.9973785483396257,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,1,"2.0, 400 steps",0.9973785483396257,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,2,"2.0, 400 steps",0.9973785483396257,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,3,"2.0, 400 steps",0.9973785483396257,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Amcrest camera,camera,4,"2.0, 400 steps",0.9973785483396257,0.94375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,0,"0.5, 400 steps",0.513656556372549,0.94375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,1,"0.5, 400 steps",0.513656556372549,0.975
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,2,"0.5, 400 steps",0.513656556372549,0.95625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,3,"0.5, 400 steps",0.513656556372549,0.85625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,4,"0.5, 400 steps",0.513656556372549,0.86875
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,0,"0.1, 400 steps",0.9962820571115555,0.9375
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,1,"0.1, 400 steps",0.9962820571115555,0.975
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,2,"0.1, 400 steps",0.9962820571115555,0.95625
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,3,"0.1, 400 steps",0.9962820571115555,0.85625
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Arlo Q,camera,4,"0.1, 400 steps",0.9962820571115555,0.89375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,0,"2.0, 400 steps",0.468380042989418,0.5625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,1,"2.0, 400 steps",0.468380042989418,0.0375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,2,"2.0, 400 steps",0.468380042989418,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,3,"2.0, 400 steps",0.468380042989418,0.00625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,4,"2.0, 400 steps",0.468380042989418,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,0,"0.5, 400 steps",0.9961693434471847,0.36875
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,1,"0.5, 400 steps",0.9961693434471847,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,2,"0.5, 400 steps",0.9961693434471847,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,3,"0.5, 400 steps",0.9961693434471847,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Belkin Wemo switch,plug,4,"0.5, 400 steps",0.9961693434471847,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,0,"0.5, 400 steps",0.428155637254902,0.7875
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,1,"0.5, 400 steps",0.428155637254902,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,2,"0.5, 400 steps",0.428155637254902,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,3,"0.5, 400 steps",0.428155637254902,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,4,"0.5, 400 steps",0.428155637254902,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,0,"0.1, 400 steps",0.9973785483396257,0.00625
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,1,"0.1, 400 steps",0.9973785483396257,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,2,"0.1, 400 steps",0.9973785483396257,0.99375
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,3,"0.1, 400 steps",0.9973785483396257,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Borun camera,camera,4,"0.1, 400 steps",0.9973785483396257,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,0,"0.1, 100 steps",0.45574448529411765,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,1,"0.1, 100 steps",0.45574448529411765,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,2,"0.1, 100 steps",0.45574448529411765,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,3,"0.1, 100 steps",0.45574448529411765,0.2
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,4,"0.1, 100 steps",0.45574448529411765,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,0,"0.1, 400 steps",0.9938834825501521,0.55625
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,1,"0.1, 400 steps",0.9938834825501521,0.75625
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,2,"0.1, 400 steps",0.9938834825501521,0.81875
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,3,"0.1, 400 steps",0.9938834825501521,0.98125
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,D-Link camera,camera,4,"0.1, 400 steps",0.9938834825501521,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,0,"0.5, 100 steps",0.4682291666666667,0.94375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,0,"0.5, 100 steps",0.4682291666666667,0.89375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,1,"0.5, 100 steps",0.4682291666666667,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,1,"0.5, 100 steps",0.4682291666666667,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,2,"0.5, 100 steps",0.4682291666666667,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,2,"0.5, 100 steps",0.4682291666666667,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,3,"0.5, 100 steps",0.4682291666666667,0.20625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,3,"0.5, 100 steps",0.4682291666666667,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,4,"0.5, 100 steps",0.4682291666666667,0.99375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,4,"0.5, 100 steps",0.4682291666666667,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,0,"0.1, 400 steps",0.9976014254385964,0.6
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,0,"0.1, 400 steps",0.9976014254385964,0.04375
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,1,"0.1, 400 steps",0.9976014254385964,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,1,"0.1, 400 steps",0.9976014254385964,0.975
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,2,"0.1, 400 steps",0.9976014254385964,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,2,"0.1, 400 steps",0.9976014254385964,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,3,"0.1, 400 steps",0.9976014254385964,0.21875
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,3,"0.1, 400 steps",0.9976014254385964,0.00625
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest camera,camera,4,"0.1, 400 steps",0.9976014254385964,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Dropcam,camera,4,"0.1, 400 steps",0.9976014254385964,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,0,"2.0, 400 steps",0.4192460317460318,0.09375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,1,"2.0, 400 steps",0.4192460317460318,0.0125
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,2,"2.0, 400 steps",0.4192460317460318,0.11875
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,3,"2.0, 400 steps",0.4192460317460318,0.00625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,4,"2.0, 400 steps",0.4192460317460318,0.05625
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,0,"2.0, 400 steps",0.9974447838345865,0.09375
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,1,"2.0, 400 steps",0.9974447838345865,0.0125
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,2,"2.0, 400 steps",0.9974447838345865,0.11875
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,3,"2.0, 400 steps",0.9974447838345865,0.00625
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Nest Mini,speaker,4,"2.0, 400 steps",0.9974447838345865,0.05625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,0,"2.0, 400 steps",0.3923483455882353,0.9875
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,1,"2.0, 400 steps",0.3923483455882353,0.86875
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,2,"2.0, 400 steps",0.3923483455882353,0.9875
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,3,"2.0, 400 steps",0.3923483455882353,0.975
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,4,"2.0, 400 steps",0.3923483455882353,0.36875
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,0,"0.5, 400 steps",0.9991474850809889,0.99375
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,1,"0.5, 400 steps",0.9991474850809889,0.9875
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,2,"0.5, 400 steps",0.9991474850809889,0.96875
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,3,"0.5, 400 steps",0.9991474850809889,0.9375
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,HeimVision camera,camera,4,"0.5, 400 steps",0.9991474850809889,0.5125
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,0,"0.5, 100 steps",0.4874080882352942,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,1,"0.5, 100 steps",0.4874080882352942,0.88125
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,2,"0.5, 100 steps",0.4874080882352942,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,3,"0.5, 100 steps",0.4874080882352942,0.95625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,4,"0.5, 100 steps",0.4874080882352942,0.925
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,0,"0.5, 400 steps",0.9956524192915154,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,1,"0.5, 400 steps",0.9956524192915154,0.8875
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,2,"0.5, 400 steps",0.9956524192915154,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,3,"0.5, 400 steps",0.9956524192915154,0.99375
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Home Eye camera,camera,4,"0.5, 400 steps",0.9956524192915154,0.88125
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,0,"0.5, 100 steps",0.4880438112745098,0.03125
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,1,"0.5, 100 steps",0.4880438112745098,0.9875
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,2,"0.5, 100 steps",0.4880438112745098,0.99375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,3,"0.5, 100 steps",0.4880438112745098,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,4,"0.5, 100 steps",0.4880438112745098,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,0,"0.1, 400 steps",0.9965260334206146,0.9125
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,1,"0.1, 400 steps",0.9965260334206146,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,2,"0.1, 400 steps",0.9965260334206146,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,3,"0.1, 400 steps",0.9965260334206146,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Insteon camera,camera,4,"0.1, 400 steps",0.9965260334206146,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,0,"2.0, 400 steps",0.3813342524509804,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,1,"2.0, 400 steps",0.3813342524509804,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,2,"2.0, 400 steps",0.3813342524509804,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,3,"2.0, 400 steps",0.3813342524509804,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,4,"2.0, 400 steps",0.3813342524509804,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,0,"2.0, 400 steps",0.9962820571115555,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,1,"2.0, 400 steps",0.9962820571115555,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,2,"2.0, 400 steps",0.9962820571115555,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,3,"2.0, 400 steps",0.9962820571115555,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Luohe camera,camera,4,"2.0, 400 steps",0.9962820571115555,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,0,"2.0, 400 steps",0.5343489583333333,0.975
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,0,"2.0, 400 steps",0.5343489583333333,0.8875
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,0,"2.0, 400 steps",0.5343489583333333,0.93125
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,1,"2.0, 400 steps",0.5343489583333333,0.75625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,1,"2.0, 400 steps",0.5343489583333333,0.9375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,1,"2.0, 400 steps",0.5343489583333333,0.88125
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,2,"2.0, 400 steps",0.5343489583333333,0.8125
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,2,"2.0, 400 steps",0.5343489583333333,0.44375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,2,"2.0, 400 steps",0.5343489583333333,0.76875
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,3,"2.0, 400 steps",0.5343489583333333,0.73125
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,3,"2.0, 400 steps",0.5343489583333333,0.75625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,3,"2.0, 400 steps",0.5343489583333333,0.73125
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,4,"2.0, 400 steps",0.5343489583333333,0.975
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,4,"2.0, 400 steps",0.5343489583333333,0.93125
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,4,"2.0, 400 steps",0.5343489583333333,0.88125
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,0,"0.1, 400 steps",0.9976014254385964,0.95
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,0,"0.1, 400 steps",0.9976014254385964,0.93125
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,0,"0.1, 400 steps",0.9976014254385964,0.85625
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,1,"0.1, 400 steps",0.9976014254385964,0.80625
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,1,"0.1, 400 steps",0.9976014254385964,0.9625
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,1,"0.1, 400 steps",0.9976014254385964,0.925
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,2,"0.1, 400 steps",0.9976014254385964,0.81875
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,2,"0.1, 400 steps",0.9976014254385964,0.425
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,2,"0.1, 400 steps",0.9976014254385964,0.8
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,3,"0.1, 400 steps",0.9976014254385964,0.78125
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,3,"0.1, 400 steps",0.9976014254385964,0.725
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,3,"0.1, 400 steps",0.9976014254385964,0.8
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Netatmo camera,camera,4,"0.1, 400 steps",0.9976014254385964,0.99375
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Netatmo camera,camera,4,"0.1, 400 steps",0.9976014254385964,0.99375
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Netatmo camera,camera,4,"0.1, 400 steps",0.9976014254385964,0.93125
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,0,"2.0, 400 steps",0.4653645833333333,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,0,"2.0, 400 steps",0.4653645833333333,0.89375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,1,"2.0, 400 steps",0.4653645833333333,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,1,"2.0, 400 steps",0.4653645833333333,0.3875
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,2,"2.0, 400 steps",0.4653645833333333,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,2,"2.0, 400 steps",0.4653645833333333,0.775
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,3,"2.0, 400 steps",0.4653645833333333,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,3,"2.0, 400 steps",0.4653645833333333,0.9125
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,4,"2.0, 400 steps",0.4653645833333333,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,4,"2.0, 400 steps",0.4653645833333333,0.8625
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,0,"0.5, 400 steps",0.9972960878191857,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,0,"0.5, 400 steps",0.9972960878191857,0.95
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,1,"0.5, 400 steps",0.9972960878191857,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,1,"0.5, 400 steps",0.9972960878191857,0.5875
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,2,"0.5, 400 steps",0.9972960878191857,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,2,"0.5, 400 steps",0.9972960878191857,0.79375
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,3,"0.5, 400 steps",0.9972960878191857,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,3,"0.5, 400 steps",0.9972960878191857,0.91875
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Samsung Pan/Tilt,camera,4,"0.5, 400 steps",0.9972960878191857,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Samsung SmartCam,camera,4,"0.5, 400 steps",0.9972960878191857,0.85625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,0,"0.5, 400 steps",0.413702512254902,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,1,"0.5, 400 steps",0.413702512254902,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,2,"0.5, 400 steps",0.413702512254902,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,3,"0.5, 400 steps",0.413702512254902,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,4,"0.5, 400 steps",0.413702512254902,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,0,"0.1, 400 steps",0.9971345720305665,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,1,"0.1, 400 steps",0.9971345720305665,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,2,"0.1, 400 steps",0.9971345720305665,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,3,"0.1, 400 steps",0.9971345720305665,1.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,SimCam,camera,4,"0.1, 400 steps",0.9971345720305665,1.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,0,"2.0, 400 steps",0.3712218915343915,0.4125
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,1,"2.0, 400 steps",0.3712218915343915,0.55
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,2,"2.0, 400 steps",0.3712218915343915,0.2875
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,3,"2.0, 400 steps",0.3712218915343915,0.3375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,4,"2.0, 400 steps",0.3712218915343915,0.80625
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,0,"0.1, 400 steps",0.9961987137479366,0.475
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,1,"0.1, 400 steps",0.9961987137479366,0.58125
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,2,"0.1, 400 steps",0.9961987137479366,0.1625
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,3,"0.1, 400 steps",0.9961987137479366,0.35
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Sonos One,speaker,4,"0.1, 400 steps",0.9961987137479366,0.8375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,0,"2.0, 100 steps",0.481640625,0.0625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,0,"2.0, 100 steps",0.481640625,0.05625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,1,"2.0, 100 steps",0.481640625,0.0625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,1,"2.0, 100 steps",0.481640625,0.04375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,2,"2.0, 100 steps",0.481640625,0.05625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,2,"2.0, 100 steps",0.481640625,0.06875
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,3,"2.0, 100 steps",0.481640625,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,3,"2.0, 100 steps",0.481640625,0.1375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,4,"2.0, 100 steps",0.481640625,0.40625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,4,"2.0, 100 steps",0.481640625,0.23125
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,0,"0.1, 400 steps",0.9971053936925647,0.06875
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,0,"0.1, 400 steps",0.9971053936925647,0.0875
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,1,"0.1, 400 steps",0.9971053936925647,0.1125
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,1,"0.1, 400 steps",0.9971053936925647,0.0625
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,2,"0.1, 400 steps",0.9971053936925647,0.00625
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,2,"0.1, 400 steps",0.9971053936925647,0.0875
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,3,"0.1, 400 steps",0.9971053936925647,0.00625
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,3,"0.1, 400 steps",0.9971053936925647,0.11875
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,TP-Link Tapo,camera,4,"0.1, 400 steps",0.9971053936925647,0.5875
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link camera,camera,4,"0.1, 400 steps",0.9971053936925647,0.40625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,0,"0.1, 400 steps",0.4797453703703704,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,1,"0.1, 400 steps",0.4797453703703704,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,2,"0.1, 400 steps",0.4797453703703704,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,3,"0.1, 400 steps",0.4797453703703704,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,4,"0.1, 400 steps",0.4797453703703704,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,0,"0.1, 400 steps",0.9969744964262507,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,1,"0.1, 400 steps",0.9969744964262507,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,2,"0.1, 400 steps",0.9969744964262507,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,3,"0.1, 400 steps",0.9969744964262507,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,TP-Link plug,plug,4,"0.1, 400 steps",0.9969744964262507,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,0,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,0,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,0,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,0,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,1,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,1,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,1,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,1,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,2,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,2,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,2,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,2,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,3,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,3,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,3,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,3,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,4,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,4,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,4,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,4,"0.5, 400 steps",0.5829137731481481,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,0,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,0,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,0,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,0,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,1,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,1,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,1,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,1,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,2,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,2,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,2,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,2,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,3,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,3,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,3,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,3,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Gosund plug,plug,4,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Teckin plug,plug,4,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,CIC,Yutron plug,plug,4,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,Deakin,Topersun plug,plug,4,"0.1, 400 steps",0.9954175078900955,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,0,"0.5, 100 steps",0.4967179232804233,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,1,"0.5, 100 steps",0.4967179232804233,0.00625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,2,"0.5, 100 steps",0.4967179232804233,0.00625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,3,"0.5, 100 steps",0.4967179232804233,0.00625
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,4,"0.5, 100 steps",0.4967179232804233,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,0,"2.0, 400 steps",0.9974518465800167,0.0
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,1,"2.0, 400 steps",0.9974518465800167,0.00625
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,2,"2.0, 400 steps",0.9974518465800167,0.00625
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,3,"2.0, 400 steps",0.9974518465800167,0.00625
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,Triby speaker,speaker,4,"2.0, 400 steps",0.9974518465800167,0.0
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,0,"0.5, 400 steps",0.4960648148148148,0.56875
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,1,"0.5, 400 steps",0.4960648148148148,0.925
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,2,"0.5, 400 steps",0.4960648148148148,0.94375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,3,"0.5, 400 steps",0.4960648148148148,0.99375
+mixstyle,held-out models,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,4,"0.5, 400 steps",0.4960648148148148,0.56875
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,0,"0.1, 400 steps",0.9976574386852799,0.225
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,1,"0.1, 400 steps",0.9976574386852799,0.95
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,2,"0.1, 400 steps",0.9976574386852799,0.94375
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,3,"0.1, 400 steps",0.9976574386852799,0.9875
+mixstyle,later days,new model,CIC+Deakin+UNSW,UNSW,iHome plug,plug,4,"0.1, 400 steps",0.9976574386852799,0.4625
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Dot,speaker,0,"0.5, 100 steps",0.43359375000000006,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Spot,speaker,0,"0.5, 100 steps",0.43359375000000006,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Studio,speaker,0,"0.5, 100 steps",0.43359375000000006,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Dot,speaker,1,"0.5, 100 steps",0.43359375000000006,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Spot,speaker,1,"0.5, 100 steps",0.43359375000000006,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Studio,speaker,1,"0.5, 100 steps",0.43359375000000006,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Dot,speaker,2,"0.5, 100 steps",0.43359375000000006,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Spot,speaker,2,"0.5, 100 steps",0.43359375000000006,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Studio,speaker,2,"0.5, 100 steps",0.43359375000000006,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Dot,speaker,3,"0.5, 100 steps",0.43359375000000006,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Spot,speaker,3,"0.5, 100 steps",0.43359375000000006,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Studio,speaker,3,"0.5, 100 steps",0.43359375000000006,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Dot,speaker,4,"0.5, 100 steps",0.43359375000000006,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Spot,speaker,4,"0.5, 100 steps",0.43359375000000006,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Echo Studio,speaker,4,"0.5, 100 steps",0.43359375000000006,0.0
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Echo Dot,speaker,0,"0.1, 400 steps",0.9937996031746031,0.0
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Echo Spot,speaker,0,"0.1, 400 steps",0.9937996031746031,0.0
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Echo Studio,speaker,0,"0.1, 400 steps",0.9937996031746031,0.0
@@ -369,313 +369,313 @@ mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Echo Studio,speaker
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Echo Dot,speaker,4,"0.1, 400 steps",0.9937996031746031,0.0
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Echo Spot,speaker,4,"0.1, 400 steps",0.9937996031746031,0.0
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Echo Studio,speaker,4,"0.1, 400 steps",0.9937996031746031,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amazon plug,plug,0,"0.5, 400 steps",0.1947916666666667,0.8125
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amazon plug,plug,1,"0.5, 400 steps",0.1947916666666667,0.83125
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amazon plug,plug,2,"0.5, 400 steps",0.1947916666666667,0.8125
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amazon plug,plug,3,"0.5, 400 steps",0.1947916666666667,0.80625
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amazon plug,plug,4,"0.5, 400 steps",0.1947916666666667,0.05
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Amazon plug,plug,0,"0.1, 400 steps",0.9919880089717047,0.8125
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Amazon plug,plug,1,"0.1, 400 steps",0.9919880089717047,0.83125
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Amazon plug,plug,2,"0.1, 400 steps",0.9919880089717047,0.8125
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Amazon plug,plug,3,"0.1, 400 steps",0.9919880089717047,0.8125
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amazon plug,plug,0,"0.5, 400 steps",0.18437499999999998,0.8375
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amazon plug,plug,1,"0.5, 400 steps",0.18437499999999998,0.84375
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amazon plug,plug,2,"0.5, 400 steps",0.18437499999999998,0.84375
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amazon plug,plug,3,"0.5, 400 steps",0.18437499999999998,0.84375
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amazon plug,plug,4,"0.5, 400 steps",0.18437499999999998,0.8
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Amazon plug,plug,0,"0.1, 400 steps",0.9919880089717047,0.85625
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Amazon plug,plug,1,"0.1, 400 steps",0.9919880089717047,0.84375
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Amazon plug,plug,2,"0.1, 400 steps",0.9919880089717047,0.84375
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Amazon plug,plug,3,"0.1, 400 steps",0.9919880089717047,0.84375
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Amazon plug,plug,4,"0.1, 400 steps",0.9919880089717047,0.0625
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,0,"0.5, 400 steps",0.1947916666666667,0.9875
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,1,"0.5, 400 steps",0.1947916666666667,0.29375
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,2,"0.5, 400 steps",0.1947916666666667,0.99375
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,3,"0.5, 400 steps",0.1947916666666667,0.20625
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,4,"0.5, 400 steps",0.1947916666666667,0.24375
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,0,"0.1, 400 steps",0.9919880089717047,0.98125
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,1,"0.1, 400 steps",0.9919880089717047,0.375
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,2,"0.1, 400 steps",0.9919880089717047,0.99375
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,3,"0.1, 400 steps",0.9919880089717047,0.23125
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,4,"0.1, 400 steps",0.9919880089717047,0.29375
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,0,"0.5, 400 steps",0.1947916666666667,1.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,1,"0.5, 400 steps",0.1947916666666667,1.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,2,"0.5, 400 steps",0.1947916666666667,0.88125
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,3,"0.5, 400 steps",0.1947916666666667,0.99375
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,4,"0.5, 400 steps",0.1947916666666667,0.99375
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,0,"0.1, 400 steps",0.9919880089717047,1.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,1,"0.1, 400 steps",0.9919880089717047,1.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,2,"0.1, 400 steps",0.9919880089717047,0.88125
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,3,"0.1, 400 steps",0.9919880089717047,0.99375
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,4,"0.1, 400 steps",0.9919880089717047,0.99375
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,0,"0.5, 400 steps",0.1947916666666667,0.01875
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,1,"0.5, 400 steps",0.1947916666666667,0.025
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,2,"0.5, 400 steps",0.1947916666666667,0.99375
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,3,"0.5, 400 steps",0.1947916666666667,0.99375
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,4,"0.5, 400 steps",0.1947916666666667,0.03125
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,0,"0.1, 400 steps",0.9919880089717047,0.0125
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,1,"0.1, 400 steps",0.9919880089717047,0.025
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,2,"0.1, 400 steps",0.9919880089717047,0.99375
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,3,"0.1, 400 steps",0.9919880089717047,1.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,4,"0.1, 400 steps",0.9919880089717047,0.03125
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,0,"0.5, 400 steps",0.1947916666666667,0.7875
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,1,"0.5, 400 steps",0.1947916666666667,0.75625
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,2,"0.5, 400 steps",0.1947916666666667,0.96875
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,3,"0.5, 400 steps",0.1947916666666667,0.7375
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,4,"0.5, 400 steps",0.1947916666666667,0.95
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,0,"0.1, 400 steps",0.9919880089717047,0.7875
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,1,"0.1, 400 steps",0.9919880089717047,0.75625
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,2,"0.1, 400 steps",0.9919880089717047,0.98125
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,3,"0.1, 400 steps",0.9919880089717047,0.8
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,4,"0.1, 400 steps",0.9919880089717047,0.95
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,0,"0.1, 100 steps",0.16339285714285715,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,1,"0.1, 100 steps",0.16339285714285715,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,2,"0.1, 100 steps",0.16339285714285715,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,3,"0.1, 100 steps",0.16339285714285715,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,4,"0.1, 100 steps",0.16339285714285715,0.1625
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,0,"0.5, 400 steps",0.9915874864438529,0.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,1,"0.5, 400 steps",0.9915874864438529,0.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,2,"0.5, 400 steps",0.9915874864438529,0.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,3,"0.5, 400 steps",0.9915874864438529,0.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,4,"0.5, 400 steps",0.9915874864438529,0.95625
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest Mini,speaker,0,"0.5, 400 steps",0.1947916666666667,0.0625
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest Mini,speaker,1,"0.5, 400 steps",0.1947916666666667,0.5375
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest Mini,speaker,2,"0.5, 400 steps",0.1947916666666667,0.26875
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest Mini,speaker,3,"0.5, 400 steps",0.1947916666666667,0.20625
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest Mini,speaker,4,"0.5, 400 steps",0.1947916666666667,0.3
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,0,"0.5, 400 steps",0.18437499999999998,0.99375
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,1,"0.5, 400 steps",0.18437499999999998,0.45
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,2,"0.5, 400 steps",0.18437499999999998,1.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,3,"0.5, 400 steps",0.18437499999999998,0.3125
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,4,"0.5, 400 steps",0.18437499999999998,0.3125
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,0,"0.1, 400 steps",0.9919880089717047,0.9875
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,1,"0.1, 400 steps",0.9919880089717047,0.8
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,2,"0.1, 400 steps",0.9919880089717047,1.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,3,"0.1, 400 steps",0.9919880089717047,0.35
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Amcrest camera,camera,4,"0.1, 400 steps",0.9919880089717047,0.30625
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,0,"0.5, 400 steps",0.18437499999999998,1.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,1,"0.5, 400 steps",0.18437499999999998,0.99375
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,2,"0.5, 400 steps",0.18437499999999998,0.8875
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,3,"0.5, 400 steps",0.18437499999999998,0.9875
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,4,"0.5, 400 steps",0.18437499999999998,0.99375
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,0,"0.1, 400 steps",0.9919880089717047,0.99375
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,1,"0.1, 400 steps",0.9919880089717047,0.99375
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,2,"0.1, 400 steps",0.9919880089717047,0.89375
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,3,"0.1, 400 steps",0.9919880089717047,0.9875
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Arlo Q,camera,4,"0.1, 400 steps",0.9919880089717047,0.9875
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,0,"0.5, 400 steps",0.18437499999999998,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,1,"0.5, 400 steps",0.18437499999999998,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,2,"0.5, 400 steps",0.18437499999999998,1.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,3,"0.5, 400 steps",0.18437499999999998,0.9875
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,4,"0.5, 400 steps",0.18437499999999998,0.00625
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,0,"0.1, 400 steps",0.9919880089717047,0.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,1,"0.1, 400 steps",0.9919880089717047,0.00625
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,2,"0.1, 400 steps",0.9919880089717047,1.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,3,"0.1, 400 steps",0.9919880089717047,0.9625
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Borun camera,camera,4,"0.1, 400 steps",0.9919880089717047,0.00625
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,0,"0.5, 400 steps",0.18437499999999998,0.775
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,1,"0.5, 400 steps",0.18437499999999998,0.11875
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,2,"0.5, 400 steps",0.18437499999999998,0.99375
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,3,"0.5, 400 steps",0.18437499999999998,0.70625
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,4,"0.5, 400 steps",0.18437499999999998,0.975
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,0,"0.1, 400 steps",0.9919880089717047,0.76875
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,1,"0.1, 400 steps",0.9919880089717047,0.7625
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,2,"0.1, 400 steps",0.9919880089717047,0.99375
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,3,"0.1, 400 steps",0.9919880089717047,0.925
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,D-Link camera,camera,4,"0.1, 400 steps",0.9919880089717047,0.975
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,0,"0.1, 100 steps",0.17254464285714285,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,1,"0.1, 100 steps",0.17254464285714285,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,2,"0.1, 100 steps",0.17254464285714285,0.00625
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,3,"0.1, 100 steps",0.17254464285714285,0.00625
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,4,"0.1, 100 steps",0.17254464285714285,0.05
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,0,"0.1, 400 steps",0.9915874864438529,0.00625
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,1,"0.1, 400 steps",0.9915874864438529,0.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,2,"0.1, 400 steps",0.9915874864438529,0.00625
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,3,"0.1, 400 steps",0.9915874864438529,0.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Nest camera,camera,4,"0.1, 400 steps",0.9915874864438529,0.10625
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest Mini,speaker,0,"0.5, 400 steps",0.18437499999999998,0.075
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest Mini,speaker,1,"0.5, 400 steps",0.18437499999999998,0.5875
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest Mini,speaker,2,"0.5, 400 steps",0.18437499999999998,0.1125
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest Mini,speaker,3,"0.5, 400 steps",0.18437499999999998,0.16875
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Nest Mini,speaker,4,"0.5, 400 steps",0.18437499999999998,0.23125
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Nest Mini,speaker,0,"0.1, 400 steps",0.9919880089717047,0.0625
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Nest Mini,speaker,1,"0.1, 400 steps",0.9919880089717047,0.6375
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Nest Mini,speaker,2,"0.1, 400 steps",0.9919880089717047,0.25
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Nest Mini,speaker,3,"0.1, 400 steps",0.9919880089717047,0.125
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Nest Mini,speaker,4,"0.1, 400 steps",0.9919880089717047,0.25
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,HeimVision camera,camera,0,"0.5, 400 steps",0.1947916666666667,1.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,HeimVision camera,camera,1,"0.5, 400 steps",0.1947916666666667,0.99375
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,HeimVision camera,camera,2,"0.5, 400 steps",0.1947916666666667,0.95625
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,HeimVision camera,camera,3,"0.5, 400 steps",0.1947916666666667,0.01875
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,HeimVision camera,camera,4,"0.5, 400 steps",0.1947916666666667,0.99375
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Nest Mini,speaker,1,"0.1, 400 steps",0.9919880089717047,0.575
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Nest Mini,speaker,2,"0.1, 400 steps",0.9919880089717047,0.1125
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Nest Mini,speaker,3,"0.1, 400 steps",0.9919880089717047,0.16875
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Nest Mini,speaker,4,"0.1, 400 steps",0.9919880089717047,0.28125
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,HeimVision camera,camera,0,"0.5, 400 steps",0.18437499999999998,1.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,HeimVision camera,camera,1,"0.5, 400 steps",0.18437499999999998,1.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,HeimVision camera,camera,2,"0.5, 400 steps",0.18437499999999998,1.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,HeimVision camera,camera,3,"0.5, 400 steps",0.18437499999999998,0.025
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,HeimVision camera,camera,4,"0.5, 400 steps",0.18437499999999998,1.0
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,HeimVision camera,camera,0,"0.1, 400 steps",0.9919880089717047,1.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,HeimVision camera,camera,1,"0.1, 400 steps",0.9919880089717047,0.99375
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,HeimVision camera,camera,2,"0.1, 400 steps",0.9919880089717047,0.95625
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,HeimVision camera,camera,3,"0.1, 400 steps",0.9919880089717047,0.0375
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,HeimVision camera,camera,4,"0.1, 400 steps",0.9919880089717047,0.99375
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Home Eye camera,camera,0,"0.5, 400 steps",0.1947916666666667,1.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Home Eye camera,camera,1,"0.5, 400 steps",0.1947916666666667,1.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Home Eye camera,camera,2,"0.5, 400 steps",0.1947916666666667,0.76875
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Home Eye camera,camera,3,"0.5, 400 steps",0.1947916666666667,0.7875
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Home Eye camera,camera,4,"0.5, 400 steps",0.1947916666666667,1.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,HeimVision camera,camera,1,"0.1, 400 steps",0.9919880089717047,1.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,HeimVision camera,camera,2,"0.1, 400 steps",0.9919880089717047,1.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,HeimVision camera,camera,3,"0.1, 400 steps",0.9919880089717047,0.15625
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,HeimVision camera,camera,4,"0.1, 400 steps",0.9919880089717047,1.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Home Eye camera,camera,0,"0.5, 400 steps",0.18437499999999998,1.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Home Eye camera,camera,1,"0.5, 400 steps",0.18437499999999998,1.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Home Eye camera,camera,2,"0.5, 400 steps",0.18437499999999998,0.89375
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Home Eye camera,camera,3,"0.5, 400 steps",0.18437499999999998,0.88125
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Home Eye camera,camera,4,"0.5, 400 steps",0.18437499999999998,1.0
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Home Eye camera,camera,0,"0.1, 400 steps",0.9919880089717047,1.0
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Home Eye camera,camera,1,"0.1, 400 steps",0.9919880089717047,1.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Home Eye camera,camera,2,"0.1, 400 steps",0.9919880089717047,0.75625
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Home Eye camera,camera,3,"0.1, 400 steps",0.9919880089717047,0.8375
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Home Eye camera,camera,2,"0.1, 400 steps",0.9919880089717047,0.89375
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Home Eye camera,camera,3,"0.1, 400 steps",0.9919880089717047,0.88125
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Home Eye camera,camera,4,"0.1, 400 steps",0.9919880089717047,1.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Luohe camera,camera,0,"0.5, 400 steps",0.1947916666666667,1.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Luohe camera,camera,1,"0.5, 400 steps",0.1947916666666667,1.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Luohe camera,camera,2,"0.5, 400 steps",0.1947916666666667,1.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Luohe camera,camera,3,"0.5, 400 steps",0.1947916666666667,1.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Luohe camera,camera,4,"0.5, 400 steps",0.1947916666666667,1.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Luohe camera,camera,0,"0.5, 400 steps",0.18437499999999998,1.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Luohe camera,camera,1,"0.5, 400 steps",0.18437499999999998,1.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Luohe camera,camera,2,"0.5, 400 steps",0.18437499999999998,1.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Luohe camera,camera,3,"0.5, 400 steps",0.18437499999999998,1.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Luohe camera,camera,4,"0.5, 400 steps",0.18437499999999998,1.0
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Luohe camera,camera,0,"0.1, 400 steps",0.9919880089717047,1.0
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Luohe camera,camera,1,"0.1, 400 steps",0.9919880089717047,1.0
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Luohe camera,camera,2,"0.1, 400 steps",0.9919880089717047,1.0
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Luohe camera,camera,3,"0.1, 400 steps",0.9919880089717047,1.0
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Luohe camera,camera,4,"0.1, 400 steps",0.9919880089717047,1.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,0,"0.1, 400 steps",0.1498263888888889,0.58125
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,1,"0.1, 400 steps",0.1498263888888889,0.225
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,2,"0.1, 400 steps",0.1498263888888889,0.5625
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,3,"0.1, 400 steps",0.1498263888888889,0.60625
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,4,"0.1, 400 steps",0.1498263888888889,0.68125
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,0,"0.1, 400 steps",0.9908647486772487,0.58125
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,1,"0.1, 400 steps",0.9908647486772487,0.225
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,2,"0.1, 400 steps",0.9908647486772487,0.5625
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,3,"0.1, 400 steps",0.9908647486772487,0.60625
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,4,"0.1, 400 steps",0.9908647486772487,0.68125
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,SimCam,camera,0,"0.5, 400 steps",0.1947916666666667,1.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,SimCam,camera,1,"0.5, 400 steps",0.1947916666666667,1.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,SimCam,camera,2,"0.5, 400 steps",0.1947916666666667,1.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,SimCam,camera,3,"0.5, 400 steps",0.1947916666666667,1.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,SimCam,camera,4,"0.5, 400 steps",0.1947916666666667,1.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,0,"2.0, 100 steps",0.16371527777777778,0.65625
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,1,"2.0, 100 steps",0.16371527777777778,0.11875
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,2,"2.0, 100 steps",0.16371527777777778,0.3125
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,3,"2.0, 100 steps",0.16371527777777778,0.61875
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,4,"2.0, 100 steps",0.16371527777777778,0.69375
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,0,"0.1, 400 steps",0.9908647486772487,0.64375
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,1,"0.1, 400 steps",0.9908647486772487,0.2625
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,2,"0.1, 400 steps",0.9908647486772487,0.6125
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,3,"0.1, 400 steps",0.9908647486772487,0.5375
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Netatmo camera,camera,4,"0.1, 400 steps",0.9908647486772487,0.7
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,SimCam,camera,0,"0.5, 400 steps",0.18437499999999998,1.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,SimCam,camera,1,"0.5, 400 steps",0.18437499999999998,1.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,SimCam,camera,2,"0.5, 400 steps",0.18437499999999998,1.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,SimCam,camera,3,"0.5, 400 steps",0.18437499999999998,1.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,SimCam,camera,4,"0.5, 400 steps",0.18437499999999998,1.0
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,SimCam,camera,0,"0.1, 400 steps",0.9919880089717047,1.0
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,SimCam,camera,1,"0.1, 400 steps",0.9919880089717047,1.0
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,SimCam,camera,2,"0.1, 400 steps",0.9919880089717047,1.0
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,SimCam,camera,3,"0.1, 400 steps",0.9919880089717047,1.0
 mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,SimCam,camera,4,"0.1, 400 steps",0.9919880089717047,1.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,0,"0.5, 400 steps",0.1947916666666667,0.16875
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,1,"0.5, 400 steps",0.1947916666666667,0.21875
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,2,"0.5, 400 steps",0.1947916666666667,0.1375
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,3,"0.5, 400 steps",0.1947916666666667,0.35625
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,4,"0.5, 400 steps",0.1947916666666667,0.24375
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,0,"0.1, 400 steps",0.9919880089717047,0.1875
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,1,"0.1, 400 steps",0.9919880089717047,0.2375
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,2,"0.1, 400 steps",0.9919880089717047,0.1375
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,3,"0.1, 400 steps",0.9919880089717047,0.225
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,4,"0.1, 400 steps",0.9919880089717047,0.2875
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,0,"2.0, 400 steps",0.2564236111111111,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,0,"2.0, 400 steps",0.2564236111111111,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,0,"2.0, 400 steps",0.2564236111111111,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,1,"2.0, 400 steps",0.2564236111111111,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,1,"2.0, 400 steps",0.2564236111111111,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,1,"2.0, 400 steps",0.2564236111111111,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,2,"2.0, 400 steps",0.2564236111111111,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,2,"2.0, 400 steps",0.2564236111111111,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,2,"2.0, 400 steps",0.2564236111111111,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,3,"2.0, 400 steps",0.2564236111111111,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,3,"2.0, 400 steps",0.2564236111111111,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,3,"2.0, 400 steps",0.2564236111111111,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,4,"2.0, 400 steps",0.2564236111111111,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,4,"2.0, 400 steps",0.2564236111111111,0.0
-mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,4,"2.0, 400 steps",0.2564236111111111,0.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,0,"0.1, 100 steps",0.9875992063492064,0.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,0,"0.1, 100 steps",0.9875992063492064,0.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,0,"0.1, 100 steps",0.9875992063492064,0.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,1,"0.1, 100 steps",0.9875992063492064,0.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,1,"0.1, 100 steps",0.9875992063492064,0.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,1,"0.1, 100 steps",0.9875992063492064,0.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,2,"0.1, 100 steps",0.9875992063492064,0.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,2,"0.1, 100 steps",0.9875992063492064,0.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,2,"0.1, 100 steps",0.9875992063492064,0.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,3,"0.1, 100 steps",0.9875992063492064,0.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,3,"0.1, 100 steps",0.9875992063492064,0.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,3,"0.1, 100 steps",0.9875992063492064,0.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,4,"0.1, 100 steps",0.9875992063492064,0.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,4,"0.1, 100 steps",0.9875992063492064,0.0
-mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,4,"0.1, 100 steps",0.9875992063492064,0.0
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,0,"2.0, 400 steps",0.357063492063492,0.584375
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,1,"2.0, 400 steps",0.357063492063492,0.94375
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,2,"2.0, 400 steps",0.357063492063492,0.828125
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,3,"2.0, 400 steps",0.357063492063492,0.83125
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,4,"2.0, 400 steps",0.357063492063492,0.9625
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,0,"0.5, 400 steps",0.9910840809753854,0.678125
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,1,"0.5, 400 steps",0.9910840809753854,0.953125
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,2,"0.5, 400 steps",0.9910840809753854,0.8875
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,3,"0.5, 400 steps",0.9910840809753854,0.815625
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,4,"0.5, 400 steps",0.9910840809753854,0.94375
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,0,"2.0, 400 steps",0.5264194139194139,0.0
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,1,"2.0, 400 steps",0.5264194139194139,0.01875
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,2,"2.0, 400 steps",0.5264194139194139,0.69375
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,3,"2.0, 400 steps",0.5264194139194139,0.0
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,4,"2.0, 400 steps",0.5264194139194139,0.85
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,0,"2.0, 400 steps",0.9907304108934544,0.0
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,1,"2.0, 400 steps",0.9907304108934544,0.01875
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,2,"2.0, 400 steps",0.9907304108934544,0.69375
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,3,"2.0, 400 steps",0.9907304108934544,0.0
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,4,"2.0, 400 steps",0.9907304108934544,0.85
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,0,"0.5, 100 steps",0.5377976190476191,1.0
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,1,"0.5, 100 steps",0.5377976190476191,1.0
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,2,"0.5, 100 steps",0.5377976190476191,1.0
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,3,"0.5, 100 steps",0.5377976190476191,1.0
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,4,"0.5, 100 steps",0.5377976190476191,1.0
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,0,"0.1, 400 steps",0.9898576604554865,1.0
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,1,"0.1, 400 steps",0.9898576604554865,1.0
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,2,"0.1, 400 steps",0.9898576604554865,1.0
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,3,"0.1, 400 steps",0.9898576604554865,1.0
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,4,"0.1, 400 steps",0.9898576604554865,1.0
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,0,"2.0, 100 steps",0.5788690476190477,0.0
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,1,"2.0, 100 steps",0.5788690476190477,0.075
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,2,"2.0, 100 steps",0.5788690476190477,0.06875
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,3,"2.0, 100 steps",0.5788690476190477,0.11875
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,4,"2.0, 100 steps",0.5788690476190477,0.075
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,0,"0.5, 400 steps",0.988421201814059,0.0625
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,1,"0.5, 400 steps",0.988421201814059,0.15625
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,2,"0.5, 400 steps",0.988421201814059,0.3
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,3,"0.5, 400 steps",0.988421201814059,0.5
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,4,"0.5, 400 steps",0.988421201814059,0.1125
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,0,"0.5, 100 steps",0.5296180555555555,0.0
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,1,"0.5, 100 steps",0.5296180555555555,0.0
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,2,"0.5, 100 steps",0.5296180555555555,0.0
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,3,"0.5, 100 steps",0.5296180555555555,0.0
-mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,4,"0.5, 100 steps",0.5296180555555555,0.0
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,0,"0.1, 400 steps",0.9902000661375662,0.0
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,1,"0.1, 400 steps",0.9902000661375662,0.0
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,2,"0.1, 400 steps",0.9902000661375662,0.0
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,3,"0.1, 400 steps",0.9902000661375662,0.0
-mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,4,"0.1, 400 steps",0.9902000661375662,0.0
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,0,"0.1, 400 steps",0.30336538461538465,0.3
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,1,"0.1, 400 steps",0.30336538461538465,0.15625
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,2,"0.1, 400 steps",0.30336538461538465,0.09375
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,3,"0.1, 400 steps",0.30336538461538465,0.1875
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,4,"0.1, 400 steps",0.30336538461538465,0.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,0,"0.1, 100 steps",0.9923076923076923,0.4875
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,1,"0.1, 100 steps",0.9923076923076923,0.15625
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,2,"0.1, 100 steps",0.9923076923076923,0.18125
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,3,"0.1, 100 steps",0.9923076923076923,0.15625
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,4,"0.1, 100 steps",0.9923076923076923,0.05625
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,0,"0.1, 100 steps",0.519417735042735,0.0
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,1,"0.1, 100 steps",0.519417735042735,0.0
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,2,"0.1, 100 steps",0.519417735042735,0.0
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,3,"0.1, 100 steps",0.519417735042735,0.0
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,4,"0.1, 100 steps",0.519417735042735,0.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,0,"0.1, 400 steps",0.9877777777777778,0.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,1,"0.1, 400 steps",0.9877777777777778,0.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,2,"0.1, 400 steps",0.9877777777777778,0.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,3,"0.1, 400 steps",0.9877777777777778,0.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,4,"0.1, 400 steps",0.9877777777777778,0.0
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,0,"0.5, 100 steps",0.5590277777777777,1.0
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,1,"0.5, 100 steps",0.5590277777777777,0.99375
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,2,"0.5, 100 steps",0.5590277777777777,1.0
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,3,"0.5, 100 steps",0.5590277777777777,1.0
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,4,"0.5, 100 steps",0.5590277777777777,1.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,0,"0.1, 400 steps",0.9888888888888889,1.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,1,"0.1, 400 steps",0.9888888888888889,1.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,2,"0.1, 400 steps",0.9888888888888889,1.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,3,"0.1, 400 steps",0.9888888888888889,1.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,4,"0.1, 400 steps",0.9888888888888889,1.0
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,0,"0.1, 100 steps",0.519417735042735,1.0
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,1,"0.1, 100 steps",0.519417735042735,1.0
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,2,"0.1, 100 steps",0.519417735042735,1.0
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,3,"0.1, 100 steps",0.519417735042735,1.0
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,4,"0.1, 100 steps",0.519417735042735,1.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,0,"0.1, 400 steps",0.9877777777777778,1.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,1,"0.1, 400 steps",0.9877777777777778,1.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,2,"0.1, 400 steps",0.9877777777777778,1.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,3,"0.1, 400 steps",0.9877777777777778,1.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,4,"0.1, 400 steps",0.9877777777777778,1.0
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,0,"0.1, 400 steps",0.5998421717171717,0.9375
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,1,"0.1, 400 steps",0.5998421717171717,0.86875
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,2,"0.1, 400 steps",0.5998421717171717,0.9
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,3,"0.1, 400 steps",0.5998421717171717,0.83125
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,4,"0.1, 400 steps",0.5998421717171717,0.85
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,0,"0.1, 100 steps",0.98989898989899,0.9375
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,1,"0.1, 100 steps",0.98989898989899,0.9375
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,2,"0.1, 100 steps",0.98989898989899,0.8875
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,3,"0.1, 100 steps",0.98989898989899,0.7625
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,4,"0.1, 100 steps",0.98989898989899,0.86875
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,0,"0.5, 100 steps",0.540625,0.68125
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,1,"0.5, 100 steps",0.540625,0.06875
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,2,"0.5, 100 steps",0.540625,0.70625
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,3,"0.5, 100 steps",0.540625,0.79375
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,4,"0.5, 100 steps",0.540625,0.4
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,0,"0.1, 400 steps",0.9922222222222222,0.74375
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,1,"0.1, 400 steps",0.9922222222222222,0.74375
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,2,"0.1, 400 steps",0.9922222222222222,0.7875
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,3,"0.1, 400 steps",0.9922222222222222,0.7625
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,4,"0.1, 400 steps",0.9922222222222222,0.38125
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,0,"0.1, 100 steps",0.563888888888889,0.825
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,1,"0.1, 100 steps",0.563888888888889,0.55625
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,2,"0.1, 100 steps",0.563888888888889,0.41875
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,3,"0.1, 100 steps",0.563888888888889,0.94375
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,4,"0.1, 100 steps",0.563888888888889,0.925
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,0,"0.1, 400 steps",0.9900000000000001,0.81875
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,1,"0.1, 400 steps",0.9900000000000001,0.575
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,2,"0.1, 400 steps",0.9900000000000001,0.2625
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,3,"0.1, 400 steps",0.9900000000000001,0.78125
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,4,"0.1, 400 steps",0.9900000000000001,0.9
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,0,"0.1, 100 steps",0.519417735042735,0.0
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,1,"0.1, 100 steps",0.519417735042735,0.0
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,2,"0.1, 100 steps",0.519417735042735,0.0
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,3,"0.1, 100 steps",0.519417735042735,0.00625
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,4,"0.1, 100 steps",0.519417735042735,0.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,0,"0.1, 400 steps",0.9877777777777778,0.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,1,"0.1, 400 steps",0.9877777777777778,0.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,2,"0.1, 400 steps",0.9877777777777778,0.0
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,3,"0.1, 400 steps",0.9877777777777778,0.01875
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,4,"0.1, 400 steps",0.9877777777777778,0.0
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,0,"0.1, 100 steps",0.519417735042735,0.00625
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,1,"0.1, 100 steps",0.519417735042735,0.0125
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,2,"0.1, 100 steps",0.519417735042735,0.05
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,3,"0.1, 100 steps",0.519417735042735,0.00625
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,4,"0.1, 100 steps",0.519417735042735,0.0125
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,0,"0.1, 400 steps",0.9877777777777778,0.00625
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,1,"0.1, 400 steps",0.9877777777777778,0.0125
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,2,"0.1, 400 steps",0.9877777777777778,0.01875
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,3,"0.1, 400 steps",0.9877777777777778,0.00625
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,4,"0.1, 400 steps",0.9877777777777778,0.00625
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,0,"0.1, 100 steps",0.519417735042735,0.1375
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,1,"0.1, 100 steps",0.519417735042735,0.075
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,2,"0.1, 100 steps",0.519417735042735,0.04375
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,3,"0.1, 100 steps",0.519417735042735,0.0625
-mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,4,"0.1, 100 steps",0.519417735042735,0.85625
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,0,"0.1, 400 steps",0.9877777777777778,0.11875
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,1,"0.1, 400 steps",0.9877777777777778,0.06875
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,2,"0.1, 400 steps",0.9877777777777778,0.03125
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,3,"0.1, 400 steps",0.9877777777777778,0.05625
-mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,4,"0.1, 400 steps",0.9877777777777778,0.1125
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,0,"0.5, 400 steps",0.18437499999999998,0.15
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,1,"0.5, 400 steps",0.18437499999999998,0.33125
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,2,"0.5, 400 steps",0.18437499999999998,0.025
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,3,"0.5, 400 steps",0.18437499999999998,0.5375
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,4,"0.5, 400 steps",0.18437499999999998,0.38125
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,0,"0.1, 400 steps",0.9919880089717047,0.19375
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,1,"0.1, 400 steps",0.9919880089717047,0.38125
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,2,"0.1, 400 steps",0.9919880089717047,0.0625
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,3,"0.1, 400 steps",0.9919880089717047,0.45
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Sonos One,speaker,4,"0.1, 400 steps",0.9919880089717047,0.38125
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,0,"0.1, 100 steps",0.24565972222222224,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,0,"0.1, 100 steps",0.24565972222222224,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,0,"0.1, 100 steps",0.24565972222222224,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,1,"0.1, 100 steps",0.24565972222222224,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,1,"0.1, 100 steps",0.24565972222222224,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,1,"0.1, 100 steps",0.24565972222222224,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,2,"0.1, 100 steps",0.24565972222222224,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,2,"0.1, 100 steps",0.24565972222222224,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,2,"0.1, 100 steps",0.24565972222222224,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,3,"0.1, 100 steps",0.24565972222222224,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,3,"0.1, 100 steps",0.24565972222222224,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,3,"0.1, 100 steps",0.24565972222222224,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,4,"0.1, 100 steps",0.24565972222222224,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,4,"0.1, 100 steps",0.24565972222222224,0.0
+mixstyle,held-out models,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,4,"0.1, 100 steps",0.24565972222222224,0.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,0,"0.1, 400 steps",0.9885912698412698,0.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,0,"0.1, 400 steps",0.9885912698412698,0.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,0,"0.1, 400 steps",0.9885912698412698,0.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,1,"0.1, 400 steps",0.9885912698412698,0.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,1,"0.1, 400 steps",0.9885912698412698,0.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,1,"0.1, 400 steps",0.9885912698412698,0.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,2,"0.1, 400 steps",0.9885912698412698,0.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,2,"0.1, 400 steps",0.9885912698412698,0.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,2,"0.1, 400 steps",0.9885912698412698,0.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,3,"0.1, 400 steps",0.9885912698412698,0.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,3,"0.1, 400 steps",0.9885912698412698,0.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,3,"0.1, 400 steps",0.9885912698412698,0.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Gosund plug,plug,4,"0.1, 400 steps",0.9885912698412698,0.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Teckin plug,plug,4,"0.1, 400 steps",0.9885912698412698,0.0
+mixstyle,later days,"new model, new network",Deakin+UNSW,CIC,Yutron plug,plug,4,"0.1, 400 steps",0.9885912698412698,0.0
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,0,"2.0, 100 steps",0.45265873015873015,0.84375
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,1,"2.0, 100 steps",0.45265873015873015,0.990625
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,2,"2.0, 100 steps",0.45265873015873015,0.878125
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,3,"2.0, 100 steps",0.45265873015873015,0.940625
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,4,"2.0, 100 steps",0.45265873015873015,0.959375
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,0,"0.1, 400 steps",0.9975457211870257,0.71875
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,1,"0.1, 400 steps",0.9975457211870257,0.921875
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,2,"0.1, 400 steps",0.9975457211870257,0.8
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,3,"0.1, 400 steps",0.9975457211870257,0.828125
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Echo Show,speaker,4,"0.1, 400 steps",0.9975457211870257,0.88125
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,0,"0.1, 400 steps",0.5419757326007325,0.01875
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,1,"0.1, 400 steps",0.5419757326007325,0.76875
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,2,"0.1, 400 steps",0.5419757326007325,0.375
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,3,"0.1, 400 steps",0.5419757326007325,0.06875
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,4,"0.1, 400 steps",0.5419757326007325,0.94375
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,0,"0.1, 400 steps",0.994794155120242,0.01875
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,1,"0.1, 400 steps",0.994794155120242,0.76875
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,2,"0.1, 400 steps",0.994794155120242,0.375
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,3,"0.1, 400 steps",0.994794155120242,0.06875
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Netatmo camera,camera,4,"0.1, 400 steps",0.994794155120242,0.94375
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,0,"0.5, 100 steps",0.5175595238095237,1.0
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,1,"0.5, 100 steps",0.5175595238095237,1.0
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,2,"0.5, 100 steps",0.5175595238095237,1.0
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,3,"0.5, 100 steps",0.5175595238095237,1.0
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,4,"0.5, 100 steps",0.5175595238095237,1.0
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,0,"0.1, 100 steps",0.9969098146504979,1.0
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,1,"0.1, 100 steps",0.9969098146504979,1.0
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,2,"0.1, 100 steps",0.9969098146504979,1.0
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,3,"0.1, 100 steps",0.9969098146504979,1.0
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Samsung Pan/Tilt,camera,4,"0.1, 100 steps",0.9969098146504979,1.0
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,0,"0.5, 100 steps",0.5772321428571429,0.0
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,1,"0.5, 100 steps",0.5772321428571429,0.0
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,2,"0.5, 100 steps",0.5772321428571429,0.06875
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,3,"0.5, 100 steps",0.5772321428571429,0.0875
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,4,"0.5, 100 steps",0.5772321428571429,0.0625
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,0,"0.1, 400 steps",0.9966918785057883,0.05625
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,1,"0.1, 400 steps",0.9966918785057883,0.09375
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,2,"0.1, 400 steps",0.9966918785057883,0.2
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,3,"0.1, 400 steps",0.9966918785057883,0.50625
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,TP-Link Tapo,camera,4,"0.1, 400 steps",0.9966918785057883,0.1875
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,0,"2.0, 400 steps",0.4559920634920635,0.0
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,1,"2.0, 400 steps",0.4559920634920635,0.0
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,2,"2.0, 400 steps",0.4559920634920635,0.0
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,3,"2.0, 400 steps",0.4559920634920635,0.0
+mixstyle,held-out models,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,4,"2.0, 400 steps",0.4559920634920635,0.0
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,0,"0.5, 400 steps",0.9968667328042328,0.0
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,1,"0.5, 400 steps",0.9968667328042328,0.0
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,2,"0.5, 400 steps",0.9968667328042328,0.0
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,3,"0.5, 400 steps",0.9968667328042328,0.0
+mixstyle,later days,"new model, new network",CIC+UNSW,Deakin,Topersun plug,plug,4,"0.5, 400 steps",0.9968667328042328,0.0
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,0,"0.1, 400 steps",0.2916666666666667,0.69375
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,1,"0.1, 400 steps",0.2916666666666667,0.23125
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,2,"0.1, 400 steps",0.2916666666666667,0.85
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,3,"0.1, 400 steps",0.2916666666666667,0.30625
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,4,"0.1, 400 steps",0.2916666666666667,0.36875
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,0,"0.1, 100 steps",1.0,0.69375
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,1,"0.1, 100 steps",1.0,0.6875
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,2,"0.1, 100 steps",1.0,0.85
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,3,"0.1, 100 steps",1.0,0.6125
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Amazon Echo,speaker,4,"0.1, 100 steps",1.0,0.15625
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,0,"0.1, 100 steps",0.5140491452991452,0.0
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,1,"0.1, 100 steps",0.5140491452991452,0.0
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,2,"0.1, 100 steps",0.5140491452991452,0.0
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,3,"0.1, 100 steps",0.5140491452991452,0.0
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,4,"0.1, 100 steps",0.5140491452991452,0.0
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,0,"2.0, 100 steps",1.0,0.0
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,1,"2.0, 100 steps",1.0,0.0
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,2,"2.0, 100 steps",1.0,0.0
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,3,"2.0, 100 steps",1.0,0.0
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Belkin Wemo switch,plug,4,"2.0, 100 steps",1.0,0.0
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,0,"0.1, 400 steps",0.5321180555555556,1.0
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,1,"0.1, 400 steps",0.5321180555555556,1.0
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,2,"0.1, 400 steps",0.5321180555555556,1.0
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,3,"0.1, 400 steps",0.5321180555555556,0.96875
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,4,"0.1, 400 steps",0.5321180555555556,1.0
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,0,"0.1, 400 steps",1.0,1.0
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,1,"0.1, 400 steps",1.0,1.0
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,2,"0.1, 400 steps",1.0,1.0
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,3,"0.1, 400 steps",1.0,0.96875
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Dropcam,camera,4,"0.1, 400 steps",1.0,1.0
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,0,"0.1, 100 steps",0.5140491452991452,0.99375
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,1,"0.1, 100 steps",0.5140491452991452,1.0
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,2,"0.1, 100 steps",0.5140491452991452,1.0
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,3,"0.1, 100 steps",0.5140491452991452,1.0
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,4,"0.1, 100 steps",0.5140491452991452,1.0
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,0,"2.0, 100 steps",1.0,0.99375
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,1,"2.0, 100 steps",1.0,1.0
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,2,"2.0, 100 steps",1.0,1.0
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,3,"2.0, 100 steps",1.0,1.0
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Insteon camera,camera,4,"2.0, 100 steps",1.0,1.0
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,0,"0.1, 100 steps",0.5866792929292929,0.8875
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,1,"0.1, 100 steps",0.5866792929292929,0.90625
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,2,"0.1, 100 steps",0.5866792929292929,0.9
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,3,"0.1, 100 steps",0.5866792929292929,0.75
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,4,"0.1, 100 steps",0.5866792929292929,0.88125
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,0,"0.1, 400 steps",1.0,0.9
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,1,"0.1, 400 steps",1.0,0.89375
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,2,"0.1, 400 steps",1.0,0.94375
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,3,"0.1, 400 steps",1.0,0.75625
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Netatmo camera,camera,4,"0.1, 400 steps",1.0,0.85625
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,0,"2.0, 100 steps",0.5232638888888889,0.84375
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,1,"2.0, 100 steps",0.5232638888888889,0.10625
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,2,"2.0, 100 steps",0.5232638888888889,0.70625
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,3,"2.0, 100 steps",0.5232638888888889,0.8125
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,4,"2.0, 100 steps",0.5232638888888889,0.575
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,0,"0.1, 400 steps",1.0,0.85625
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,1,"0.1, 400 steps",1.0,0.85
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,2,"0.1, 400 steps",1.0,0.85
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,3,"0.1, 400 steps",1.0,0.8625
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Samsung SmartCam,camera,4,"0.1, 400 steps",1.0,0.65625
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,0,"2.0, 400 steps",0.5307291666666667,0.93125
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,1,"2.0, 400 steps",0.5307291666666667,0.55
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,2,"2.0, 400 steps",0.5307291666666667,0.41875
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,3,"2.0, 400 steps",0.5307291666666667,1.0
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,4,"2.0, 400 steps",0.5307291666666667,0.98125
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,0,"0.5, 400 steps",1.0,0.81875
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,1,"0.5, 400 steps",1.0,0.85
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,2,"0.5, 400 steps",1.0,0.4125
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,3,"0.5, 400 steps",1.0,0.89375
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link camera,camera,4,"0.5, 400 steps",1.0,0.925
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,0,"0.1, 100 steps",0.5140491452991452,0.0
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,1,"0.1, 100 steps",0.5140491452991452,0.0
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,2,"0.1, 100 steps",0.5140491452991452,0.0
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,3,"0.1, 100 steps",0.5140491452991452,0.0125
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,4,"0.1, 100 steps",0.5140491452991452,0.0
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,0,"2.0, 100 steps",1.0,0.0
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,1,"2.0, 100 steps",1.0,0.0
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,2,"2.0, 100 steps",1.0,0.0
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,3,"2.0, 100 steps",1.0,0.00625
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,TP-Link plug,plug,4,"2.0, 100 steps",1.0,0.0
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,0,"0.1, 100 steps",0.5140491452991452,0.00625
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,1,"0.1, 100 steps",0.5140491452991452,0.0125
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,2,"0.1, 100 steps",0.5140491452991452,0.0125
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,3,"0.1, 100 steps",0.5140491452991452,0.00625
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,4,"0.1, 100 steps",0.5140491452991452,0.00625
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,0,"2.0, 100 steps",1.0,0.00625
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,1,"2.0, 100 steps",1.0,0.0125
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,2,"2.0, 100 steps",1.0,0.0125
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,3,"2.0, 100 steps",1.0,0.00625
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,Triby speaker,speaker,4,"2.0, 100 steps",1.0,0.00625
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,0,"0.1, 100 steps",0.5140491452991452,0.1125
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,1,"0.1, 100 steps",0.5140491452991452,0.24375
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,2,"0.1, 100 steps",0.5140491452991452,0.11875
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,3,"0.1, 100 steps",0.5140491452991452,0.0625
+mixstyle,held-out models,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,4,"0.1, 100 steps",0.5140491452991452,0.1125
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,0,"2.0, 100 steps",1.0,0.1125
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,1,"2.0, 100 steps",1.0,0.06875
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,2,"2.0, 100 steps",1.0,0.06875
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,3,"2.0, 100 steps",1.0,0.04375
+mixstyle,later days,"new model, new network",CIC+Deakin,UNSW,iHome plug,plug,4,"2.0, 100 steps",1.0,0.09375

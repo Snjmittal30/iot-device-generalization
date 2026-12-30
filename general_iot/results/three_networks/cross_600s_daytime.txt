@@ -109,3 +109,5 @@ network       product                held_out_unit  recall
  Deakin     Echo Show                  Echo Show B     1.0
  Deakin Topersun plug              Topersun plug A     1.0
  Deakin Topersun plug              Topersun plug B     1.0
+
+5. ACTIVE DAYS AGAINST IDLE NIGHTS, same network: camera / plug / speaker recall and false alarms (1% target)

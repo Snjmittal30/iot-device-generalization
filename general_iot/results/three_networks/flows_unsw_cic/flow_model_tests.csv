@@ -1,151 +1,151 @@
 test,direction,f1
 "within network, later days",UNSW,0.9368936217690065
-"within network, later days",CIC,0.9186563022446148
-across networks,UNSW -> CIC,0.4438813048689762
-repair only packet size,UNSW -> CIC,0.43255172851594814
-repair all except packet size,UNSW -> CIC,0.9195325871919714
-repair only volume,UNSW -> CIC,0.39962970128396186
-repair all except volume,UNSW -> CIC,0.9470287372522858
-repair only timing,UNSW -> CIC,0.48146362517173696
-repair all except timing,UNSW -> CIC,0.8072571649827414
-repair only TTL and TCP window,UNSW -> CIC,0.545970506283577
-repair all except TTL and TCP window,UNSW -> CIC,0.8727374245330097
-repair only TCP flags and protocol,UNSW -> CIC,0.5658856155611656
-repair all except TCP flags and protocol,UNSW -> CIC,0.9538052215919481
-only HTTPS flows (4 types),UNSW -> CIC,0.5308298397082447
-only DNS flows (3 types),UNSW -> CIC,0.1053084541396897
-training flows resampled to the target service mix,UNSW -> CIC,0.7025956552621775
-across networks,CIC -> UNSW,0.4437961507168417
-repair only packet size,CIC -> UNSW,0.4708172339405635
-repair all except packet size,CIC -> UNSW,0.9833565877138192
-repair only volume,CIC -> UNSW,0.46520202333075844
-repair all except volume,CIC -> UNSW,0.9840051090041501
-repair only timing,CIC -> UNSW,0.5375020979104292
-repair all except timing,CIC -> UNSW,0.8140852116521448
-repair only TTL and TCP window,CIC -> UNSW,0.6797759260637519
-repair all except TTL and TCP window,CIC -> UNSW,0.9011036765016425
-repair only TCP flags and protocol,CIC -> UNSW,0.45018138487799736
-repair all except TCP flags and protocol,CIC -> UNSW,0.989716784841271
-only HTTPS flows (4 types),CIC -> UNSW,0.8397401234031937
-only DNS flows (3 types),CIC -> UNSW,0.48362829658880147
-training flows resampled to the target service mix,CIC -> UNSW,0.4760998445129288
+"within network, later days",CIC,0.8977555415966272
+across networks,UNSW -> CIC,0.47400113013817047
+repair only packet size,UNSW -> CIC,0.4562800276904947
+repair all except packet size,UNSW -> CIC,0.9249604543402764
+repair only volume,UNSW -> CIC,0.43559306819413146
+repair all except volume,UNSW -> CIC,0.9453348796724665
+repair only timing,UNSW -> CIC,0.48962237875385684
+repair all except timing,UNSW -> CIC,0.7977694789598704
+repair only TTL and TCP window,UNSW -> CIC,0.5207542914383254
+repair all except TTL and TCP window,UNSW -> CIC,0.9132371016474915
+repair only TCP flags and protocol,UNSW -> CIC,0.6122157936022653
+repair all except TCP flags and protocol,UNSW -> CIC,0.9690218950382175
+only HTTPS flows (4 types),UNSW -> CIC,0.5353718597418132
+only DNS flows (3 types),UNSW -> CIC,0.1510468104982925
+training flows resampled to the target service mix,UNSW -> CIC,0.6249815381068722
+across networks,CIC -> UNSW,0.38317202351480184
+repair only packet size,CIC -> UNSW,0.5009358115218152
+repair all except packet size,CIC -> UNSW,0.9755559062857346
+repair only volume,CIC -> UNSW,0.4379392987531716
+repair all except volume,CIC -> UNSW,0.9762753061595569
+repair only timing,CIC -> UNSW,0.5512836034228051
+repair all except timing,CIC -> UNSW,0.8574038774235804
+repair only TTL and TCP window,CIC -> UNSW,0.6703645676589216
+repair all except TTL and TCP window,CIC -> UNSW,0.8986658164272157
+repair only TCP flags and protocol,CIC -> UNSW,0.38743205650978163
+repair all except TCP flags and protocol,CIC -> UNSW,0.9898120784721144
+only HTTPS flows (4 types),CIC -> UNSW,0.7648873803303204
+only DNS flows (3 types),CIC -> UNSW,0.182280844042312
+training flows resampled to the target service mix,CIC -> UNSW,0.4232800984560975
 "within network, later days",UNSW,0.9294720205029833
-"within network, later days",CIC,0.9171699868778337
-across networks,UNSW -> CIC,0.6015297655267059
-repair only packet size,UNSW -> CIC,0.45296407648433784
-repair all except packet size,UNSW -> CIC,0.8665745106043458
-repair only volume,UNSW -> CIC,0.5426439459908161
-repair all except volume,UNSW -> CIC,0.9337330039675968
-repair only timing,UNSW -> CIC,0.5569625530737614
-repair all except timing,UNSW -> CIC,0.8500887589274164
-repair only TTL and TCP window,UNSW -> CIC,0.6888385754043151
-repair all except TTL and TCP window,UNSW -> CIC,0.9394411325151328
-repair only TCP flags and protocol,UNSW -> CIC,0.5824768838581081
-repair all except TCP flags and protocol,UNSW -> CIC,0.9491664308363074
-only HTTPS flows (4 types),UNSW -> CIC,0.4832459455863644
-only DNS flows (3 types),UNSW -> CIC,0.10327336551118911
-training flows resampled to the target service mix,UNSW -> CIC,0.7103812632408373
-across networks,CIC -> UNSW,0.45725191693009537
-repair only packet size,CIC -> UNSW,0.47387727775028515
-repair all except packet size,CIC -> UNSW,0.9845389508848228
-repair only volume,CIC -> UNSW,0.4893054361255894
-repair all except volume,CIC -> UNSW,0.9848865194020732
-repair only timing,CIC -> UNSW,0.5709832495878675
-repair all except timing,CIC -> UNSW,0.801353563881792
-repair only TTL and TCP window,CIC -> UNSW,0.6606113274125898
-repair all except TTL and TCP window,CIC -> UNSW,0.8634493151942049
-repair only TCP flags and protocol,CIC -> UNSW,0.45290701568460107
-repair all except TCP flags and protocol,CIC -> UNSW,0.9903019743765448
-only HTTPS flows (4 types),CIC -> UNSW,0.7907192301242952
-only DNS flows (3 types),CIC -> UNSW,0.47176511041516495
-training flows resampled to the target service mix,CIC -> UNSW,0.4573745590505546
+"within network, later days",CIC,0.8929365337629308
+across networks,UNSW -> CIC,0.6301798632362963
+repair only packet size,UNSW -> CIC,0.4974885051082369
+repair all except packet size,UNSW -> CIC,0.9041791868055167
+repair only volume,UNSW -> CIC,0.6212935269137788
+repair all except volume,UNSW -> CIC,0.9360803161656444
+repair only timing,UNSW -> CIC,0.584645253117136
+repair all except timing,UNSW -> CIC,0.8397645440117916
+repair only TTL and TCP window,UNSW -> CIC,0.6673683286412517
+repair all except TTL and TCP window,UNSW -> CIC,0.93729473798697
+repair only TCP flags and protocol,UNSW -> CIC,0.6219710164034835
+repair all except TCP flags and protocol,UNSW -> CIC,0.9478050316920903
+only HTTPS flows (4 types),UNSW -> CIC,0.5079176266763323
+only DNS flows (3 types),UNSW -> CIC,0.16537072780513581
+training flows resampled to the target service mix,UNSW -> CIC,0.6177646487157289
+across networks,CIC -> UNSW,0.5023261593375873
+repair only packet size,CIC -> UNSW,0.5007511614297215
+repair all except packet size,CIC -> UNSW,0.9761467003650146
+repair only volume,CIC -> UNSW,0.49025266577683524
+repair all except volume,CIC -> UNSW,0.9692065766852587
+repair only timing,CIC -> UNSW,0.5086495654516867
+repair all except timing,CIC -> UNSW,0.8646916618312837
+repair only TTL and TCP window,CIC -> UNSW,0.74781271345087
+repair all except TTL and TCP window,CIC -> UNSW,0.8701384358860527
+repair only TCP flags and protocol,CIC -> UNSW,0.49192115413023724
+repair all except TCP flags and protocol,CIC -> UNSW,0.9910427547188553
+only HTTPS flows (4 types),CIC -> UNSW,0.8100694015695753
+only DNS flows (3 types),CIC -> UNSW,0.23022776003240186
+training flows resampled to the target service mix,CIC -> UNSW,0.4253441894585933
 "within network, later days",UNSW,0.935309473691359
-"within network, later days",CIC,0.9288007011127904
-across networks,UNSW -> CIC,0.593194113603621
-repair only packet size,UNSW -> CIC,0.5123168766072577
-repair all except packet size,UNSW -> CIC,0.938556034675264
-repair only volume,UNSW -> CIC,0.5269453593442742
-repair all except volume,UNSW -> CIC,0.9364100044320995
-repair only timing,UNSW -> CIC,0.6143152394279656
-repair all except timing,UNSW -> CIC,0.8180548202107062
-repair only TTL and TCP window,UNSW -> CIC,0.6703517772115886
-repair all except TTL and TCP window,UNSW -> CIC,0.8957720077198825
-repair only TCP flags and protocol,UNSW -> CIC,0.5736486161432219
-repair all except TCP flags and protocol,UNSW -> CIC,0.8858764563716962
-only HTTPS flows (4 types),UNSW -> CIC,0.5001797753477611
-only DNS flows (3 types),UNSW -> CIC,0.11605620553824446
-training flows resampled to the target service mix,UNSW -> CIC,0.6806867723812922
-across networks,CIC -> UNSW,0.4512448308035773
-repair only packet size,CIC -> UNSW,0.49430994460447775
-repair all except packet size,CIC -> UNSW,0.9837866759266575
-repair only volume,CIC -> UNSW,0.46407665933216197
-repair all except volume,CIC -> UNSW,0.9855702790883164
-repair only timing,CIC -> UNSW,0.5671244477641235
-repair all except timing,CIC -> UNSW,0.8239577181537324
-repair only TTL and TCP window,CIC -> UNSW,0.664596504609573
-repair all except TTL and TCP window,CIC -> UNSW,0.9027002677842748
-repair only TCP flags and protocol,CIC -> UNSW,0.45373864264482633
-repair all except TCP flags and protocol,CIC -> UNSW,0.9919485175569444
-only HTTPS flows (4 types),CIC -> UNSW,0.8316919694690765
-only DNS flows (3 types),CIC -> UNSW,0.25511634511299547
-training flows resampled to the target service mix,CIC -> UNSW,0.4851383765067319
+"within network, later days",CIC,0.8940877805214763
+across networks,UNSW -> CIC,0.6159036046611007
+repair only packet size,UNSW -> CIC,0.5307873211868801
+repair all except packet size,UNSW -> CIC,0.9333895223546111
+repair only volume,UNSW -> CIC,0.5979651800884416
+repair all except volume,UNSW -> CIC,0.9366827818559029
+repair only timing,UNSW -> CIC,0.5966498969516185
+repair all except timing,UNSW -> CIC,0.8074322370340274
+repair only TTL and TCP window,UNSW -> CIC,0.6360077185102054
+repair all except TTL and TCP window,UNSW -> CIC,0.9081346041161676
+repair only TCP flags and protocol,UNSW -> CIC,0.6012569563498629
+repair all except TCP flags and protocol,UNSW -> CIC,0.8823013151294156
+only HTTPS flows (4 types),UNSW -> CIC,0.5027366790757463
+only DNS flows (3 types),UNSW -> CIC,0.17080056352168074
+training flows resampled to the target service mix,UNSW -> CIC,0.6326671212870819
+across networks,CIC -> UNSW,0.40024889489674464
+repair only packet size,CIC -> UNSW,0.4759913274240496
+repair all except packet size,CIC -> UNSW,0.9812184157534771
+repair only volume,CIC -> UNSW,0.4542621643221037
+repair all except volume,CIC -> UNSW,0.9851458240863226
+repair only timing,CIC -> UNSW,0.5122898051928779
+repair all except timing,CIC -> UNSW,0.8059965710732955
+repair only TTL and TCP window,CIC -> UNSW,0.709290557958145
+repair all except TTL and TCP window,CIC -> UNSW,0.8928768372692837
+repair only TCP flags and protocol,CIC -> UNSW,0.4525530457278951
+repair all except TCP flags and protocol,CIC -> UNSW,0.9953261463809018
+only HTTPS flows (4 types),CIC -> UNSW,0.7786326448652644
+only DNS flows (3 types),CIC -> UNSW,0.22311267507018617
+training flows resampled to the target service mix,CIC -> UNSW,0.42815736434719565
 "within network, later days",UNSW,0.9313311465261054
-"within network, later days",CIC,0.9167027024412802
-across networks,UNSW -> CIC,0.4654967524690159
-repair only packet size,UNSW -> CIC,0.43905764832574246
-repair all except packet size,UNSW -> CIC,0.9109558459198072
-repair only volume,UNSW -> CIC,0.5239634287984908
-repair all except volume,UNSW -> CIC,0.9472367444500653
-repair only timing,UNSW -> CIC,0.506300437428208
-repair all except timing,UNSW -> CIC,0.8435661181331356
-repair only TTL and TCP window,UNSW -> CIC,0.6213882116521346
-repair all except TTL and TCP window,UNSW -> CIC,0.9295214717663278
-repair only TCP flags and protocol,UNSW -> CIC,0.45524696430743783
-repair all except TCP flags and protocol,UNSW -> CIC,0.9544004684758596
-only HTTPS flows (4 types),UNSW -> CIC,0.4873964483874985
-only DNS flows (3 types),UNSW -> CIC,0.12043226381461676
-training flows resampled to the target service mix,UNSW -> CIC,0.7397955012553347
-across networks,CIC -> UNSW,0.4871563637889408
-repair only packet size,CIC -> UNSW,0.4924896575956762
-repair all except packet size,CIC -> UNSW,0.9820530608189477
-repair only volume,CIC -> UNSW,0.478812314082733
-repair all except volume,CIC -> UNSW,0.9795670847400603
-repair only timing,CIC -> UNSW,0.6011827055030959
-repair all except timing,CIC -> UNSW,0.8249863450374821
-repair only TTL and TCP window,CIC -> UNSW,0.6944497318513291
-repair all except TTL and TCP window,CIC -> UNSW,0.9292509195919127
-repair only TCP flags and protocol,CIC -> UNSW,0.4842352845293457
-repair all except TCP flags and protocol,CIC -> UNSW,0.9902253347170159
-only HTTPS flows (4 types),CIC -> UNSW,0.838723459662057
-only DNS flows (3 types),CIC -> UNSW,0.26015170283681704
-training flows resampled to the target service mix,CIC -> UNSW,0.4768087866582258
+"within network, later days",CIC,0.8940041387430068
+across networks,UNSW -> CIC,0.49437702421118407
+repair only packet size,UNSW -> CIC,0.46396156408507583
+repair all except packet size,UNSW -> CIC,0.9248446165991961
+repair only volume,UNSW -> CIC,0.5830259083161142
+repair all except volume,UNSW -> CIC,0.9486190359366781
+repair only timing,UNSW -> CIC,0.5209482334822492
+repair all except timing,UNSW -> CIC,0.8513463960287003
+repair only TTL and TCP window,UNSW -> CIC,0.6285825419148103
+repair all except TTL and TCP window,UNSW -> CIC,0.9342728362106252
+repair only TCP flags and protocol,UNSW -> CIC,0.4942454251594156
+repair all except TCP flags and protocol,UNSW -> CIC,0.9547379492524566
+only HTTPS flows (4 types),UNSW -> CIC,0.48829412862409216
+only DNS flows (3 types),UNSW -> CIC,0.16823069313904737
+training flows resampled to the target service mix,UNSW -> CIC,0.6458059964131453
+across networks,CIC -> UNSW,0.4212040872280684
+repair only packet size,CIC -> UNSW,0.483269740479345
+repair all except packet size,CIC -> UNSW,0.9666875205810334
+repair only volume,CIC -> UNSW,0.45191634906186817
+repair all except volume,CIC -> UNSW,0.9603455934842339
+repair only timing,CIC -> UNSW,0.5094119109030084
+repair all except timing,CIC -> UNSW,0.8450628739903339
+repair only TTL and TCP window,CIC -> UNSW,0.7201942785063544
+repair all except TTL and TCP window,CIC -> UNSW,0.8667267004301706
+repair only TCP flags and protocol,CIC -> UNSW,0.4171909047246186
+repair all except TCP flags and protocol,CIC -> UNSW,0.9891279114934818
+only HTTPS flows (4 types),CIC -> UNSW,0.7606508933879979
+only DNS flows (3 types),CIC -> UNSW,0.4973198125715467
+training flows resampled to the target service mix,CIC -> UNSW,0.4426100278172732
 "within network, later days",UNSW,0.9345508187589735
-"within network, later days",CIC,0.9194148753587174
-across networks,UNSW -> CIC,0.5838710483537198
-repair only packet size,UNSW -> CIC,0.5091448781139769
-repair all except packet size,UNSW -> CIC,0.9271904625991185
-repair only volume,UNSW -> CIC,0.5435938716697002
-repair all except volume,UNSW -> CIC,0.9400096908820921
-repair only timing,UNSW -> CIC,0.5806875408195176
-repair all except timing,UNSW -> CIC,0.8439779686293021
-repair only TTL and TCP window,UNSW -> CIC,0.6849770076480768
-repair all except TTL and TCP window,UNSW -> CIC,0.9193286647740857
-repair only TCP flags and protocol,UNSW -> CIC,0.5409071524395684
-repair all except TCP flags and protocol,UNSW -> CIC,0.9490739752615258
-only HTTPS flows (4 types),UNSW -> CIC,0.5175545567030575
-only DNS flows (3 types),UNSW -> CIC,0.10964038419480208
-training flows resampled to the target service mix,UNSW -> CIC,0.711639648283312
-across networks,CIC -> UNSW,0.45161746185025253
-repair only packet size,CIC -> UNSW,0.48321266634687515
-repair all except packet size,CIC -> UNSW,0.9852358303264642
-repair only volume,CIC -> UNSW,0.49118596019703686
-repair all except volume,CIC -> UNSW,0.9845431819468858
-repair only timing,CIC -> UNSW,0.5571146952684274
-repair all except timing,CIC -> UNSW,0.8025527205656056
-repair only TTL and TCP window,CIC -> UNSW,0.7404333936374915
-repair all except TTL and TCP window,CIC -> UNSW,0.8814686429782247
-repair only TCP flags and protocol,CIC -> UNSW,0.45893525515424943
-repair all except TCP flags and protocol,CIC -> UNSW,0.9933268998097458
-only HTTPS flows (4 types),CIC -> UNSW,0.7888474085627813
-only DNS flows (3 types),CIC -> UNSW,0.49549412171087465
-training flows resampled to the target service mix,CIC -> UNSW,0.5175078215553898
+"within network, later days",CIC,0.8944265159535535
+across networks,UNSW -> CIC,0.6160809682990891
+repair only packet size,UNSW -> CIC,0.5253438323432628
+repair all except packet size,UNSW -> CIC,0.9376798179257056
+repair only volume,UNSW -> CIC,0.6046523147006184
+repair all except volume,UNSW -> CIC,0.9466791052922938
+repair only timing,UNSW -> CIC,0.5994108483446403
+repair all except timing,UNSW -> CIC,0.8551287532416032
+repair only TTL and TCP window,UNSW -> CIC,0.6616696115174016
+repair all except TTL and TCP window,UNSW -> CIC,0.9294064254745271
+repair only TCP flags and protocol,UNSW -> CIC,0.5651992312720023
+repair all except TCP flags and protocol,UNSW -> CIC,0.9515135513168691
+only HTTPS flows (4 types),UNSW -> CIC,0.503888850673946
+only DNS flows (3 types),UNSW -> CIC,0.16021091766037868
+training flows resampled to the target service mix,UNSW -> CIC,0.628476801148453
+across networks,CIC -> UNSW,0.4314372716891525
+repair only packet size,CIC -> UNSW,0.46957852853414633
+repair all except packet size,CIC -> UNSW,0.9800185252110458
+repair only volume,CIC -> UNSW,0.42029841646895905
+repair all except volume,CIC -> UNSW,0.9848759554727469
+repair only timing,CIC -> UNSW,0.5274175584311074
+repair all except timing,CIC -> UNSW,0.8494041241764674
+repair only TTL and TCP window,CIC -> UNSW,0.7057188960255234
+repair all except TTL and TCP window,CIC -> UNSW,0.8712202930444493
+repair only TCP flags and protocol,CIC -> UNSW,0.45374897957840615
+repair all except TCP flags and protocol,CIC -> UNSW,0.994328327177669
+only HTTPS flows (4 types),CIC -> UNSW,0.7868046633524466
+only DNS flows (3 types),CIC -> UNSW,0.10250744875650163
+training flows resampled to the target service mix,CIC -> UNSW,0.4147858137094085

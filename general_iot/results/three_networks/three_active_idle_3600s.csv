@@ -1,0 +1,125 @@
+network,direction,measure,device,value
+CIC,active -> idle,false alarms,CIC AMCREST WiFi Camera,0.006006006006006006
+CIC,active -> idle,false alarms,CIC Amazon Alexa Echo Dot 1,0.0
+CIC,active -> idle,false alarms,CIC Amazon Alexa Echo Dot 2,0.008928571428571428
+CIC,active -> idle,false alarms,CIC Amazon Alexa Echo Spot,0.017857142857142856
+CIC,active -> idle,false alarms,CIC Amazon Alexa Echo Studio,0.018018018018018018
+CIC,active -> idle,false alarms,CIC Arlo Base Station,0.0
+CIC,active -> idle,false alarms,CIC Arlo Q Camera,0.08408408408408408
+CIC,active -> idle,false alarms,CIC Atomi Coffee Maker,0.008928571428571428
+CIC,active -> idle,false alarms,CIC Borun/Sichuan-AI Camera,0.034782608695652174
+CIC,active -> idle,false alarms,CIC DCS8000LHA1 D-Link Mini Camera,0.0
+CIC,active -> idle,false alarms,CIC Eufy HomeBase 2,0.043478260869565216
+CIC,active -> idle,false alarms,CIC Globe Lamp ESP_B1680C,0.008928571428571428
+CIC,active -> idle,false alarms,CIC Google Nest Mini,0.1810344827586207
+CIC,active -> idle,false alarms,CIC Gosund ESP_032979 Plug,0.017699115044247787
+CIC,active -> idle,false alarms,CIC Gosund ESP_039AAF Socket,0.0
+CIC,active -> idle,false alarms,CIC Gosund ESP_0C3994 Plug,0.0
+CIC,active -> idle,false alarms,CIC Gosund ESP_10ACD8 Plug,0.008928571428571428
+CIC,active -> idle,false alarms,CIC Gosund ESP_1ACEE1 Socket,0.0
+CIC,active -> idle,false alarms,CIC HeimVision Smart WiFi Camera,0.038690476190476185
+CIC,active -> idle,false alarms,CIC HeimVision SmartLife Radio/Lamp,0.02631578947368421
+CIC,active -> idle,false alarms,CIC Home Eye Camera,0.3474576271186441
+CIC,active -> idle,false alarms,CIC Luohe Cam Dog,0.0
+CIC,active -> idle,false alarms,CIC Nest Indoor Camera,0.23076923076923075
+CIC,active -> idle,false alarms,CIC Netatmo Camera,0.017857142857142853
+CIC,active -> idle,false alarms,CIC Netatmo Weather Station,0.009009009009009009
+CIC,active -> idle,false alarms,CIC Philips Hue Bridge,0.008928571428571428
+CIC,active -> idle,false alarms,CIC Ring Base Station AC:1236,0.02654867256637168
+CIC,active -> idle,false alarms,CIC SIMCAM 1S (AMPAKTec),0.017699115044247787
+CIC,active -> idle,false alarms,CIC Sonos One Speaker,0.008928571428571428
+CIC,active -> idle,false alarms,CIC Teckin Plug 1,0.0
+CIC,active -> idle,false alarms,CIC Teckin Plug 2,0.0
+CIC,active -> idle,false alarms,CIC Yutron Plug 1,0.008928571428571428
+CIC,active -> idle,false alarms,CIC Yutron Plug 2,0.008928571428571428
+CIC,active -> idle,false alarms,CIC iRobot Roomba,0.03903903903903904
+CIC,active -> idle,recall,CIC AMCREST WiFi Camera,1.0
+CIC,active -> idle,recall,CIC Amazon Alexa Echo Dot 1,1.0
+CIC,active -> idle,recall,CIC Amazon Alexa Echo Dot 2,0.9940476190476191
+CIC,active -> idle,recall,CIC Amazon Alexa Echo Spot,0.9910714285714285
+CIC,active -> idle,recall,CIC Amazon Alexa Echo Studio,1.0
+CIC,active -> idle,recall,CIC Arlo Q Camera,1.0
+CIC,active -> idle,recall,CIC Borun/Sichuan-AI Camera,1.0
+CIC,active -> idle,recall,CIC DCS8000LHA1 D-Link Mini Camera,1.0
+CIC,active -> idle,recall,CIC Google Nest Mini,0.867816091954023
+CIC,active -> idle,recall,CIC Gosund ESP_032979 Plug,0.9911504424778762
+CIC,active -> idle,recall,CIC Gosund ESP_039AAF Socket,1.0
+CIC,active -> idle,recall,CIC Gosund ESP_0C3994 Plug,1.0
+CIC,active -> idle,recall,CIC Gosund ESP_10ACD8 Plug,1.0
+CIC,active -> idle,recall,CIC Gosund ESP_1ACEE1 Socket,1.0
+CIC,active -> idle,recall,CIC HeimVision Smart WiFi Camera,1.0
+CIC,active -> idle,recall,CIC Home Eye Camera,1.0
+CIC,active -> idle,recall,CIC Luohe Cam Dog,1.0
+CIC,active -> idle,recall,CIC Nest Indoor Camera,1.0
+CIC,active -> idle,recall,CIC Netatmo Camera,1.0
+CIC,active -> idle,recall,CIC SIMCAM 1S (AMPAKTec),1.0
+CIC,active -> idle,recall,CIC Sonos One Speaker,1.0
+CIC,active -> idle,recall,CIC Teckin Plug 1,1.0
+CIC,active -> idle,recall,CIC Teckin Plug 2,1.0
+CIC,active -> idle,recall,CIC Yutron Plug 1,0.9910714285714285
+CIC,active -> idle,recall,CIC Yutron Plug 2,1.0
+CIC,idle -> active,false alarms,CIC AMCREST WiFi Camera,0.03076923076923077
+CIC,idle -> active,false alarms,CIC Amazon Alexa Echo Dot 1,0.015384615384615385
+CIC,idle -> active,false alarms,CIC Amazon Alexa Echo Dot 2,0.041025641025641026
+CIC,idle -> active,false alarms,CIC Amazon Alexa Echo Spot,0.020512820512820513
+CIC,idle -> active,false alarms,CIC Amazon Alexa Echo Studio,0.015384615384615385
+CIC,idle -> active,false alarms,CIC Amazon Plug,0.1149425287356322
+CIC,idle -> active,false alarms,CIC Arlo Base Station,0.13846153846153847
+CIC,idle -> active,false alarms,CIC Arlo Q Camera,0.26153846153846155
+CIC,idle -> active,false alarms,CIC Atomi Coffee Maker,0.0
+CIC,idle -> active,false alarms,CIC Borun/Sichuan-AI Camera,0.025641025641025644
+CIC,idle -> active,false alarms,CIC DCS8000LHA1 D-Link Mini Camera,0.015384615384615385
+CIC,idle -> active,false alarms,CIC Eufy HomeBase 2,0.005128205128205128
+CIC,idle -> active,false alarms,CIC Globe Lamp ESP_B1680C,0.0
+CIC,idle -> active,false alarms,CIC Google Nest Mini,0.0358974358974359
+CIC,idle -> active,false alarms,CIC Gosund ESP_032979 Plug,0.005128205128205128
+CIC,idle -> active,false alarms,CIC Gosund ESP_039AAF Socket,0.0
+CIC,idle -> active,false alarms,CIC Gosund ESP_0C3994 Plug,0.0
+CIC,idle -> active,false alarms,CIC Gosund ESP_10098F Socket,0.0
+CIC,idle -> active,false alarms,CIC Gosund ESP_10ACD8 Plug,0.0
+CIC,idle -> active,false alarms,CIC Gosund ESP_147FF9 Plug,0.0
+CIC,idle -> active,false alarms,CIC Gosund ESP_1ACEE1 Socket,0.0
+CIC,idle -> active,false alarms,CIC HeimVision Smart WiFi Camera,0.005128205128205128
+CIC,idle -> active,false alarms,CIC HeimVision SmartLife Radio/Lamp,0.0
+CIC,idle -> active,false alarms,CIC Home Eye Camera,0.49743589743589745
+CIC,idle -> active,false alarms,CIC Luohe Cam Dog,0.0
+CIC,idle -> active,false alarms,CIC Nest Indoor Camera,0.06153846153846154
+CIC,idle -> active,false alarms,CIC Netatmo Camera,0.3282051282051282
+CIC,idle -> active,false alarms,CIC Netatmo Weather Station,0.005128205128205128
+CIC,idle -> active,false alarms,CIC Philips Hue Bridge,0.06666666666666667
+CIC,idle -> active,false alarms,CIC Ring Base Station AC:1236,0.0358974358974359
+CIC,idle -> active,false alarms,CIC SIMCAM 1S (AMPAKTec),0.10256410256410257
+CIC,idle -> active,false alarms,CIC Sonos One Speaker,0.05128205128205129
+CIC,idle -> active,false alarms,CIC Teckin Plug 1,0.0
+CIC,idle -> active,false alarms,CIC Teckin Plug 2,0.0
+CIC,idle -> active,false alarms,CIC Yutron Plug 1,0.0
+CIC,idle -> active,false alarms,CIC Yutron Plug 2,0.0
+CIC,idle -> active,false alarms,CIC iRobot Roomba,0.03076923076923077
+CIC,idle -> active,recall,CIC AMCREST WiFi Camera,1.0
+CIC,idle -> active,recall,CIC Amazon Alexa Echo Dot 1,0.9692307692307693
+CIC,idle -> active,recall,CIC Amazon Alexa Echo Dot 2,0.9846153846153847
+CIC,idle -> active,recall,CIC Amazon Alexa Echo Spot,1.0
+CIC,idle -> active,recall,CIC Amazon Alexa Echo Studio,1.0
+CIC,idle -> active,recall,CIC Amazon Plug,0.9655172413793104
+CIC,idle -> active,recall,CIC Arlo Q Camera,0.6358974358974359
+CIC,idle -> active,recall,CIC Borun/Sichuan-AI Camera,1.0
+CIC,idle -> active,recall,CIC DCS8000LHA1 D-Link Mini Camera,1.0
+CIC,idle -> active,recall,CIC Google Nest Mini,0.9846153846153847
+CIC,idle -> active,recall,CIC Gosund ESP_032979 Plug,1.0
+CIC,idle -> active,recall,CIC Gosund ESP_039AAF Socket,1.0
+CIC,idle -> active,recall,CIC Gosund ESP_0C3994 Plug,1.0
+CIC,idle -> active,recall,CIC Gosund ESP_10098F Socket,1.0
+CIC,idle -> active,recall,CIC Gosund ESP_10ACD8 Plug,1.0
+CIC,idle -> active,recall,CIC Gosund ESP_147FF9 Plug,1.0
+CIC,idle -> active,recall,CIC Gosund ESP_1ACEE1 Socket,1.0
+CIC,idle -> active,recall,CIC HeimVision Smart WiFi Camera,1.0
+CIC,idle -> active,recall,CIC Home Eye Camera,1.0
+CIC,idle -> active,recall,CIC Luohe Cam Dog,1.0
+CIC,idle -> active,recall,CIC Nest Indoor Camera,1.0
+CIC,idle -> active,recall,CIC Netatmo Camera,0.9743589743589745
+CIC,idle -> active,recall,CIC SIMCAM 1S (AMPAKTec),0.7025641025641026
+CIC,idle -> active,recall,CIC Sonos One Speaker,0.9794871794871796
+CIC,idle -> active,recall,CIC Teckin Plug 1,1.0
+CIC,idle -> active,recall,CIC Teckin Plug 2,1.0
+CIC,idle -> active,recall,CIC Yutron Plug 1,1.0
+CIC,idle -> active,recall,CIC Yutron Plug 2,1.0

@@ -1,4 +1,4 @@
-rf, new model: three networks 0.553 [0.454, 0.648], 34 cases; same 15 cases: two 0.157, three 0.443
-rf, new model, new network: three networks 0.420 [0.314, 0.525], 34 cases; same 14 cases: two 0.176, three 0.611
-erm, new model: three networks 0.452 [0.343, 0.564], 34 cases; same 15 cases: two 0.171, three 0.380
-erm, new model, new network: three networks 0.316 [0.230, 0.412], 34 cases; same 14 cases: two 0.156, three 0.378
+rf, new model: three networks 0.559 [0.459, 0.655], 34 cases; same 15 cases: two 0.157, three 0.436
+rf, new model, new network: three networks 0.420 [0.318, 0.518], 34 cases; same 14 cases: two 0.176, three 0.572
+erm, new model: three networks 0.436 [0.345, 0.535], 34 cases; same 15 cases: two 0.171, three 0.408
+erm, new model, new network: three networks 0.324 [0.236, 0.420], 34 cases; same 14 cases: two 0.156, three 0.368

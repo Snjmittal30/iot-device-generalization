@@ -1,284 +1,14 @@
 tested_on,trained_on,category,device,product_in_training,recall
-CIC,Deakin,camera,CIC AMCREST WiFi Camera,False,1.0
-CIC,Deakin,camera,CIC Arlo Q Camera,False,0.55
-CIC,Deakin,camera,CIC Borun/Sichuan-AI Camera,False,0.05
+CIC,Deakin,camera,CIC AMCREST WiFi Camera,False,0.985
+CIC,Deakin,camera,CIC Arlo Q Camera,False,0.82
+CIC,Deakin,camera,CIC Borun/Sichuan-AI Camera,False,0.025
 CIC,Deakin,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,1.0
-CIC,Deakin,camera,CIC HeimVision Smart WiFi Camera,False,0.27
-CIC,Deakin,camera,CIC Home Eye Camera,False,0.745
+CIC,Deakin,camera,CIC HeimVision Smart WiFi Camera,False,0.305
+CIC,Deakin,camera,CIC Home Eye Camera,False,0.915
 CIC,Deakin,camera,CIC Luohe Cam Dog,False,1.0
 CIC,Deakin,camera,CIC Nest Indoor Camera,False,0.005
-CIC,Deakin,camera,CIC Netatmo Camera,True,0.73
-CIC,Deakin,camera,CIC SIMCAM 1S (AMPAKTec),False,0.815
-CIC,Deakin,plug,CIC Amazon Plug,False,0.975
-CIC,Deakin,plug,CIC Gosund ESP_032979 Plug,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_039AAF Socket,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_0C3994 Plug,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_10098F Socket,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_10ACD8 Plug,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_147FF9 Plug,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_1ACEE1 Socket,False,1.0
-CIC,Deakin,plug,CIC Teckin Plug 1,False,1.0
-CIC,Deakin,plug,CIC Teckin Plug 2,False,1.0
-CIC,Deakin,plug,CIC Yutron Plug 1,False,1.0
-CIC,Deakin,plug,CIC Yutron Plug 2,False,1.0
-CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 1,False,0.975
-CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 2,False,0.98
-CIC,Deakin,speaker,CIC Amazon Alexa Echo Spot,False,0.995
-CIC,Deakin,speaker,CIC Amazon Alexa Echo Studio,False,0.995
-CIC,Deakin,speaker,CIC Google Nest Mini,False,0.975
-CIC,Deakin,speaker,CIC Sonos One Speaker,False,0.335
-CIC,UNSW,camera,CIC AMCREST WiFi Camera,False,1.0
-CIC,UNSW,camera,CIC Arlo Q Camera,False,1.0
-CIC,UNSW,camera,CIC Borun/Sichuan-AI Camera,False,0.995
-CIC,UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,0.96
-CIC,UNSW,camera,CIC HeimVision Smart WiFi Camera,False,1.0
-CIC,UNSW,camera,CIC Home Eye Camera,False,1.0
-CIC,UNSW,camera,CIC Luohe Cam Dog,False,1.0
-CIC,UNSW,camera,CIC Nest Indoor Camera,False,1.0
-CIC,UNSW,camera,CIC Netatmo Camera,True,1.0
-CIC,UNSW,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
-CIC,UNSW,plug,CIC Amazon Plug,False,0.815
-CIC,UNSW,plug,CIC Gosund ESP_032979 Plug,False,0.985
-CIC,UNSW,plug,CIC Gosund ESP_039AAF Socket,False,0.97
-CIC,UNSW,plug,CIC Gosund ESP_0C3994 Plug,False,0.985
-CIC,UNSW,plug,CIC Gosund ESP_10098F Socket,False,0.96
-CIC,UNSW,plug,CIC Gosund ESP_10ACD8 Plug,False,0.98
-CIC,UNSW,plug,CIC Gosund ESP_147FF9 Plug,False,0.97
-CIC,UNSW,plug,CIC Gosund ESP_1ACEE1 Socket,False,0.985
-CIC,UNSW,plug,CIC Teckin Plug 1,False,0.565
-CIC,UNSW,plug,CIC Teckin Plug 2,False,0.605
-CIC,UNSW,plug,CIC Yutron Plug 1,False,0.64
-CIC,UNSW,plug,CIC Yutron Plug 2,False,0.64
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 1,False,0.64
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.63
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Spot,False,0.895
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Studio,False,0.92
-CIC,UNSW,speaker,CIC Google Nest Mini,False,0.515
-CIC,UNSW,speaker,CIC Sonos One Speaker,False,0.71
-CIC,Deakin + UNSW,camera,CIC AMCREST WiFi Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Arlo Q Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Borun/Sichuan-AI Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,0.995
-CIC,Deakin + UNSW,camera,CIC HeimVision Smart WiFi Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Home Eye Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Luohe Cam Dog,False,1.0
-CIC,Deakin + UNSW,camera,CIC Nest Indoor Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Netatmo Camera,True,1.0
-CIC,Deakin + UNSW,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
-CIC,Deakin + UNSW,plug,CIC Amazon Plug,False,0.005
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_032979 Plug,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_039AAF Socket,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_0C3994 Plug,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_10098F Socket,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_10ACD8 Plug,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_147FF9 Plug,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_1ACEE1 Socket,False,1.0
-CIC,Deakin + UNSW,plug,CIC Teckin Plug 1,False,1.0
-CIC,Deakin + UNSW,plug,CIC Teckin Plug 2,False,1.0
-CIC,Deakin + UNSW,plug,CIC Yutron Plug 1,False,1.0
-CIC,Deakin + UNSW,plug,CIC Yutron Plug 2,False,1.0
-CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Dot 1,False,0.635
-CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.63
-CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Spot,False,0.995
-CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Studio,False,0.99
-CIC,Deakin + UNSW,speaker,CIC Google Nest Mini,False,0.535
-CIC,Deakin + UNSW,speaker,CIC Sonos One Speaker,False,0.73
-Deakin,CIC,camera,Netatmo indoor camera,True,1.0
-Deakin,CIC,camera,Samsung camera,False,0.005
-Deakin,CIC,camera,TP-Link Tapo camera,False,0.59
-Deakin,CIC,plug,Topersun plug A,False,1.0
-Deakin,CIC,plug,Topersun plug B,False,1.0
-Deakin,CIC,speaker,Echo Show A,False,1.0
-Deakin,CIC,speaker,Echo Show B,False,1.0
-Deakin,UNSW,camera,Netatmo indoor camera,True,1.0
-Deakin,UNSW,camera,Samsung camera,False,1.0
-Deakin,UNSW,camera,TP-Link Tapo camera,False,0.64
-Deakin,UNSW,plug,Topersun plug A,False,0.385
-Deakin,UNSW,plug,Topersun plug B,False,0.36
-Deakin,UNSW,speaker,Echo Show A,False,0.45
-Deakin,UNSW,speaker,Echo Show B,False,0.56
-Deakin,CIC + UNSW,camera,Netatmo indoor camera,True,1.0
-Deakin,CIC + UNSW,camera,Samsung camera,False,1.0
-Deakin,CIC + UNSW,camera,TP-Link Tapo camera,False,0.355
-Deakin,CIC + UNSW,plug,Topersun plug A,False,1.0
-Deakin,CIC + UNSW,plug,Topersun plug B,False,1.0
-Deakin,CIC + UNSW,speaker,Echo Show A,False,1.0
-Deakin,CIC + UNSW,speaker,Echo Show B,False,1.0
-UNSW,CIC,camera,Dropcam,False,1.0
-UNSW,CIC,camera,Insteon camera,False,1.0
-UNSW,CIC,camera,Netatmo Welcome,True,0.99
-UNSW,CIC,camera,Samsung SmartCam,False,0.905
-UNSW,CIC,camera,TP-Link camera,False,0.41
-UNSW,CIC,plug,Belkin Wemo switch,False,0.995
-UNSW,CIC,plug,TP-Link plug,False,0.885
-UNSW,CIC,plug,iHome plug,False,0.995
-UNSW,CIC,speaker,Amazon Echo,False,0.695
-UNSW,CIC,speaker,Triby speaker,False,1.0
-UNSW,Deakin,camera,Dropcam,False,0.0
-UNSW,Deakin,camera,Insteon camera,False,0.29
-UNSW,Deakin,camera,Netatmo Welcome,True,0.84
-UNSW,Deakin,camera,Samsung SmartCam,False,0.825
-UNSW,Deakin,camera,TP-Link camera,False,0.98
-UNSW,Deakin,plug,Belkin Wemo switch,False,0.09
-UNSW,Deakin,plug,TP-Link plug,False,0.38
-UNSW,Deakin,plug,iHome plug,False,0.98
-UNSW,Deakin,speaker,Amazon Echo,False,1.0
-UNSW,Deakin,speaker,Triby speaker,False,0.01
-UNSW,CIC + Deakin,camera,Dropcam,False,1.0
-UNSW,CIC + Deakin,camera,Insteon camera,False,1.0
-UNSW,CIC + Deakin,camera,Netatmo Welcome,True,0.98
-UNSW,CIC + Deakin,camera,Samsung SmartCam,False,0.995
-UNSW,CIC + Deakin,camera,TP-Link camera,False,1.0
-UNSW,CIC + Deakin,plug,Belkin Wemo switch,False,0.0
-UNSW,CIC + Deakin,plug,TP-Link plug,False,0.0
-UNSW,CIC + Deakin,plug,iHome plug,False,0.995
-UNSW,CIC + Deakin,speaker,Amazon Echo,False,0.685
-UNSW,CIC + Deakin,speaker,Triby speaker,False,0.93
-CIC,Deakin,camera,CIC AMCREST WiFi Camera,False,1.0
-CIC,Deakin,camera,CIC Arlo Q Camera,False,0.7
-CIC,Deakin,camera,CIC Borun/Sichuan-AI Camera,False,0.99
-CIC,Deakin,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,1.0
-CIC,Deakin,camera,CIC HeimVision Smart WiFi Camera,False,1.0
-CIC,Deakin,camera,CIC Home Eye Camera,False,0.715
-CIC,Deakin,camera,CIC Luohe Cam Dog,False,1.0
-CIC,Deakin,camera,CIC Nest Indoor Camera,False,1.0
-CIC,Deakin,camera,CIC Netatmo Camera,True,1.0
-CIC,Deakin,camera,CIC SIMCAM 1S (AMPAKTec),False,0.995
-CIC,Deakin,plug,CIC Amazon Plug,False,0.97
-CIC,Deakin,plug,CIC Gosund ESP_032979 Plug,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_039AAF Socket,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_0C3994 Plug,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_10098F Socket,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_10ACD8 Plug,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_147FF9 Plug,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_1ACEE1 Socket,False,1.0
-CIC,Deakin,plug,CIC Teckin Plug 1,False,1.0
-CIC,Deakin,plug,CIC Teckin Plug 2,False,1.0
-CIC,Deakin,plug,CIC Yutron Plug 1,False,1.0
-CIC,Deakin,plug,CIC Yutron Plug 2,False,1.0
-CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 1,False,0.95
-CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 2,False,0.96
-CIC,Deakin,speaker,CIC Amazon Alexa Echo Spot,False,0.995
-CIC,Deakin,speaker,CIC Amazon Alexa Echo Studio,False,0.995
-CIC,Deakin,speaker,CIC Google Nest Mini,False,0.915
-CIC,Deakin,speaker,CIC Sonos One Speaker,False,0.455
-CIC,UNSW,camera,CIC AMCREST WiFi Camera,False,1.0
-CIC,UNSW,camera,CIC Arlo Q Camera,False,1.0
-CIC,UNSW,camera,CIC Borun/Sichuan-AI Camera,False,0.99
-CIC,UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,0.905
-CIC,UNSW,camera,CIC HeimVision Smart WiFi Camera,False,0.995
-CIC,UNSW,camera,CIC Home Eye Camera,False,1.0
-CIC,UNSW,camera,CIC Luohe Cam Dog,False,1.0
-CIC,UNSW,camera,CIC Nest Indoor Camera,False,1.0
-CIC,UNSW,camera,CIC Netatmo Camera,True,0.99
-CIC,UNSW,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
-CIC,UNSW,plug,CIC Amazon Plug,False,0.815
-CIC,UNSW,plug,CIC Gosund ESP_032979 Plug,False,0.98
-CIC,UNSW,plug,CIC Gosund ESP_039AAF Socket,False,0.97
-CIC,UNSW,plug,CIC Gosund ESP_0C3994 Plug,False,0.98
-CIC,UNSW,plug,CIC Gosund ESP_10098F Socket,False,0.96
-CIC,UNSW,plug,CIC Gosund ESP_10ACD8 Plug,False,0.98
-CIC,UNSW,plug,CIC Gosund ESP_147FF9 Plug,False,0.98
-CIC,UNSW,plug,CIC Gosund ESP_1ACEE1 Socket,False,0.975
-CIC,UNSW,plug,CIC Teckin Plug 1,False,0.555
-CIC,UNSW,plug,CIC Teckin Plug 2,False,0.61
-CIC,UNSW,plug,CIC Yutron Plug 1,False,0.62
-CIC,UNSW,plug,CIC Yutron Plug 2,False,0.625
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 1,False,0.465
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.475
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Spot,False,0.95
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Studio,False,0.895
-CIC,UNSW,speaker,CIC Google Nest Mini,False,0.585
-CIC,UNSW,speaker,CIC Sonos One Speaker,False,0.75
-CIC,Deakin + UNSW,camera,CIC AMCREST WiFi Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Arlo Q Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Borun/Sichuan-AI Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC HeimVision Smart WiFi Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Home Eye Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Luohe Cam Dog,False,1.0
-CIC,Deakin + UNSW,camera,CIC Nest Indoor Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Netatmo Camera,True,0.995
-CIC,Deakin + UNSW,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
-CIC,Deakin + UNSW,plug,CIC Amazon Plug,False,0.275
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_032979 Plug,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_039AAF Socket,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_0C3994 Plug,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_10098F Socket,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_10ACD8 Plug,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_147FF9 Plug,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_1ACEE1 Socket,False,1.0
-CIC,Deakin + UNSW,plug,CIC Teckin Plug 1,False,1.0
-CIC,Deakin + UNSW,plug,CIC Teckin Plug 2,False,1.0
-CIC,Deakin + UNSW,plug,CIC Yutron Plug 1,False,1.0
-CIC,Deakin + UNSW,plug,CIC Yutron Plug 2,False,1.0
-CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Dot 1,False,0.39
-CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.425
-CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Spot,False,0.995
-CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Studio,False,0.995
-CIC,Deakin + UNSW,speaker,CIC Google Nest Mini,False,0.49
-CIC,Deakin + UNSW,speaker,CIC Sonos One Speaker,False,0.78
-Deakin,CIC,camera,Netatmo indoor camera,True,1.0
-Deakin,CIC,camera,Samsung camera,False,0.98
-Deakin,CIC,camera,TP-Link Tapo camera,False,0.56
-Deakin,CIC,plug,Topersun plug A,False,1.0
-Deakin,CIC,plug,Topersun plug B,False,1.0
-Deakin,CIC,speaker,Echo Show A,False,1.0
-Deakin,CIC,speaker,Echo Show B,False,1.0
-Deakin,UNSW,camera,Netatmo indoor camera,True,1.0
-Deakin,UNSW,camera,Samsung camera,False,1.0
-Deakin,UNSW,camera,TP-Link Tapo camera,False,0.45
-Deakin,UNSW,plug,Topersun plug A,False,0.365
-Deakin,UNSW,plug,Topersun plug B,False,0.405
-Deakin,UNSW,speaker,Echo Show A,False,0.61
-Deakin,UNSW,speaker,Echo Show B,False,0.685
-Deakin,CIC + UNSW,camera,Netatmo indoor camera,True,1.0
-Deakin,CIC + UNSW,camera,Samsung camera,False,1.0
-Deakin,CIC + UNSW,camera,TP-Link Tapo camera,False,0.225
-Deakin,CIC + UNSW,plug,Topersun plug A,False,1.0
-Deakin,CIC + UNSW,plug,Topersun plug B,False,1.0
-Deakin,CIC + UNSW,speaker,Echo Show A,False,1.0
-Deakin,CIC + UNSW,speaker,Echo Show B,False,1.0
-UNSW,CIC,camera,Dropcam,False,1.0
-UNSW,CIC,camera,Insteon camera,False,1.0
-UNSW,CIC,camera,Netatmo Welcome,True,0.99
-UNSW,CIC,camera,Samsung SmartCam,False,0.985
-UNSW,CIC,camera,TP-Link camera,False,0.435
-UNSW,CIC,plug,Belkin Wemo switch,False,0.025
-UNSW,CIC,plug,TP-Link plug,False,0.75
-UNSW,CIC,plug,iHome plug,False,0.995
-UNSW,CIC,speaker,Amazon Echo,False,0.7
-UNSW,CIC,speaker,Triby speaker,False,1.0
-UNSW,Deakin,camera,Dropcam,False,1.0
-UNSW,Deakin,camera,Insteon camera,False,0.505
-UNSW,Deakin,camera,Netatmo Welcome,True,0.99
-UNSW,Deakin,camera,Samsung SmartCam,False,0.79
-UNSW,Deakin,camera,TP-Link camera,False,1.0
-UNSW,Deakin,plug,Belkin Wemo switch,False,0.03
-UNSW,Deakin,plug,TP-Link plug,False,0.005
-UNSW,Deakin,plug,iHome plug,False,0.985
-UNSW,Deakin,speaker,Amazon Echo,False,1.0
-UNSW,Deakin,speaker,Triby speaker,False,0.015
-UNSW,CIC + Deakin,camera,Dropcam,False,1.0
-UNSW,CIC + Deakin,camera,Insteon camera,False,1.0
-UNSW,CIC + Deakin,camera,Netatmo Welcome,True,0.99
-UNSW,CIC + Deakin,camera,Samsung SmartCam,False,0.96
-UNSW,CIC + Deakin,camera,TP-Link camera,False,1.0
-UNSW,CIC + Deakin,plug,Belkin Wemo switch,False,0.0
-UNSW,CIC + Deakin,plug,TP-Link plug,False,0.0
-UNSW,CIC + Deakin,plug,iHome plug,False,1.0
-UNSW,CIC + Deakin,speaker,Amazon Echo,False,0.565
-UNSW,CIC + Deakin,speaker,Triby speaker,False,1.0
-CIC,Deakin,camera,CIC AMCREST WiFi Camera,False,1.0
-CIC,Deakin,camera,CIC Arlo Q Camera,False,0.71
-CIC,Deakin,camera,CIC Borun/Sichuan-AI Camera,False,0.995
-CIC,Deakin,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,1.0
-CIC,Deakin,camera,CIC HeimVision Smart WiFi Camera,False,0.995
-CIC,Deakin,camera,CIC Home Eye Camera,False,0.87
-CIC,Deakin,camera,CIC Luohe Cam Dog,False,1.0
-CIC,Deakin,camera,CIC Nest Indoor Camera,False,0.0
-CIC,Deakin,camera,CIC Netatmo Camera,True,0.98
-CIC,Deakin,camera,CIC SIMCAM 1S (AMPAKTec),False,0.88
+CIC,Deakin,camera,CIC Netatmo Camera,True,0.92
+CIC,Deakin,camera,CIC SIMCAM 1S (AMPAKTec),False,0.915
 CIC,Deakin,plug,CIC Amazon Plug,False,0.995
 CIC,Deakin,plug,CIC Gosund ESP_032979 Plug,False,1.0
 CIC,Deakin,plug,CIC Gosund ESP_039AAF Socket,False,1.0
@@ -291,314 +21,44 @@ CIC,Deakin,plug,CIC Teckin Plug 1,False,1.0
 CIC,Deakin,plug,CIC Teckin Plug 2,False,1.0
 CIC,Deakin,plug,CIC Yutron Plug 1,False,1.0
 CIC,Deakin,plug,CIC Yutron Plug 2,False,1.0
-CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 1,False,0.925
-CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 2,False,0.92
+CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 1,False,0.995
+CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 2,False,0.995
 CIC,Deakin,speaker,CIC Amazon Alexa Echo Spot,False,1.0
 CIC,Deakin,speaker,CIC Amazon Alexa Echo Studio,False,1.0
-CIC,Deakin,speaker,CIC Google Nest Mini,False,0.72
-CIC,Deakin,speaker,CIC Sonos One Speaker,False,0.12
+CIC,Deakin,speaker,CIC Google Nest Mini,False,0.99
+CIC,Deakin,speaker,CIC Sonos One Speaker,False,0.285
 CIC,UNSW,camera,CIC AMCREST WiFi Camera,False,1.0
 CIC,UNSW,camera,CIC Arlo Q Camera,False,1.0
-CIC,UNSW,camera,CIC Borun/Sichuan-AI Camera,False,0.995
-CIC,UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,0.96
-CIC,UNSW,camera,CIC HeimVision Smart WiFi Camera,False,0.995
+CIC,UNSW,camera,CIC Borun/Sichuan-AI Camera,False,1.0
+CIC,UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,0.985
+CIC,UNSW,camera,CIC HeimVision Smart WiFi Camera,False,1.0
 CIC,UNSW,camera,CIC Home Eye Camera,False,1.0
 CIC,UNSW,camera,CIC Luohe Cam Dog,False,1.0
 CIC,UNSW,camera,CIC Nest Indoor Camera,False,1.0
 CIC,UNSW,camera,CIC Netatmo Camera,True,1.0
 CIC,UNSW,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
-CIC,UNSW,plug,CIC Amazon Plug,False,0.845
-CIC,UNSW,plug,CIC Gosund ESP_032979 Plug,False,0.965
-CIC,UNSW,plug,CIC Gosund ESP_039AAF Socket,False,0.97
-CIC,UNSW,plug,CIC Gosund ESP_0C3994 Plug,False,0.975
-CIC,UNSW,plug,CIC Gosund ESP_10098F Socket,False,0.97
-CIC,UNSW,plug,CIC Gosund ESP_10ACD8 Plug,False,0.97
-CIC,UNSW,plug,CIC Gosund ESP_147FF9 Plug,False,0.975
-CIC,UNSW,plug,CIC Gosund ESP_1ACEE1 Socket,False,0.98
-CIC,UNSW,plug,CIC Teckin Plug 1,False,0.54
-CIC,UNSW,plug,CIC Teckin Plug 2,False,0.625
-CIC,UNSW,plug,CIC Yutron Plug 1,False,0.63
-CIC,UNSW,plug,CIC Yutron Plug 2,False,0.585
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 1,False,0.345
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.445
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Spot,False,0.73
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Studio,False,0.81
+CIC,UNSW,plug,CIC Amazon Plug,False,0.83
+CIC,UNSW,plug,CIC Gosund ESP_032979 Plug,False,0.975
+CIC,UNSW,plug,CIC Gosund ESP_039AAF Socket,False,0.975
+CIC,UNSW,plug,CIC Gosund ESP_0C3994 Plug,False,0.995
+CIC,UNSW,plug,CIC Gosund ESP_10098F Socket,False,0.965
+CIC,UNSW,plug,CIC Gosund ESP_10ACD8 Plug,False,0.985
+CIC,UNSW,plug,CIC Gosund ESP_147FF9 Plug,False,0.985
+CIC,UNSW,plug,CIC Gosund ESP_1ACEE1 Socket,False,0.995
+CIC,UNSW,plug,CIC Teckin Plug 1,False,0.535
+CIC,UNSW,plug,CIC Teckin Plug 2,False,0.58
+CIC,UNSW,plug,CIC Yutron Plug 1,False,0.56
+CIC,UNSW,plug,CIC Yutron Plug 2,False,0.545
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 1,False,0.685
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.62
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Spot,False,0.925
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Studio,False,0.95
 CIC,UNSW,speaker,CIC Google Nest Mini,False,0.53
 CIC,UNSW,speaker,CIC Sonos One Speaker,False,0.755
 CIC,Deakin + UNSW,camera,CIC AMCREST WiFi Camera,False,1.0
 CIC,Deakin + UNSW,camera,CIC Arlo Q Camera,False,1.0
 CIC,Deakin + UNSW,camera,CIC Borun/Sichuan-AI Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC HeimVision Smart WiFi Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Home Eye Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Luohe Cam Dog,False,1.0
-CIC,Deakin + UNSW,camera,CIC Nest Indoor Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Netatmo Camera,True,1.0
-CIC,Deakin + UNSW,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
-CIC,Deakin + UNSW,plug,CIC Amazon Plug,False,0.56
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_032979 Plug,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_039AAF Socket,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_0C3994 Plug,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_10098F Socket,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_10ACD8 Plug,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_147FF9 Plug,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_1ACEE1 Socket,False,1.0
-CIC,Deakin + UNSW,plug,CIC Teckin Plug 1,False,1.0
-CIC,Deakin + UNSW,plug,CIC Teckin Plug 2,False,1.0
-CIC,Deakin + UNSW,plug,CIC Yutron Plug 1,False,1.0
-CIC,Deakin + UNSW,plug,CIC Yutron Plug 2,False,1.0
-CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Dot 1,False,0.45
-CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.415
-CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Spot,False,1.0
-CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Studio,False,1.0
-CIC,Deakin + UNSW,speaker,CIC Google Nest Mini,False,0.525
-CIC,Deakin + UNSW,speaker,CIC Sonos One Speaker,False,0.805
-Deakin,CIC,camera,Netatmo indoor camera,True,1.0
-Deakin,CIC,camera,Samsung camera,False,0.01
-Deakin,CIC,camera,TP-Link Tapo camera,False,0.775
-Deakin,CIC,plug,Topersun plug A,False,1.0
-Deakin,CIC,plug,Topersun plug B,False,1.0
-Deakin,CIC,speaker,Echo Show A,False,1.0
-Deakin,CIC,speaker,Echo Show B,False,1.0
-Deakin,UNSW,camera,Netatmo indoor camera,True,1.0
-Deakin,UNSW,camera,Samsung camera,False,1.0
-Deakin,UNSW,camera,TP-Link Tapo camera,False,0.575
-Deakin,UNSW,plug,Topersun plug A,False,0.37
-Deakin,UNSW,plug,Topersun plug B,False,0.37
-Deakin,UNSW,speaker,Echo Show A,False,0.32
-Deakin,UNSW,speaker,Echo Show B,False,0.265
-Deakin,CIC + UNSW,camera,Netatmo indoor camera,True,1.0
-Deakin,CIC + UNSW,camera,Samsung camera,False,1.0
-Deakin,CIC + UNSW,camera,TP-Link Tapo camera,False,0.505
-Deakin,CIC + UNSW,plug,Topersun plug A,False,1.0
-Deakin,CIC + UNSW,plug,Topersun plug B,False,1.0
-Deakin,CIC + UNSW,speaker,Echo Show A,False,1.0
-Deakin,CIC + UNSW,speaker,Echo Show B,False,1.0
-UNSW,CIC,camera,Dropcam,False,1.0
-UNSW,CIC,camera,Insteon camera,False,1.0
-UNSW,CIC,camera,Netatmo Welcome,True,1.0
-UNSW,CIC,camera,Samsung SmartCam,False,0.975
-UNSW,CIC,camera,TP-Link camera,False,0.46
-UNSW,CIC,plug,Belkin Wemo switch,False,0.145
-UNSW,CIC,plug,TP-Link plug,False,0.855
-UNSW,CIC,plug,iHome plug,False,1.0
-UNSW,CIC,speaker,Amazon Echo,False,0.79
-UNSW,CIC,speaker,Triby speaker,False,0.995
-UNSW,Deakin,camera,Dropcam,False,0.0
-UNSW,Deakin,camera,Insteon camera,False,1.0
-UNSW,Deakin,camera,Netatmo Welcome,True,0.885
-UNSW,Deakin,camera,Samsung SmartCam,False,0.855
-UNSW,Deakin,camera,TP-Link camera,False,0.995
-UNSW,Deakin,plug,Belkin Wemo switch,False,0.0
-UNSW,Deakin,plug,TP-Link plug,False,0.0
-UNSW,Deakin,plug,iHome plug,False,1.0
-UNSW,Deakin,speaker,Amazon Echo,False,0.735
-UNSW,Deakin,speaker,Triby speaker,False,0.005
-UNSW,CIC + Deakin,camera,Dropcam,False,1.0
-UNSW,CIC + Deakin,camera,Insteon camera,False,1.0
-UNSW,CIC + Deakin,camera,Netatmo Welcome,True,1.0
-UNSW,CIC + Deakin,camera,Samsung SmartCam,False,0.99
-UNSW,CIC + Deakin,camera,TP-Link camera,False,1.0
-UNSW,CIC + Deakin,plug,Belkin Wemo switch,False,0.0
-UNSW,CIC + Deakin,plug,TP-Link plug,False,0.0
-UNSW,CIC + Deakin,plug,iHome plug,False,1.0
-UNSW,CIC + Deakin,speaker,Amazon Echo,False,0.32
-UNSW,CIC + Deakin,speaker,Triby speaker,False,0.995
-CIC,Deakin,camera,CIC AMCREST WiFi Camera,False,1.0
-CIC,Deakin,camera,CIC Arlo Q Camera,False,0.795
-CIC,Deakin,camera,CIC Borun/Sichuan-AI Camera,False,1.0
-CIC,Deakin,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,1.0
-CIC,Deakin,camera,CIC HeimVision Smart WiFi Camera,False,1.0
-CIC,Deakin,camera,CIC Home Eye Camera,False,0.98
-CIC,Deakin,camera,CIC Luohe Cam Dog,False,1.0
-CIC,Deakin,camera,CIC Nest Indoor Camera,False,1.0
-CIC,Deakin,camera,CIC Netatmo Camera,True,1.0
-CIC,Deakin,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
-CIC,Deakin,plug,CIC Amazon Plug,False,0.52
-CIC,Deakin,plug,CIC Gosund ESP_032979 Plug,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_039AAF Socket,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_0C3994 Plug,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_10098F Socket,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_10ACD8 Plug,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_147FF9 Plug,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_1ACEE1 Socket,False,1.0
-CIC,Deakin,plug,CIC Teckin Plug 1,False,1.0
-CIC,Deakin,plug,CIC Teckin Plug 2,False,1.0
-CIC,Deakin,plug,CIC Yutron Plug 1,False,1.0
-CIC,Deakin,plug,CIC Yutron Plug 2,False,1.0
-CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 1,False,0.3
-CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 2,False,0.3
-CIC,Deakin,speaker,CIC Amazon Alexa Echo Spot,False,1.0
-CIC,Deakin,speaker,CIC Amazon Alexa Echo Studio,False,1.0
-CIC,Deakin,speaker,CIC Google Nest Mini,False,0.7
-CIC,Deakin,speaker,CIC Sonos One Speaker,False,0.32
-CIC,UNSW,camera,CIC AMCREST WiFi Camera,False,1.0
-CIC,UNSW,camera,CIC Arlo Q Camera,False,1.0
-CIC,UNSW,camera,CIC Borun/Sichuan-AI Camera,False,0.985
-CIC,UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,0.945
-CIC,UNSW,camera,CIC HeimVision Smart WiFi Camera,False,1.0
-CIC,UNSW,camera,CIC Home Eye Camera,False,1.0
-CIC,UNSW,camera,CIC Luohe Cam Dog,False,1.0
-CIC,UNSW,camera,CIC Nest Indoor Camera,False,1.0
-CIC,UNSW,camera,CIC Netatmo Camera,True,0.99
-CIC,UNSW,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
-CIC,UNSW,plug,CIC Amazon Plug,False,0.825
-CIC,UNSW,plug,CIC Gosund ESP_032979 Plug,False,0.975
-CIC,UNSW,plug,CIC Gosund ESP_039AAF Socket,False,0.98
-CIC,UNSW,plug,CIC Gosund ESP_0C3994 Plug,False,0.99
-CIC,UNSW,plug,CIC Gosund ESP_10098F Socket,False,0.96
-CIC,UNSW,plug,CIC Gosund ESP_10ACD8 Plug,False,0.965
-CIC,UNSW,plug,CIC Gosund ESP_147FF9 Plug,False,0.985
-CIC,UNSW,plug,CIC Gosund ESP_1ACEE1 Socket,False,0.985
-CIC,UNSW,plug,CIC Teckin Plug 1,False,0.585
-CIC,UNSW,plug,CIC Teckin Plug 2,False,0.63
-CIC,UNSW,plug,CIC Yutron Plug 1,False,0.615
-CIC,UNSW,plug,CIC Yutron Plug 2,False,0.645
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 1,False,0.53
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.535
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Spot,False,0.905
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Studio,False,0.845
-CIC,UNSW,speaker,CIC Google Nest Mini,False,0.575
-CIC,UNSW,speaker,CIC Sonos One Speaker,False,0.69
-CIC,Deakin + UNSW,camera,CIC AMCREST WiFi Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Arlo Q Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Borun/Sichuan-AI Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC HeimVision Smart WiFi Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Home Eye Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Luohe Cam Dog,False,1.0
-CIC,Deakin + UNSW,camera,CIC Nest Indoor Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Netatmo Camera,True,0.995
-CIC,Deakin + UNSW,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
-CIC,Deakin + UNSW,plug,CIC Amazon Plug,False,0.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_032979 Plug,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_039AAF Socket,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_0C3994 Plug,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_10098F Socket,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_10ACD8 Plug,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_147FF9 Plug,False,1.0
-CIC,Deakin + UNSW,plug,CIC Gosund ESP_1ACEE1 Socket,False,1.0
-CIC,Deakin + UNSW,plug,CIC Teckin Plug 1,False,1.0
-CIC,Deakin + UNSW,plug,CIC Teckin Plug 2,False,1.0
-CIC,Deakin + UNSW,plug,CIC Yutron Plug 1,False,1.0
-CIC,Deakin + UNSW,plug,CIC Yutron Plug 2,False,1.0
-CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Dot 1,False,0.26
-CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.245
-CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Spot,False,1.0
-CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Studio,False,1.0
-CIC,Deakin + UNSW,speaker,CIC Google Nest Mini,False,0.55
-CIC,Deakin + UNSW,speaker,CIC Sonos One Speaker,False,0.73
-Deakin,CIC,camera,Netatmo indoor camera,True,1.0
-Deakin,CIC,camera,Samsung camera,False,0.005
-Deakin,CIC,camera,TP-Link Tapo camera,False,0.095
-Deakin,CIC,plug,Topersun plug A,False,1.0
-Deakin,CIC,plug,Topersun plug B,False,1.0
-Deakin,CIC,speaker,Echo Show A,False,1.0
-Deakin,CIC,speaker,Echo Show B,False,1.0
-Deakin,UNSW,camera,Netatmo indoor camera,True,0.995
-Deakin,UNSW,camera,Samsung camera,False,1.0
-Deakin,UNSW,camera,TP-Link Tapo camera,False,0.345
-Deakin,UNSW,plug,Topersun plug A,False,0.335
-Deakin,UNSW,plug,Topersun plug B,False,0.295
-Deakin,UNSW,speaker,Echo Show A,False,0.305
-Deakin,UNSW,speaker,Echo Show B,False,0.275
-Deakin,CIC + UNSW,camera,Netatmo indoor camera,True,1.0
-Deakin,CIC + UNSW,camera,Samsung camera,False,0.995
-Deakin,CIC + UNSW,camera,TP-Link Tapo camera,False,0.405
-Deakin,CIC + UNSW,plug,Topersun plug A,False,0.96
-Deakin,CIC + UNSW,plug,Topersun plug B,False,0.975
-Deakin,CIC + UNSW,speaker,Echo Show A,False,1.0
-Deakin,CIC + UNSW,speaker,Echo Show B,False,1.0
-UNSW,CIC,camera,Dropcam,False,1.0
-UNSW,CIC,camera,Insteon camera,False,1.0
-UNSW,CIC,camera,Netatmo Welcome,True,0.995
-UNSW,CIC,camera,Samsung SmartCam,False,0.94
-UNSW,CIC,camera,TP-Link camera,False,0.425
-UNSW,CIC,plug,Belkin Wemo switch,False,1.0
-UNSW,CIC,plug,TP-Link plug,False,0.885
-UNSW,CIC,plug,iHome plug,False,0.98
-UNSW,CIC,speaker,Amazon Echo,False,0.77
-UNSW,CIC,speaker,Triby speaker,False,0.96
-UNSW,Deakin,camera,Dropcam,False,1.0
-UNSW,Deakin,camera,Insteon camera,False,1.0
-UNSW,Deakin,camera,Netatmo Welcome,True,0.99
-UNSW,Deakin,camera,Samsung SmartCam,False,0.835
-UNSW,Deakin,camera,TP-Link camera,False,0.985
-UNSW,Deakin,plug,Belkin Wemo switch,False,0.025
-UNSW,Deakin,plug,TP-Link plug,False,0.0
-UNSW,Deakin,plug,iHome plug,False,0.985
-UNSW,Deakin,speaker,Amazon Echo,False,0.935
-UNSW,Deakin,speaker,Triby speaker,False,0.015
-UNSW,CIC + Deakin,camera,Dropcam,False,1.0
-UNSW,CIC + Deakin,camera,Insteon camera,False,1.0
-UNSW,CIC + Deakin,camera,Netatmo Welcome,True,0.995
-UNSW,CIC + Deakin,camera,Samsung SmartCam,False,0.995
-UNSW,CIC + Deakin,camera,TP-Link camera,False,1.0
-UNSW,CIC + Deakin,plug,Belkin Wemo switch,False,0.0
-UNSW,CIC + Deakin,plug,TP-Link plug,False,0.0
-UNSW,CIC + Deakin,plug,iHome plug,False,0.99
-UNSW,CIC + Deakin,speaker,Amazon Echo,False,0.74
-UNSW,CIC + Deakin,speaker,Triby speaker,False,1.0
-CIC,Deakin,camera,CIC AMCREST WiFi Camera,False,1.0
-CIC,Deakin,camera,CIC Arlo Q Camera,False,0.685
-CIC,Deakin,camera,CIC Borun/Sichuan-AI Camera,False,1.0
-CIC,Deakin,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,1.0
-CIC,Deakin,camera,CIC HeimVision Smart WiFi Camera,False,0.665
-CIC,Deakin,camera,CIC Home Eye Camera,False,1.0
-CIC,Deakin,camera,CIC Luohe Cam Dog,False,1.0
-CIC,Deakin,camera,CIC Nest Indoor Camera,False,0.005
-CIC,Deakin,camera,CIC Netatmo Camera,True,1.0
-CIC,Deakin,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
-CIC,Deakin,plug,CIC Amazon Plug,False,0.975
-CIC,Deakin,plug,CIC Gosund ESP_032979 Plug,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_039AAF Socket,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_0C3994 Plug,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_10098F Socket,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_10ACD8 Plug,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_147FF9 Plug,False,1.0
-CIC,Deakin,plug,CIC Gosund ESP_1ACEE1 Socket,False,1.0
-CIC,Deakin,plug,CIC Teckin Plug 1,False,1.0
-CIC,Deakin,plug,CIC Teckin Plug 2,False,1.0
-CIC,Deakin,plug,CIC Yutron Plug 1,False,1.0
-CIC,Deakin,plug,CIC Yutron Plug 2,False,1.0
-CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 1,False,0.955
-CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 2,False,0.96
-CIC,Deakin,speaker,CIC Amazon Alexa Echo Spot,False,0.995
-CIC,Deakin,speaker,CIC Amazon Alexa Echo Studio,False,0.995
-CIC,Deakin,speaker,CIC Google Nest Mini,False,0.65
-CIC,Deakin,speaker,CIC Sonos One Speaker,False,0.115
-CIC,UNSW,camera,CIC AMCREST WiFi Camera,False,1.0
-CIC,UNSW,camera,CIC Arlo Q Camera,False,1.0
-CIC,UNSW,camera,CIC Borun/Sichuan-AI Camera,False,0.995
-CIC,UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,0.955
-CIC,UNSW,camera,CIC HeimVision Smart WiFi Camera,False,1.0
-CIC,UNSW,camera,CIC Home Eye Camera,False,1.0
-CIC,UNSW,camera,CIC Luohe Cam Dog,False,1.0
-CIC,UNSW,camera,CIC Nest Indoor Camera,False,1.0
-CIC,UNSW,camera,CIC Netatmo Camera,True,1.0
-CIC,UNSW,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
-CIC,UNSW,plug,CIC Amazon Plug,False,0.84
-CIC,UNSW,plug,CIC Gosund ESP_032979 Plug,False,0.97
-CIC,UNSW,plug,CIC Gosund ESP_039AAF Socket,False,0.98
-CIC,UNSW,plug,CIC Gosund ESP_0C3994 Plug,False,0.97
-CIC,UNSW,plug,CIC Gosund ESP_10098F Socket,False,0.965
-CIC,UNSW,plug,CIC Gosund ESP_10ACD8 Plug,False,0.97
-CIC,UNSW,plug,CIC Gosund ESP_147FF9 Plug,False,0.985
-CIC,UNSW,plug,CIC Gosund ESP_1ACEE1 Socket,False,0.975
-CIC,UNSW,plug,CIC Teckin Plug 1,False,0.555
-CIC,UNSW,plug,CIC Teckin Plug 2,False,0.55
-CIC,UNSW,plug,CIC Yutron Plug 1,False,0.61
-CIC,UNSW,plug,CIC Yutron Plug 2,False,0.62
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 1,False,0.195
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.13
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Spot,False,0.88
-CIC,UNSW,speaker,CIC Amazon Alexa Echo Studio,False,0.87
-CIC,UNSW,speaker,CIC Google Nest Mini,False,0.545
-CIC,UNSW,speaker,CIC Sonos One Speaker,False,0.705
-CIC,Deakin + UNSW,camera,CIC AMCREST WiFi Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Arlo Q Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC Borun/Sichuan-AI Camera,False,1.0
-CIC,Deakin + UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,0.995
 CIC,Deakin + UNSW,camera,CIC HeimVision Smart WiFi Camera,False,1.0
 CIC,Deakin + UNSW,camera,CIC Home Eye Camera,False,1.0
 CIC,Deakin + UNSW,camera,CIC Luohe Cam Dog,False,1.0
@@ -618,14 +78,554 @@ CIC,Deakin + UNSW,plug,CIC Teckin Plug 2,False,1.0
 CIC,Deakin + UNSW,plug,CIC Yutron Plug 1,False,1.0
 CIC,Deakin + UNSW,plug,CIC Yutron Plug 2,False,1.0
 CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Dot 1,False,0.57
-CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.575
-CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Spot,False,0.995
-CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Studio,False,0.995
-CIC,Deakin + UNSW,speaker,CIC Google Nest Mini,False,0.53
-CIC,Deakin + UNSW,speaker,CIC Sonos One Speaker,False,0.76
+CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.62
+CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Spot,False,1.0
+CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Studio,False,1.0
+CIC,Deakin + UNSW,speaker,CIC Google Nest Mini,False,0.535
+CIC,Deakin + UNSW,speaker,CIC Sonos One Speaker,False,0.765
+Deakin,CIC,camera,Netatmo indoor camera,True,1.0
+Deakin,CIC,camera,Samsung camera,False,0.005
+Deakin,CIC,camera,TP-Link Tapo camera,False,0.05
+Deakin,CIC,plug,Topersun plug A,False,1.0
+Deakin,CIC,plug,Topersun plug B,False,1.0
+Deakin,CIC,speaker,Echo Show A,False,1.0
+Deakin,CIC,speaker,Echo Show B,False,1.0
+Deakin,UNSW,camera,Netatmo indoor camera,True,1.0
+Deakin,UNSW,camera,Samsung camera,False,1.0
+Deakin,UNSW,camera,TP-Link Tapo camera,False,0.64
+Deakin,UNSW,plug,Topersun plug A,False,0.385
+Deakin,UNSW,plug,Topersun plug B,False,0.36
+Deakin,UNSW,speaker,Echo Show A,False,0.45
+Deakin,UNSW,speaker,Echo Show B,False,0.56
+Deakin,CIC + UNSW,camera,Netatmo indoor camera,True,1.0
+Deakin,CIC + UNSW,camera,Samsung camera,False,1.0
+Deakin,CIC + UNSW,camera,TP-Link Tapo camera,False,0.53
+Deakin,CIC + UNSW,plug,Topersun plug A,False,1.0
+Deakin,CIC + UNSW,plug,Topersun plug B,False,1.0
+Deakin,CIC + UNSW,speaker,Echo Show A,False,1.0
+Deakin,CIC + UNSW,speaker,Echo Show B,False,1.0
+UNSW,CIC,camera,Dropcam,False,1.0
+UNSW,CIC,camera,Insteon camera,False,1.0
+UNSW,CIC,camera,Netatmo Welcome,True,0.99
+UNSW,CIC,camera,Samsung SmartCam,False,0.98
+UNSW,CIC,camera,TP-Link camera,False,0.41
+UNSW,CIC,plug,Belkin Wemo switch,False,0.995
+UNSW,CIC,plug,TP-Link plug,False,0.885
+UNSW,CIC,plug,iHome plug,False,0.995
+UNSW,CIC,speaker,Amazon Echo,False,0.635
+UNSW,CIC,speaker,Triby speaker,False,0.03
+UNSW,Deakin,camera,Dropcam,False,0.0
+UNSW,Deakin,camera,Insteon camera,False,0.29
+UNSW,Deakin,camera,Netatmo Welcome,True,0.84
+UNSW,Deakin,camera,Samsung SmartCam,False,0.825
+UNSW,Deakin,camera,TP-Link camera,False,0.98
+UNSW,Deakin,plug,Belkin Wemo switch,False,0.09
+UNSW,Deakin,plug,TP-Link plug,False,0.38
+UNSW,Deakin,plug,iHome plug,False,0.98
+UNSW,Deakin,speaker,Amazon Echo,False,1.0
+UNSW,Deakin,speaker,Triby speaker,False,0.01
+UNSW,CIC + Deakin,camera,Dropcam,False,1.0
+UNSW,CIC + Deakin,camera,Insteon camera,False,1.0
+UNSW,CIC + Deakin,camera,Netatmo Welcome,True,0.98
+UNSW,CIC + Deakin,camera,Samsung SmartCam,False,1.0
+UNSW,CIC + Deakin,camera,TP-Link camera,False,1.0
+UNSW,CIC + Deakin,plug,Belkin Wemo switch,False,0.0
+UNSW,CIC + Deakin,plug,TP-Link plug,False,0.0
+UNSW,CIC + Deakin,plug,iHome plug,False,1.0
+UNSW,CIC + Deakin,speaker,Amazon Echo,False,0.68
+UNSW,CIC + Deakin,speaker,Triby speaker,False,0.995
+CIC,Deakin,camera,CIC AMCREST WiFi Camera,False,1.0
+CIC,Deakin,camera,CIC Arlo Q Camera,False,0.885
+CIC,Deakin,camera,CIC Borun/Sichuan-AI Camera,False,1.0
+CIC,Deakin,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,1.0
+CIC,Deakin,camera,CIC HeimVision Smart WiFi Camera,False,0.985
+CIC,Deakin,camera,CIC Home Eye Camera,False,0.92
+CIC,Deakin,camera,CIC Luohe Cam Dog,False,1.0
+CIC,Deakin,camera,CIC Nest Indoor Camera,False,1.0
+CIC,Deakin,camera,CIC Netatmo Camera,True,1.0
+CIC,Deakin,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
+CIC,Deakin,plug,CIC Amazon Plug,False,0.99
+CIC,Deakin,plug,CIC Gosund ESP_032979 Plug,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_039AAF Socket,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_0C3994 Plug,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_10098F Socket,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_10ACD8 Plug,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_147FF9 Plug,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_1ACEE1 Socket,False,1.0
+CIC,Deakin,plug,CIC Teckin Plug 1,False,1.0
+CIC,Deakin,plug,CIC Teckin Plug 2,False,1.0
+CIC,Deakin,plug,CIC Yutron Plug 1,False,1.0
+CIC,Deakin,plug,CIC Yutron Plug 2,False,1.0
+CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 1,False,0.965
+CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 2,False,0.955
+CIC,Deakin,speaker,CIC Amazon Alexa Echo Spot,False,1.0
+CIC,Deakin,speaker,CIC Amazon Alexa Echo Studio,False,1.0
+CIC,Deakin,speaker,CIC Google Nest Mini,False,0.925
+CIC,Deakin,speaker,CIC Sonos One Speaker,False,0.4
+CIC,UNSW,camera,CIC AMCREST WiFi Camera,False,1.0
+CIC,UNSW,camera,CIC Arlo Q Camera,False,1.0
+CIC,UNSW,camera,CIC Borun/Sichuan-AI Camera,False,1.0
+CIC,UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,0.905
+CIC,UNSW,camera,CIC HeimVision Smart WiFi Camera,False,0.995
+CIC,UNSW,camera,CIC Home Eye Camera,False,1.0
+CIC,UNSW,camera,CIC Luohe Cam Dog,False,1.0
+CIC,UNSW,camera,CIC Nest Indoor Camera,False,0.995
+CIC,UNSW,camera,CIC Netatmo Camera,True,0.99
+CIC,UNSW,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
+CIC,UNSW,plug,CIC Amazon Plug,False,0.82
+CIC,UNSW,plug,CIC Gosund ESP_032979 Plug,False,0.975
+CIC,UNSW,plug,CIC Gosund ESP_039AAF Socket,False,0.985
+CIC,UNSW,plug,CIC Gosund ESP_0C3994 Plug,False,0.99
+CIC,UNSW,plug,CIC Gosund ESP_10098F Socket,False,0.98
+CIC,UNSW,plug,CIC Gosund ESP_10ACD8 Plug,False,0.98
+CIC,UNSW,plug,CIC Gosund ESP_147FF9 Plug,False,0.98
+CIC,UNSW,plug,CIC Gosund ESP_1ACEE1 Socket,False,0.99
+CIC,UNSW,plug,CIC Teckin Plug 1,False,0.58
+CIC,UNSW,plug,CIC Teckin Plug 2,False,0.535
+CIC,UNSW,plug,CIC Yutron Plug 1,False,0.625
+CIC,UNSW,plug,CIC Yutron Plug 2,False,0.61
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 1,False,0.51
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.47
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Spot,False,0.955
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Studio,False,0.925
+CIC,UNSW,speaker,CIC Google Nest Mini,False,0.63
+CIC,UNSW,speaker,CIC Sonos One Speaker,False,0.72
+CIC,Deakin + UNSW,camera,CIC AMCREST WiFi Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC Arlo Q Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC Borun/Sichuan-AI Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC HeimVision Smart WiFi Camera,False,0.985
+CIC,Deakin + UNSW,camera,CIC Home Eye Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC Luohe Cam Dog,False,1.0
+CIC,Deakin + UNSW,camera,CIC Nest Indoor Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC Netatmo Camera,True,0.995
+CIC,Deakin + UNSW,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
+CIC,Deakin + UNSW,plug,CIC Amazon Plug,False,0.335
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_032979 Plug,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_039AAF Socket,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_0C3994 Plug,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_10098F Socket,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_10ACD8 Plug,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_147FF9 Plug,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_1ACEE1 Socket,False,1.0
+CIC,Deakin + UNSW,plug,CIC Teckin Plug 1,False,1.0
+CIC,Deakin + UNSW,plug,CIC Teckin Plug 2,False,1.0
+CIC,Deakin + UNSW,plug,CIC Yutron Plug 1,False,1.0
+CIC,Deakin + UNSW,plug,CIC Yutron Plug 2,False,1.0
+CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Dot 1,False,0.395
+CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.36
+CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Spot,False,1.0
+CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Studio,False,1.0
+CIC,Deakin + UNSW,speaker,CIC Google Nest Mini,False,0.56
+CIC,Deakin + UNSW,speaker,CIC Sonos One Speaker,False,0.74
+Deakin,CIC,camera,Netatmo indoor camera,True,1.0
+Deakin,CIC,camera,Samsung camera,False,0.005
+Deakin,CIC,camera,TP-Link Tapo camera,False,0.175
+Deakin,CIC,plug,Topersun plug A,False,1.0
+Deakin,CIC,plug,Topersun plug B,False,1.0
+Deakin,CIC,speaker,Echo Show A,False,1.0
+Deakin,CIC,speaker,Echo Show B,False,1.0
+Deakin,UNSW,camera,Netatmo indoor camera,True,1.0
+Deakin,UNSW,camera,Samsung camera,False,1.0
+Deakin,UNSW,camera,TP-Link Tapo camera,False,0.45
+Deakin,UNSW,plug,Topersun plug A,False,0.365
+Deakin,UNSW,plug,Topersun plug B,False,0.405
+Deakin,UNSW,speaker,Echo Show A,False,0.61
+Deakin,UNSW,speaker,Echo Show B,False,0.685
+Deakin,CIC + UNSW,camera,Netatmo indoor camera,True,1.0
+Deakin,CIC + UNSW,camera,Samsung camera,False,1.0
+Deakin,CIC + UNSW,camera,TP-Link Tapo camera,False,0.525
+Deakin,CIC + UNSW,plug,Topersun plug A,False,0.95
+Deakin,CIC + UNSW,plug,Topersun plug B,False,0.96
+Deakin,CIC + UNSW,speaker,Echo Show A,False,1.0
+Deakin,CIC + UNSW,speaker,Echo Show B,False,1.0
+UNSW,CIC,camera,Dropcam,False,1.0
+UNSW,CIC,camera,Insteon camera,False,1.0
+UNSW,CIC,camera,Netatmo Welcome,True,0.99
+UNSW,CIC,camera,Samsung SmartCam,False,1.0
+UNSW,CIC,camera,TP-Link camera,False,0.44
+UNSW,CIC,plug,Belkin Wemo switch,False,0.985
+UNSW,CIC,plug,TP-Link plug,False,0.75
+UNSW,CIC,plug,iHome plug,False,0.99
+UNSW,CIC,speaker,Amazon Echo,False,0.685
+UNSW,CIC,speaker,Triby speaker,False,0.58
+UNSW,Deakin,camera,Dropcam,False,1.0
+UNSW,Deakin,camera,Insteon camera,False,0.505
+UNSW,Deakin,camera,Netatmo Welcome,True,0.99
+UNSW,Deakin,camera,Samsung SmartCam,False,0.79
+UNSW,Deakin,camera,TP-Link camera,False,1.0
+UNSW,Deakin,plug,Belkin Wemo switch,False,0.03
+UNSW,Deakin,plug,TP-Link plug,False,0.005
+UNSW,Deakin,plug,iHome plug,False,0.985
+UNSW,Deakin,speaker,Amazon Echo,False,1.0
+UNSW,Deakin,speaker,Triby speaker,False,0.015
+UNSW,CIC + Deakin,camera,Dropcam,False,1.0
+UNSW,CIC + Deakin,camera,Insteon camera,False,1.0
+UNSW,CIC + Deakin,camera,Netatmo Welcome,True,0.995
+UNSW,CIC + Deakin,camera,Samsung SmartCam,False,0.995
+UNSW,CIC + Deakin,camera,TP-Link camera,False,1.0
+UNSW,CIC + Deakin,plug,Belkin Wemo switch,False,0.0
+UNSW,CIC + Deakin,plug,TP-Link plug,False,0.0
+UNSW,CIC + Deakin,plug,iHome plug,False,0.995
+UNSW,CIC + Deakin,speaker,Amazon Echo,False,0.715
+UNSW,CIC + Deakin,speaker,Triby speaker,False,0.995
+CIC,Deakin,camera,CIC AMCREST WiFi Camera,False,1.0
+CIC,Deakin,camera,CIC Arlo Q Camera,False,0.885
+CIC,Deakin,camera,CIC Borun/Sichuan-AI Camera,False,1.0
+CIC,Deakin,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,1.0
+CIC,Deakin,camera,CIC HeimVision Smart WiFi Camera,False,0.98
+CIC,Deakin,camera,CIC Home Eye Camera,False,0.95
+CIC,Deakin,camera,CIC Luohe Cam Dog,False,1.0
+CIC,Deakin,camera,CIC Nest Indoor Camera,False,0.19
+CIC,Deakin,camera,CIC Netatmo Camera,True,0.985
+CIC,Deakin,camera,CIC SIMCAM 1S (AMPAKTec),False,0.96
+CIC,Deakin,plug,CIC Amazon Plug,False,0.995
+CIC,Deakin,plug,CIC Gosund ESP_032979 Plug,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_039AAF Socket,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_0C3994 Plug,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_10098F Socket,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_10ACD8 Plug,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_147FF9 Plug,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_1ACEE1 Socket,False,1.0
+CIC,Deakin,plug,CIC Teckin Plug 1,False,1.0
+CIC,Deakin,plug,CIC Teckin Plug 2,False,1.0
+CIC,Deakin,plug,CIC Yutron Plug 1,False,1.0
+CIC,Deakin,plug,CIC Yutron Plug 2,False,1.0
+CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 1,False,0.945
+CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 2,False,0.88
+CIC,Deakin,speaker,CIC Amazon Alexa Echo Spot,False,1.0
+CIC,Deakin,speaker,CIC Amazon Alexa Echo Studio,False,1.0
+CIC,Deakin,speaker,CIC Google Nest Mini,False,0.675
+CIC,Deakin,speaker,CIC Sonos One Speaker,False,0.11
+CIC,UNSW,camera,CIC AMCREST WiFi Camera,False,1.0
+CIC,UNSW,camera,CIC Arlo Q Camera,False,1.0
+CIC,UNSW,camera,CIC Borun/Sichuan-AI Camera,False,0.995
+CIC,UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,0.98
+CIC,UNSW,camera,CIC HeimVision Smart WiFi Camera,False,0.975
+CIC,UNSW,camera,CIC Home Eye Camera,False,0.985
+CIC,UNSW,camera,CIC Luohe Cam Dog,False,1.0
+CIC,UNSW,camera,CIC Nest Indoor Camera,False,0.995
+CIC,UNSW,camera,CIC Netatmo Camera,True,1.0
+CIC,UNSW,camera,CIC SIMCAM 1S (AMPAKTec),False,0.99
+CIC,UNSW,plug,CIC Amazon Plug,False,0.88
+CIC,UNSW,plug,CIC Gosund ESP_032979 Plug,False,0.99
+CIC,UNSW,plug,CIC Gosund ESP_039AAF Socket,False,0.985
+CIC,UNSW,plug,CIC Gosund ESP_0C3994 Plug,False,0.99
+CIC,UNSW,plug,CIC Gosund ESP_10098F Socket,False,0.97
+CIC,UNSW,plug,CIC Gosund ESP_10ACD8 Plug,False,0.985
+CIC,UNSW,plug,CIC Gosund ESP_147FF9 Plug,False,0.98
+CIC,UNSW,plug,CIC Gosund ESP_1ACEE1 Socket,False,0.99
+CIC,UNSW,plug,CIC Teckin Plug 1,False,0.59
+CIC,UNSW,plug,CIC Teckin Plug 2,False,0.62
+CIC,UNSW,plug,CIC Yutron Plug 1,False,0.605
+CIC,UNSW,plug,CIC Yutron Plug 2,False,0.645
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 1,False,0.38
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.37
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Spot,False,0.865
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Studio,False,0.795
+CIC,UNSW,speaker,CIC Google Nest Mini,False,0.52
+CIC,UNSW,speaker,CIC Sonos One Speaker,False,0.685
+CIC,Deakin + UNSW,camera,CIC AMCREST WiFi Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC Arlo Q Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC Borun/Sichuan-AI Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC HeimVision Smart WiFi Camera,False,0.985
+CIC,Deakin + UNSW,camera,CIC Home Eye Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC Luohe Cam Dog,False,1.0
+CIC,Deakin + UNSW,camera,CIC Nest Indoor Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC Netatmo Camera,True,1.0
+CIC,Deakin + UNSW,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
+CIC,Deakin + UNSW,plug,CIC Amazon Plug,False,0.63
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_032979 Plug,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_039AAF Socket,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_0C3994 Plug,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_10098F Socket,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_10ACD8 Plug,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_147FF9 Plug,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_1ACEE1 Socket,False,1.0
+CIC,Deakin + UNSW,plug,CIC Teckin Plug 1,False,1.0
+CIC,Deakin + UNSW,plug,CIC Teckin Plug 2,False,1.0
+CIC,Deakin + UNSW,plug,CIC Yutron Plug 1,False,1.0
+CIC,Deakin + UNSW,plug,CIC Yutron Plug 2,False,1.0
+CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Dot 1,False,0.405
+CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.315
+CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Spot,False,1.0
+CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Studio,False,1.0
+CIC,Deakin + UNSW,speaker,CIC Google Nest Mini,False,0.535
+CIC,Deakin + UNSW,speaker,CIC Sonos One Speaker,False,0.72
+Deakin,CIC,camera,Netatmo indoor camera,True,1.0
+Deakin,CIC,camera,Samsung camera,False,0.01
+Deakin,CIC,camera,TP-Link Tapo camera,False,0.58
+Deakin,CIC,plug,Topersun plug A,False,1.0
+Deakin,CIC,plug,Topersun plug B,False,1.0
+Deakin,CIC,speaker,Echo Show A,False,1.0
+Deakin,CIC,speaker,Echo Show B,False,1.0
+Deakin,UNSW,camera,Netatmo indoor camera,True,1.0
+Deakin,UNSW,camera,Samsung camera,False,1.0
+Deakin,UNSW,camera,TP-Link Tapo camera,False,0.575
+Deakin,UNSW,plug,Topersun plug A,False,0.37
+Deakin,UNSW,plug,Topersun plug B,False,0.37
+Deakin,UNSW,speaker,Echo Show A,False,0.32
+Deakin,UNSW,speaker,Echo Show B,False,0.265
+Deakin,CIC + UNSW,camera,Netatmo indoor camera,True,1.0
+Deakin,CIC + UNSW,camera,Samsung camera,False,1.0
+Deakin,CIC + UNSW,camera,TP-Link Tapo camera,False,0.41
+Deakin,CIC + UNSW,plug,Topersun plug A,False,0.955
+Deakin,CIC + UNSW,plug,Topersun plug B,False,0.97
+Deakin,CIC + UNSW,speaker,Echo Show A,False,1.0
+Deakin,CIC + UNSW,speaker,Echo Show B,False,1.0
+UNSW,CIC,camera,Dropcam,False,1.0
+UNSW,CIC,camera,Insteon camera,False,1.0
+UNSW,CIC,camera,Netatmo Welcome,True,1.0
+UNSW,CIC,camera,Samsung SmartCam,False,0.995
+UNSW,CIC,camera,TP-Link camera,False,0.465
+UNSW,CIC,plug,Belkin Wemo switch,False,0.005
+UNSW,CIC,plug,TP-Link plug,False,0.16
+UNSW,CIC,plug,iHome plug,False,1.0
+UNSW,CIC,speaker,Amazon Echo,False,0.72
+UNSW,CIC,speaker,Triby speaker,False,1.0
+UNSW,Deakin,camera,Dropcam,False,0.0
+UNSW,Deakin,camera,Insteon camera,False,1.0
+UNSW,Deakin,camera,Netatmo Welcome,True,0.885
+UNSW,Deakin,camera,Samsung SmartCam,False,0.855
+UNSW,Deakin,camera,TP-Link camera,False,0.995
+UNSW,Deakin,plug,Belkin Wemo switch,False,0.0
+UNSW,Deakin,plug,TP-Link plug,False,0.0
+UNSW,Deakin,plug,iHome plug,False,1.0
+UNSW,Deakin,speaker,Amazon Echo,False,0.735
+UNSW,Deakin,speaker,Triby speaker,False,0.005
+UNSW,CIC + Deakin,camera,Dropcam,False,1.0
+UNSW,CIC + Deakin,camera,Insteon camera,False,1.0
+UNSW,CIC + Deakin,camera,Netatmo Welcome,True,1.0
+UNSW,CIC + Deakin,camera,Samsung SmartCam,False,0.99
+UNSW,CIC + Deakin,camera,TP-Link camera,False,1.0
+UNSW,CIC + Deakin,plug,Belkin Wemo switch,False,0.0
+UNSW,CIC + Deakin,plug,TP-Link plug,False,0.0
+UNSW,CIC + Deakin,plug,iHome plug,False,1.0
+UNSW,CIC + Deakin,speaker,Amazon Echo,False,0.72
+UNSW,CIC + Deakin,speaker,Triby speaker,False,1.0
+CIC,Deakin,camera,CIC AMCREST WiFi Camera,False,1.0
+CIC,Deakin,camera,CIC Arlo Q Camera,False,0.905
+CIC,Deakin,camera,CIC Borun/Sichuan-AI Camera,False,1.0
+CIC,Deakin,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,1.0
+CIC,Deakin,camera,CIC HeimVision Smart WiFi Camera,False,0.99
+CIC,Deakin,camera,CIC Home Eye Camera,False,0.985
+CIC,Deakin,camera,CIC Luohe Cam Dog,False,1.0
+CIC,Deakin,camera,CIC Nest Indoor Camera,False,1.0
+CIC,Deakin,camera,CIC Netatmo Camera,True,1.0
+CIC,Deakin,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
+CIC,Deakin,plug,CIC Amazon Plug,False,0.605
+CIC,Deakin,plug,CIC Gosund ESP_032979 Plug,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_039AAF Socket,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_0C3994 Plug,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_10098F Socket,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_10ACD8 Plug,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_147FF9 Plug,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_1ACEE1 Socket,False,1.0
+CIC,Deakin,plug,CIC Teckin Plug 1,False,1.0
+CIC,Deakin,plug,CIC Teckin Plug 2,False,1.0
+CIC,Deakin,plug,CIC Yutron Plug 1,False,1.0
+CIC,Deakin,plug,CIC Yutron Plug 2,False,1.0
+CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 1,False,0.29
+CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 2,False,0.31
+CIC,Deakin,speaker,CIC Amazon Alexa Echo Spot,False,1.0
+CIC,Deakin,speaker,CIC Amazon Alexa Echo Studio,False,1.0
+CIC,Deakin,speaker,CIC Google Nest Mini,False,0.715
+CIC,Deakin,speaker,CIC Sonos One Speaker,False,0.3
+CIC,UNSW,camera,CIC AMCREST WiFi Camera,False,1.0
+CIC,UNSW,camera,CIC Arlo Q Camera,False,1.0
+CIC,UNSW,camera,CIC Borun/Sichuan-AI Camera,False,1.0
+CIC,UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,0.99
+CIC,UNSW,camera,CIC HeimVision Smart WiFi Camera,False,0.99
+CIC,UNSW,camera,CIC Home Eye Camera,False,1.0
+CIC,UNSW,camera,CIC Luohe Cam Dog,False,1.0
+CIC,UNSW,camera,CIC Nest Indoor Camera,False,1.0
+CIC,UNSW,camera,CIC Netatmo Camera,True,0.995
+CIC,UNSW,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
+CIC,UNSW,plug,CIC Amazon Plug,False,0.835
+CIC,UNSW,plug,CIC Gosund ESP_032979 Plug,False,0.98
+CIC,UNSW,plug,CIC Gosund ESP_039AAF Socket,False,0.985
+CIC,UNSW,plug,CIC Gosund ESP_0C3994 Plug,False,0.99
+CIC,UNSW,plug,CIC Gosund ESP_10098F Socket,False,0.975
+CIC,UNSW,plug,CIC Gosund ESP_10ACD8 Plug,False,0.99
+CIC,UNSW,plug,CIC Gosund ESP_147FF9 Plug,False,1.0
+CIC,UNSW,plug,CIC Gosund ESP_1ACEE1 Socket,False,0.985
+CIC,UNSW,plug,CIC Teckin Plug 1,False,0.625
+CIC,UNSW,plug,CIC Teckin Plug 2,False,0.645
+CIC,UNSW,plug,CIC Yutron Plug 1,False,0.655
+CIC,UNSW,plug,CIC Yutron Plug 2,False,0.665
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 1,False,0.5
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.53
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Spot,False,0.945
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Studio,False,0.905
+CIC,UNSW,speaker,CIC Google Nest Mini,False,0.635
+CIC,UNSW,speaker,CIC Sonos One Speaker,False,0.695
+CIC,Deakin + UNSW,camera,CIC AMCREST WiFi Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC Arlo Q Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC Borun/Sichuan-AI Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC HeimVision Smart WiFi Camera,False,0.99
+CIC,Deakin + UNSW,camera,CIC Home Eye Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC Luohe Cam Dog,False,1.0
+CIC,Deakin + UNSW,camera,CIC Nest Indoor Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC Netatmo Camera,True,0.995
+CIC,Deakin + UNSW,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
+CIC,Deakin + UNSW,plug,CIC Amazon Plug,False,0.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_032979 Plug,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_039AAF Socket,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_0C3994 Plug,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_10098F Socket,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_10ACD8 Plug,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_147FF9 Plug,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_1ACEE1 Socket,False,1.0
+CIC,Deakin + UNSW,plug,CIC Teckin Plug 1,False,1.0
+CIC,Deakin + UNSW,plug,CIC Teckin Plug 2,False,1.0
+CIC,Deakin + UNSW,plug,CIC Yutron Plug 1,False,1.0
+CIC,Deakin + UNSW,plug,CIC Yutron Plug 2,False,1.0
+CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Dot 1,False,0.215
+CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.27
+CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Spot,False,1.0
+CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Studio,False,1.0
+CIC,Deakin + UNSW,speaker,CIC Google Nest Mini,False,0.605
+CIC,Deakin + UNSW,speaker,CIC Sonos One Speaker,False,0.725
+Deakin,CIC,camera,Netatmo indoor camera,True,1.0
+Deakin,CIC,camera,Samsung camera,False,0.005
+Deakin,CIC,camera,TP-Link Tapo camera,False,0.015
+Deakin,CIC,plug,Topersun plug A,False,1.0
+Deakin,CIC,plug,Topersun plug B,False,1.0
+Deakin,CIC,speaker,Echo Show A,False,1.0
+Deakin,CIC,speaker,Echo Show B,False,1.0
+Deakin,UNSW,camera,Netatmo indoor camera,True,0.995
+Deakin,UNSW,camera,Samsung camera,False,1.0
+Deakin,UNSW,camera,TP-Link Tapo camera,False,0.345
+Deakin,UNSW,plug,Topersun plug A,False,0.335
+Deakin,UNSW,plug,Topersun plug B,False,0.295
+Deakin,UNSW,speaker,Echo Show A,False,0.305
+Deakin,UNSW,speaker,Echo Show B,False,0.275
+Deakin,CIC + UNSW,camera,Netatmo indoor camera,True,1.0
+Deakin,CIC + UNSW,camera,Samsung camera,False,1.0
+Deakin,CIC + UNSW,camera,TP-Link Tapo camera,False,0.47
+Deakin,CIC + UNSW,plug,Topersun plug A,False,0.98
+Deakin,CIC + UNSW,plug,Topersun plug B,False,0.985
+Deakin,CIC + UNSW,speaker,Echo Show A,False,1.0
+Deakin,CIC + UNSW,speaker,Echo Show B,False,1.0
+UNSW,CIC,camera,Dropcam,False,1.0
+UNSW,CIC,camera,Insteon camera,False,1.0
+UNSW,CIC,camera,Netatmo Welcome,True,0.99
+UNSW,CIC,camera,Samsung SmartCam,False,0.99
+UNSW,CIC,camera,TP-Link camera,False,0.42
+UNSW,CIC,plug,Belkin Wemo switch,False,1.0
+UNSW,CIC,plug,TP-Link plug,False,0.885
+UNSW,CIC,plug,iHome plug,False,0.985
+UNSW,CIC,speaker,Amazon Echo,False,0.35
+UNSW,CIC,speaker,Triby speaker,False,0.525
+UNSW,Deakin,camera,Dropcam,False,1.0
+UNSW,Deakin,camera,Insteon camera,False,1.0
+UNSW,Deakin,camera,Netatmo Welcome,True,0.99
+UNSW,Deakin,camera,Samsung SmartCam,False,0.835
+UNSW,Deakin,camera,TP-Link camera,False,0.985
+UNSW,Deakin,plug,Belkin Wemo switch,False,0.025
+UNSW,Deakin,plug,TP-Link plug,False,0.0
+UNSW,Deakin,plug,iHome plug,False,0.985
+UNSW,Deakin,speaker,Amazon Echo,False,0.935
+UNSW,Deakin,speaker,Triby speaker,False,0.015
+UNSW,CIC + Deakin,camera,Dropcam,False,1.0
+UNSW,CIC + Deakin,camera,Insteon camera,False,1.0
+UNSW,CIC + Deakin,camera,Netatmo Welcome,True,0.99
+UNSW,CIC + Deakin,camera,Samsung SmartCam,False,0.995
+UNSW,CIC + Deakin,camera,TP-Link camera,False,1.0
+UNSW,CIC + Deakin,plug,Belkin Wemo switch,False,0.0
+UNSW,CIC + Deakin,plug,TP-Link plug,False,0.0
+UNSW,CIC + Deakin,plug,iHome plug,False,0.98
+UNSW,CIC + Deakin,speaker,Amazon Echo,False,0.745
+UNSW,CIC + Deakin,speaker,Triby speaker,False,0.99
+CIC,Deakin,camera,CIC AMCREST WiFi Camera,False,1.0
+CIC,Deakin,camera,CIC Arlo Q Camera,False,0.87
+CIC,Deakin,camera,CIC Borun/Sichuan-AI Camera,False,1.0
+CIC,Deakin,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,1.0
+CIC,Deakin,camera,CIC HeimVision Smart WiFi Camera,False,0.7
+CIC,Deakin,camera,CIC Home Eye Camera,False,1.0
+CIC,Deakin,camera,CIC Luohe Cam Dog,False,1.0
+CIC,Deakin,camera,CIC Nest Indoor Camera,False,0.23
+CIC,Deakin,camera,CIC Netatmo Camera,True,1.0
+CIC,Deakin,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
+CIC,Deakin,plug,CIC Amazon Plug,False,0.99
+CIC,Deakin,plug,CIC Gosund ESP_032979 Plug,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_039AAF Socket,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_0C3994 Plug,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_10098F Socket,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_10ACD8 Plug,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_147FF9 Plug,False,1.0
+CIC,Deakin,plug,CIC Gosund ESP_1ACEE1 Socket,False,1.0
+CIC,Deakin,plug,CIC Teckin Plug 1,False,1.0
+CIC,Deakin,plug,CIC Teckin Plug 2,False,1.0
+CIC,Deakin,plug,CIC Yutron Plug 1,False,1.0
+CIC,Deakin,plug,CIC Yutron Plug 2,False,1.0
+CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 1,False,0.935
+CIC,Deakin,speaker,CIC Amazon Alexa Echo Dot 2,False,0.96
+CIC,Deakin,speaker,CIC Amazon Alexa Echo Spot,False,1.0
+CIC,Deakin,speaker,CIC Amazon Alexa Echo Studio,False,1.0
+CIC,Deakin,speaker,CIC Google Nest Mini,False,0.665
+CIC,Deakin,speaker,CIC Sonos One Speaker,False,0.095
+CIC,UNSW,camera,CIC AMCREST WiFi Camera,False,1.0
+CIC,UNSW,camera,CIC Arlo Q Camera,False,1.0
+CIC,UNSW,camera,CIC Borun/Sichuan-AI Camera,False,0.995
+CIC,UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,0.99
+CIC,UNSW,camera,CIC HeimVision Smart WiFi Camera,False,0.985
+CIC,UNSW,camera,CIC Home Eye Camera,False,1.0
+CIC,UNSW,camera,CIC Luohe Cam Dog,False,1.0
+CIC,UNSW,camera,CIC Nest Indoor Camera,False,1.0
+CIC,UNSW,camera,CIC Netatmo Camera,True,0.995
+CIC,UNSW,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
+CIC,UNSW,plug,CIC Amazon Plug,False,0.795
+CIC,UNSW,plug,CIC Gosund ESP_032979 Plug,False,0.985
+CIC,UNSW,plug,CIC Gosund ESP_039AAF Socket,False,0.99
+CIC,UNSW,plug,CIC Gosund ESP_0C3994 Plug,False,0.99
+CIC,UNSW,plug,CIC Gosund ESP_10098F Socket,False,0.975
+CIC,UNSW,plug,CIC Gosund ESP_10ACD8 Plug,False,0.98
+CIC,UNSW,plug,CIC Gosund ESP_147FF9 Plug,False,0.975
+CIC,UNSW,plug,CIC Gosund ESP_1ACEE1 Socket,False,0.99
+CIC,UNSW,plug,CIC Teckin Plug 1,False,0.56
+CIC,UNSW,plug,CIC Teckin Plug 2,False,0.55
+CIC,UNSW,plug,CIC Yutron Plug 1,False,0.565
+CIC,UNSW,plug,CIC Yutron Plug 2,False,0.54
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 1,False,0.2
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.16
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Spot,False,0.935
+CIC,UNSW,speaker,CIC Amazon Alexa Echo Studio,False,0.855
+CIC,UNSW,speaker,CIC Google Nest Mini,False,0.58
+CIC,UNSW,speaker,CIC Sonos One Speaker,False,0.69
+CIC,Deakin + UNSW,camera,CIC AMCREST WiFi Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC Arlo Q Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC Borun/Sichuan-AI Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC DCS8000LHA1 D-Link Mini Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC HeimVision Smart WiFi Camera,False,0.985
+CIC,Deakin + UNSW,camera,CIC Home Eye Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC Luohe Cam Dog,False,1.0
+CIC,Deakin + UNSW,camera,CIC Nest Indoor Camera,False,1.0
+CIC,Deakin + UNSW,camera,CIC Netatmo Camera,True,1.0
+CIC,Deakin + UNSW,camera,CIC SIMCAM 1S (AMPAKTec),False,1.0
+CIC,Deakin + UNSW,plug,CIC Amazon Plug,False,0.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_032979 Plug,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_039AAF Socket,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_0C3994 Plug,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_10098F Socket,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_10ACD8 Plug,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_147FF9 Plug,False,1.0
+CIC,Deakin + UNSW,plug,CIC Gosund ESP_1ACEE1 Socket,False,1.0
+CIC,Deakin + UNSW,plug,CIC Teckin Plug 1,False,1.0
+CIC,Deakin + UNSW,plug,CIC Teckin Plug 2,False,1.0
+CIC,Deakin + UNSW,plug,CIC Yutron Plug 1,False,1.0
+CIC,Deakin + UNSW,plug,CIC Yutron Plug 2,False,1.0
+CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Dot 1,False,0.525
+CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Dot 2,False,0.565
+CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Spot,False,1.0
+CIC,Deakin + UNSW,speaker,CIC Amazon Alexa Echo Studio,False,1.0
+CIC,Deakin + UNSW,speaker,CIC Google Nest Mini,False,0.595
+CIC,Deakin + UNSW,speaker,CIC Sonos One Speaker,False,0.755
 Deakin,CIC,camera,Netatmo indoor camera,True,1.0
 Deakin,CIC,camera,Samsung camera,False,0.0
-Deakin,CIC,camera,TP-Link Tapo camera,False,0.55
+Deakin,CIC,camera,TP-Link Tapo camera,False,0.145
 Deakin,CIC,plug,Topersun plug A,False,1.0
 Deakin,CIC,plug,Topersun plug B,False,1.0
 Deakin,CIC,speaker,Echo Show A,False,1.0
@@ -640,20 +640,20 @@ Deakin,UNSW,speaker,Echo Show B,False,0.625
 Deakin,CIC + UNSW,camera,Netatmo indoor camera,True,1.0
 Deakin,CIC + UNSW,camera,Samsung camera,False,1.0
 Deakin,CIC + UNSW,camera,TP-Link Tapo camera,False,0.535
-Deakin,CIC + UNSW,plug,Topersun plug A,False,0.965
-Deakin,CIC + UNSW,plug,Topersun plug B,False,0.985
+Deakin,CIC + UNSW,plug,Topersun plug A,False,1.0
+Deakin,CIC + UNSW,plug,Topersun plug B,False,1.0
 Deakin,CIC + UNSW,speaker,Echo Show A,False,1.0
 Deakin,CIC + UNSW,speaker,Echo Show B,False,1.0
 UNSW,CIC,camera,Dropcam,False,1.0
 UNSW,CIC,camera,Insteon camera,False,1.0
 UNSW,CIC,camera,Netatmo Welcome,True,0.99
-UNSW,CIC,camera,Samsung SmartCam,False,0.965
-UNSW,CIC,camera,TP-Link camera,False,0.395
+UNSW,CIC,camera,Samsung SmartCam,False,0.99
+UNSW,CIC,camera,TP-Link camera,False,0.4
 UNSW,CIC,plug,Belkin Wemo switch,False,0.995
-UNSW,CIC,plug,TP-Link plug,False,0.905
+UNSW,CIC,plug,TP-Link plug,False,0.89
 UNSW,CIC,plug,iHome plug,False,0.99
-UNSW,CIC,speaker,Amazon Echo,False,0.42
-UNSW,CIC,speaker,Triby speaker,False,0.82
+UNSW,CIC,speaker,Amazon Echo,False,0.4
+UNSW,CIC,speaker,Triby speaker,False,0.97
 UNSW,Deakin,camera,Dropcam,False,0.0
 UNSW,Deakin,camera,Insteon camera,False,1.0
 UNSW,Deakin,camera,Netatmo Welcome,True,0.995
@@ -671,6 +671,6 @@ UNSW,CIC + Deakin,camera,Samsung SmartCam,False,1.0
 UNSW,CIC + Deakin,camera,TP-Link camera,False,1.0
 UNSW,CIC + Deakin,plug,Belkin Wemo switch,False,0.0
 UNSW,CIC + Deakin,plug,TP-Link plug,False,0.0
-UNSW,CIC + Deakin,plug,iHome plug,False,0.995
-UNSW,CIC + Deakin,speaker,Amazon Echo,False,0.755
-UNSW,CIC + Deakin,speaker,Triby speaker,False,0.615
+UNSW,CIC + Deakin,plug,iHome plug,False,0.99
+UNSW,CIC + Deakin,speaker,Amazon Echo,False,0.655
+UNSW,CIC + Deakin,speaker,Triby speaker,False,0.915

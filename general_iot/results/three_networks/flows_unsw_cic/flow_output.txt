@@ -2,109 +2,109 @@
                                               mean_ks             service_distance            
                                                  mean   min   max             mean   min   max
 comparison                                                                                    
-same device, other days (CIC)                    0.21  0.06  0.63             0.26  0.03  0.87
+same device, other days (CIC)                    0.19  0.05  0.51             0.22  0.02  0.80
 same device, other days (UNSW)                   0.06  0.02  0.10             0.04  0.00  0.09
-two units of one model, same network and days    0.05  0.03  0.08             0.03  0.01  0.06
-same product, other network                      0.39  0.28  0.50             0.76  0.75  0.77
-same brand, other network                        0.34  0.28  0.40             0.31  0.14  0.47
-same type only, other network                    0.53  0.53  0.53             0.77  0.77  0.77
+two units of one model, same network and days    0.04  0.03  0.07             0.02  0.00  0.05
+same product, other network                      0.38  0.26  0.50             0.78  0.78  0.78
+same brand, other network                        0.37  0.28  0.47             0.27  0.07  0.47
+same type only, other network                    0.54  0.54  0.54             0.78  0.78  0.78
 different types, same network (UNSW)             0.51  0.35  0.70             0.82  0.62  0.97
-different types, same network (CIC)              0.56  0.39  0.77             0.79  0.61  0.98
-different types, other network                   0.54  0.33  0.76             0.84  0.60  0.99
+different types, same network (CIC)              0.54  0.40  0.72             0.80  0.58  0.99
+different types, other network                   0.53  0.34  0.72             0.83  0.61  0.99
 
 closest type in the first network for each type of the second
                    type                 closest  rank_of_true_match  ks_true  ks_closest
 Netatmo weather station Netatmo weather station                   1     0.50        0.50
-         Netatmo camera          Netatmo camera                   1     0.28        0.28
+         Netatmo camera          Netatmo camera                   1     0.26        0.26
             Amazon Echo             Amazon Echo                   1     0.28        0.28
-             Smart plug Netatmo weather station                   4     0.53        0.33
-            Nest camera             Nest camera                   1     0.40        0.40
+             Smart plug Netatmo weather station                   4     0.54        0.34
+            Nest camera             Nest camera                   1     0.47        0.47
 
 2. SERVICE MIX, % of flows
 svc                           DHCP  DNS  HTTP  HTTPS  NTP  discovery  internet TCP app  internet UDP app  local TCP app  local UDP app  multicast control  ping/ICMP
 type                    ds                                                                                                                                          
-Amazon Echo             CIC      0   29    12     35    2          1                 0                 0             14              1                  0          6
+Amazon Echo             CIC      0   29    12     34    2          1                 0                 0             15              1                  0          6
                         UNSW     0   25    21      7   23          0                 0                 2              0              0                  0         21
-Nest camera             CIC      0    0     0     98    0          1                 0                 0              0              0                  0          1
+Nest camera             CIC      0    4     0     88    6          0                 0                 0              2              0                  0          0
                         UNSW     8    2     0     86    3          0                 0                 0              1              0                  0          0
-Netatmo camera          CIC      0    2     0     18   69          5                 0                 3              0              0                  0          3
+Netatmo camera          CIC      0    2     0     10   74          7                 0                 3              0              0                  0          4
                         UNSW     0    2     0     13    4          0                 0                 2              0              0                 58         20
-Netatmo weather station CIC      0    1     0      0    0         64                33                 0              0              0                  0          2
+Netatmo weather station CIC      0    1     0      0    0         64                34                 0              0              0                  0          1
                         UNSW    42   20     0      0    0          0                20                 0              0              0                  0         17
-Smart plug              CIC      1   16     0     20    0          0                31                 0              0             31                  0          2
+Smart plug              CIC      1   16     0     20    0          0                31                 0              0             31                  0          1
                         UNSW     0    1     0      0    0          0                 9                 0             51             10                 27          1
 
 3. SHIFT LEFT AFTER MATCHING THE SERVICE MIX
                    type  raw  flows_in_common_a  flows_in_common_b  same_service_mix                                                     services
-Netatmo weather station 0.50               0.20               0.33              0.86                                             internet TCP app
-         Netatmo camera 0.28               0.42               0.95              0.46                 ping/ICMP, HTTPS, NTP, DNS, internet UDP app
-            Amazon Echo 0.28               0.97               0.86              0.42                  DNS, NTP, HTTP, ping/ICMP, HTTPS, discovery
-             Smart plug 0.53               0.22               1.00              0.56 local UDP app, internet TCP app, DNS, ping/ICMP, HTTPS, DHCP
-            Nest camera 0.40               0.86               0.98              0.43                                                        HTTPS
+Netatmo weather station 0.50               0.20               0.34              0.86                                             internet TCP app
+         Netatmo camera 0.26               0.42               0.93              0.46                 ping/ICMP, HTTPS, NTP, DNS, internet UDP app
+            Amazon Echo 0.28               0.97               0.84              0.42                  DNS, NTP, HTTP, ping/ICMP, HTTPS, discovery
+             Smart plug 0.54               0.22               1.00              0.56 local UDP app, internet TCP app, DNS, ping/ICMP, HTTPS, DHCP
+            Nest camera 0.47               0.86               0.88              0.53                                                        HTTPS
 per service, mean KS between the matching devices
          service  pairs  mean_ks  packet size  volume  timing  TTL and TCP window  TCP flags and protocol
-           HTTPS      4     0.52         0.47    0.54    0.64                0.58                    0.26
-             DNS      3     0.45         0.63    0.64    0.60                0.22                    0.00
+           HTTPS      4     0.53         0.49    0.57    0.67                0.57                    0.27
+             DNS      3     0.45         0.64    0.65    0.60                0.22                    0.00
              NTP      2     0.31         0.16    0.31    0.68                0.16                    0.00
-            DHCP      1     0.35         0.40    0.45    0.51                0.25                    0.00
-       discovery      1     0.33         0.50    0.37    0.53                0.10                    0.00
+            DHCP      1     0.37         0.41    0.48    0.55                0.26                    0.00
+       discovery      1     0.33         0.50    0.36    0.54                0.11                    0.00
 internet TCP app      2     0.83         0.88    0.99    0.97                0.75                    0.40
-            HTTP      1     0.55         0.56    0.66    0.57                0.60                    0.29
+            HTTP      1     0.55         0.55    0.64    0.60                0.58                    0.30
 
 4. MEDIANS ON THE SAME SERVICE
                                                pkts_up  pkts_down  bytes_up  bytes_down  len_down_max  len_up_max  duration  iat_mean    rtt  ttl_up  ttl_down  win_up_first  win_down_first      n
 svc              type                    ds                                                                                                                                                        
-DNS              Amazon Echo             CIC       1.0        1.0      71.0       139.0         139.0        71.0     0.032     0.032    NaN    64.0     128.0           0.0             0.0  10513
+DNS              Amazon Echo             CIC       1.0        1.0      71.0       139.0         139.0        71.0     0.031     0.031    NaN    64.0     128.0           0.0             0.0  29521
                                          UNSW      2.0        2.0     122.0       166.0          89.0        61.0     0.002     0.001    NaN    64.0      56.0           0.0             0.0   8481
-                 Netatmo camera          CIC       1.0        1.0      64.0       106.0         106.0        64.0     0.033     0.033  0.026    64.0     128.0           0.0             0.0    107
+                 Netatmo camera          CIC       1.0        1.0      64.0       106.0         106.0        64.0     0.029     0.028  0.026    64.0     128.0           0.0             0.0    222
                                          UNSW      1.0        1.0      64.0       254.0         254.0        64.0     0.315     0.315    NaN    64.0      64.0           0.0             0.0    452
-                 Smart plug              CIC       1.0        1.0      59.0       107.0         107.0        59.0     0.028     0.028    NaN   255.0     128.0           0.0             0.0    654
+                 Smart plug              CIC       1.0        1.0      59.0       107.0         107.0        59.0     0.028     0.028    NaN   255.0     128.0           0.0             0.0   1859
                                          UNSW      2.0        2.0     135.0       531.0         429.0        75.0     0.010     0.005    NaN    64.0      64.0           0.0             0.0    700
-HTTPS            Amazon Echo             CIC      15.0       15.0    2278.0      6105.0        1480.0       687.0     0.324     0.012  0.030    64.0     228.0       29200.0          8190.0  12641
+HTTPS            Amazon Echo             CIC      16.0       15.0    2280.0      6120.0        1480.0       687.0     0.323     0.012  0.030    64.0     228.0       29200.0          8190.0  35144
                                          UNSW     14.0       11.0    3539.0      3684.0         243.0       557.0     3.454     0.569  0.210    64.0     208.0        4380.0          8190.0   2290
-                 Nest camera             CIC    1710.0     1710.0  254704.0     93069.0         126.0       270.0  1798.997     0.522    NaN    64.0      60.0        3233.0          1105.0    120
+                 Nest camera             CIC    1031.5     1031.5  148554.0     57799.0         126.0       270.0  1798.018     0.781  0.048    64.0      60.0        3233.0          1105.0    350
                                          UNSW   1752.0     1745.0  254416.0     94822.0         126.0       376.0  1799.657     0.512  0.205    64.0     224.0        2549.0           836.0    389
-                 Netatmo camera          CIC      94.0       64.0  123116.0      9713.0        1496.0      1480.0     1.438     0.013  0.120    64.0      47.0       14560.0         65160.0    815
+                 Netatmo camera          CIC      13.0       16.0    2441.0      7113.0        1496.0      1126.0     1.361     0.029  0.120    64.0      47.0       14560.0         65160.0   1005
                                          UNSW     12.0       11.0    1361.0      4826.0        1496.0       343.0     1.802     0.099  0.306    64.0      45.0       14560.0         28960.0   2658
-                 Smart plug              CIC       9.0        9.0    1213.0      1080.0         509.0       397.0     1.280     0.073  0.086   255.0     223.0        2920.0          2048.0    830
+                 Smart plug              CIC       9.0        9.0    1213.0      1080.0         509.0       397.0     1.189     0.068  0.086   255.0     223.0        2920.0          2048.0   2305
                                          UNSW     60.0       48.0    4470.0      4437.0         109.0       109.0  1740.173    15.415  0.207   255.0      33.0       13586.0         29480.0    249
-NTP              Amazon Echo             CIC       1.0        1.0      76.0        76.0          76.0        76.0     0.029     0.029    NaN    64.0     229.0           0.0             0.0    692
+NTP              Amazon Echo             CIC       1.0        1.0      76.0        76.0          76.0        76.0     0.029     0.029    NaN    64.0     229.0           0.0             0.0   1983
                                          UNSW      1.0        1.0      76.0        76.0          76.0        76.0     0.198     0.198    NaN    64.0      51.0           0.0             0.0   7895
-                 Netatmo camera          CIC       1.0        0.0      76.0         0.0           0.0        76.0     0.000     0.000    NaN    64.0       0.0           0.0             0.0   3115
+                 Netatmo camera          CIC       1.0        0.0      76.0         0.0           0.0        76.0     0.000     0.000    NaN    64.0       0.0           0.0             0.0   7501
                                          UNSW      1.0        1.0      76.0        76.0          76.0        76.0     0.015     0.015    NaN    64.0      52.0           0.0             0.0    811
-internet TCP app Netatmo weather station CIC      81.0       90.0    4371.0      4110.0          66.0       210.0  1767.548    10.447  0.120   255.0      47.0        2534.0         65535.0    119
+internet TCP app Netatmo weather station CIC      81.0       90.0    4371.0      4110.0          66.0       210.0  1763.832    10.447  0.119   255.0      47.0        2538.0         65535.0    350
                                          UNSW     10.0       10.0     835.0       492.0          64.0       301.0    14.633     0.770  0.307   255.0      45.0        3000.0         29200.0    953
-                 Smart plug              CIC      60.0       30.0    4470.0      3270.0         109.0       109.0  1763.057    19.561  0.086   255.0     223.0        3207.0          2680.0   1259
+                 Smart plug              CIC      60.0       30.0    4470.0      3270.0         109.0       109.0  1761.462    19.555  0.086   255.0     223.0        3207.0          2680.0   3639
                                          UNSW      2.0        1.0     252.0       132.0         132.0       200.0     0.218     0.109  0.216    64.0      32.0        2920.0           289.0   4870
 largest incoming internet TCP packet per device
 ds
-CIC     {1500.0: 16, 509.0: 8, 493.0: 6, 546.0: 1, 147...
+CIC     {1500.0: 17, 509.0: 8, 493.0: 6, 546.0: 1, 147...
 UNSW    {1500.0: 13, 986.0: 1, 770.0: 1, 719.0: 1, 149...
-incoming TTL > 128 share {'CIC': 0.66, 'UNSW': 0.04}  DNS answered by local resolver {'CIC': 0.91, 'UNSW': 0.79}
+incoming TTL > 128 share {'CIC': 0.67, 'UNSW': 0.04}  DNS answered by local resolver {'CIC': 0.91, 'UNSW': 0.79}
 
 5. MODEL TEST: device type from single flows, macro F1, 5 types, chance about 0.2
 direction                                           UNSW   CIC  UNSW -> CIC  CIC -> UNSW
 test                                                                                    
-within network, later days                          0.93  0.92          NaN          NaN
-across networks                                      NaN   NaN         0.54         0.46
-repair only packet size                              NaN   NaN         0.47         0.48
-repair all except packet size                        NaN   NaN         0.91         0.98
-repair only volume                                   NaN   NaN         0.51         0.48
+within network, later days                          0.93  0.89          NaN          NaN
+across networks                                      NaN   NaN         0.57         0.43
+repair only packet size                              NaN   NaN         0.49         0.49
+repair all except packet size                        NaN   NaN         0.93         0.98
+repair only volume                                   NaN   NaN         0.57         0.45
 repair all except volume                             NaN   NaN         0.94         0.98
-repair only timing                                   NaN   NaN         0.55         0.57
-repair all except timing                             NaN   NaN         0.83         0.81
-repair only TTL and TCP window                       NaN   NaN         0.64         0.69
-repair all except TTL and TCP window                 NaN   NaN         0.91         0.90
-repair only TCP flags and protocol                   NaN   NaN         0.54         0.46
+repair only timing                                   NaN   NaN         0.56         0.52
+repair all except timing                             NaN   NaN         0.83         0.84
+repair only TTL and TCP window                       NaN   NaN         0.62         0.71
+repair all except TTL and TCP window                 NaN   NaN         0.92         0.88
+repair only TCP flags and protocol                   NaN   NaN         0.58         0.44
 repair all except TCP flags and protocol             NaN   NaN         0.94         0.99
-only HTTPS flows (4 types)                           NaN   NaN         0.50         0.82
-only DNS flows (3 types)                             NaN   NaN         0.11         0.39
-training flows resampled to the target service mix   NaN   NaN         0.71         0.48
+only HTTPS flows (4 types)                           NaN   NaN         0.51         0.78
+only DNS flows (3 types)                             NaN   NaN         0.16         0.25
+training flows resampled to the target service mix   NaN   NaN         0.63         0.43
 
 6. CAN A MODEL TELL THE NETWORK from a flow of the matching device? AUC (0.5 = no), and top features. Control: tell early from late days of one network
                    type  auc_network  auc_days_UNSW  auc_days_CIC                       top features
-Netatmo weather station          1.0           0.69          0.65   iat_up_mean, duration, byte_rate
-         Netatmo camera          1.0           0.52          0.96       byte_rate, payload_up, proto
+Netatmo weather station          1.0           0.69          0.73   iat_up_mean, byte_rate, duration
+         Netatmo camera          1.0           0.52          0.93       byte_rate, payload_up, proto
             Amazon Echo          1.0           0.51          0.64    ttl_down, len_down_max, iat_min
-             Smart plug          1.0           0.57          0.72          ttl_up, pkts_up, ttl_down
-            Nest camera          1.0           0.80           NaN win_up_first, ttl_down, win_up_max
+             Smart plug          1.0           0.57          0.61          ttl_up, pkts_up, duration
+            Nest camera          1.0           0.80          1.00 ttl_down, win_up_max, win_up_first

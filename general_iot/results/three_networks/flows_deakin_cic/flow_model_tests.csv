@@ -1,151 +1,151 @@
 test,direction,f1
 "within network, later days",Deakin,0.9795590056383606
-"within network, later days",CIC,0.903294382375641
-across networks,Deakin -> CIC,0.7724283011038653
-repair only packet size,Deakin -> CIC,0.7797540892553669
-repair all except packet size,Deakin -> CIC,0.9948453276169476
-repair only volume,Deakin -> CIC,0.9036449143852175
-repair all except volume,Deakin -> CIC,0.9951369253511355
-repair only timing,Deakin -> CIC,0.7809628060677137
-repair all except timing,Deakin -> CIC,0.9468420198075056
-repair only TTL and TCP window,Deakin -> CIC,0.7611494268275198
-repair all except TTL and TCP window,Deakin -> CIC,0.9701112511004863
-repair only TCP flags and protocol,Deakin -> CIC,0.7830186104934835
-repair all except TCP flags and protocol,Deakin -> CIC,0.9951430497557614
-only HTTPS flows (3 types),Deakin -> CIC,0.5918714431109243
-only DNS flows (3 types),Deakin -> CIC,0.9200369452680404
-training flows resampled to the target service mix,Deakin -> CIC,0.8019175055064988
-across networks,CIC -> Deakin,0.8054292812637261
-repair only packet size,CIC -> Deakin,0.7999912017232567
-repair all except packet size,CIC -> Deakin,0.9846314173447782
-repair only volume,CIC -> Deakin,0.8182461014746127
-repair all except volume,CIC -> Deakin,0.9831233535468091
-repair only timing,CIC -> Deakin,0.7415456489041186
-repair all except timing,CIC -> Deakin,0.8841519486147144
-repair only TTL and TCP window,CIC -> Deakin,0.776979968464949
-repair all except TTL and TCP window,CIC -> Deakin,0.9504372223468703
-repair only TCP flags and protocol,CIC -> Deakin,0.7697623759730247
-repair all except TCP flags and protocol,CIC -> Deakin,0.9939983465322195
-only HTTPS flows (3 types),CIC -> Deakin,0.9584059866317931
-only DNS flows (3 types),CIC -> Deakin,0.9774604385705077
-training flows resampled to the target service mix,CIC -> Deakin,0.9102154279881589
+"within network, later days",CIC,0.8917440807904228
+across networks,Deakin -> CIC,0.7663100158211095
+repair only packet size,Deakin -> CIC,0.7789040437196166
+repair all except packet size,Deakin -> CIC,0.9916666145830078
+repair only volume,Deakin -> CIC,0.9296093955203768
+repair all except volume,Deakin -> CIC,0.9929128001002842
+repair only timing,Deakin -> CIC,0.7674580054756115
+repair all except timing,Deakin -> CIC,0.9474894336910273
+repair only TTL and TCP window,Deakin -> CIC,0.7550799010490564
+repair all except TTL and TCP window,Deakin -> CIC,0.985832025800939
+repair only TCP flags and protocol,Deakin -> CIC,0.777338545377495
+repair all except TCP flags and protocol,Deakin -> CIC,0.9933326897401501
+only HTTPS flows (3 types),Deakin -> CIC,0.5875655807899308
+only DNS flows (3 types),Deakin -> CIC,0.9424015785741321
+training flows resampled to the target service mix,Deakin -> CIC,0.7858086756860987
+across networks,CIC -> Deakin,0.8220019577949826
+repair only packet size,CIC -> Deakin,0.7052104271174907
+repair all except packet size,CIC -> Deakin,0.9725323935200021
+repair only volume,CIC -> Deakin,0.7904196538176225
+repair all except volume,CIC -> Deakin,0.9780983459978281
+repair only timing,CIC -> Deakin,0.7306048277390571
+repair all except timing,CIC -> Deakin,0.8845156470232426
+repair only TTL and TCP window,CIC -> Deakin,0.8646642155680859
+repair all except TTL and TCP window,CIC -> Deakin,0.967165821672484
+repair only TCP flags and protocol,CIC -> Deakin,0.8258276771047355
+repair all except TCP flags and protocol,CIC -> Deakin,0.9911493036365155
+only HTTPS flows (3 types),CIC -> Deakin,0.9389052297390132
+only DNS flows (3 types),CIC -> Deakin,0.9791323023179156
+training flows resampled to the target service mix,CIC -> Deakin,0.8680739842114062
 "within network, later days",Deakin,0.9776309262270926
-"within network, later days",CIC,0.8991938188805828
-across networks,Deakin -> CIC,0.7785704539644007
-repair only packet size,Deakin -> CIC,0.7723975526248383
-repair all except packet size,Deakin -> CIC,0.9969427900978051
-repair only volume,Deakin -> CIC,0.9200025423883063
-repair all except volume,Deakin -> CIC,0.9958302556442888
-repair only timing,Deakin -> CIC,0.7925340459384465
-repair all except timing,Deakin -> CIC,0.9310301386663324
-repair only TTL and TCP window,Deakin -> CIC,0.7637763990556456
-repair all except TTL and TCP window,Deakin -> CIC,0.9933307152909853
-repair only TCP flags and protocol,Deakin -> CIC,0.7695118944760303
-repair all except TCP flags and protocol,Deakin -> CIC,0.996666156266095
-only HTTPS flows (3 types),Deakin -> CIC,0.6131033440560859
-only DNS flows (3 types),Deakin -> CIC,0.9006413464333719
-training flows resampled to the target service mix,Deakin -> CIC,0.7806271938105621
-across networks,CIC -> Deakin,0.6875228275566536
-repair only packet size,CIC -> Deakin,0.6887958899914018
-repair all except packet size,CIC -> Deakin,0.9798706802627339
-repair only volume,CIC -> Deakin,0.7140612352440816
-repair all except volume,CIC -> Deakin,0.9812210741652717
-repair only timing,CIC -> Deakin,0.7297508669177714
-repair all except timing,CIC -> Deakin,0.797687947434707
-repair only TTL and TCP window,CIC -> Deakin,0.7159677025887475
-repair all except TTL and TCP window,CIC -> Deakin,0.9375982845150863
-repair only TCP flags and protocol,CIC -> Deakin,0.6886176802263237
-repair all except TCP flags and protocol,CIC -> Deakin,0.9870485221349558
-only HTTPS flows (3 types),CIC -> Deakin,0.9592017972151891
-only DNS flows (3 types),CIC -> Deakin,0.9826805029727694
-training flows resampled to the target service mix,CIC -> Deakin,0.9161317742014382
+"within network, later days",CIC,0.8929327211665721
+across networks,Deakin -> CIC,0.7842157826147067
+repair only packet size,Deakin -> CIC,0.7803211500958516
+repair all except packet size,Deakin -> CIC,0.994999958332909
+repair only volume,Deakin -> CIC,0.9482556052753501
+repair all except volume,Deakin -> CIC,0.9974999791664545
+repair only timing,Deakin -> CIC,0.7784746155595609
+repair all except timing,Deakin -> CIC,0.9282950247132056
+repair only TTL and TCP window,Deakin -> CIC,0.7606506099269924
+repair all except TTL and TCP window,Deakin -> CIC,0.9949992596702457
+repair only TCP flags and protocol,Deakin -> CIC,0.7788769734109275
+repair all except TCP flags and protocol,Deakin -> CIC,0.9970832705424187
+only HTTPS flows (3 types),Deakin -> CIC,0.5699411156293347
+only DNS flows (3 types),Deakin -> CIC,0.9278029906794455
+training flows resampled to the target service mix,Deakin -> CIC,0.7807927436161729
+across networks,CIC -> Deakin,0.7059863432449464
+repair only packet size,CIC -> Deakin,0.70487187239869
+repair all except packet size,CIC -> Deakin,0.979458561137329
+repair only volume,CIC -> Deakin,0.7226985163704496
+repair all except volume,CIC -> Deakin,0.9808562380798244
+repair only timing,CIC -> Deakin,0.6648063179181115
+repair all except timing,CIC -> Deakin,0.8056912146279503
+repair only TTL and TCP window,CIC -> Deakin,0.7189856258972305
+repair all except TTL and TCP window,CIC -> Deakin,0.9490187689799626
+repair only TCP flags and protocol,CIC -> Deakin,0.7125668167823475
+repair all except TCP flags and protocol,CIC -> Deakin,0.9910085616037803
+only HTTPS flows (3 types),CIC -> Deakin,0.963266764369199
+only DNS flows (3 types),CIC -> Deakin,0.9859941904691426
+training flows resampled to the target service mix,CIC -> Deakin,0.9013338974077495
 "within network, later days",Deakin,0.9805457867757019
-"within network, later days",CIC,0.9117351252893251
-across networks,Deakin -> CIC,0.8029775205147558
-repair only packet size,Deakin -> CIC,0.7786168293820687
-repair all except packet size,Deakin -> CIC,0.9927771445920045
-repair only volume,Deakin -> CIC,0.9163417881549119
-repair all except volume,Deakin -> CIC,0.992908820977471
-repair only timing,Deakin -> CIC,0.806451482524021
-repair all except timing,Deakin -> CIC,0.9551382932890966
-repair only TTL and TCP window,Deakin -> CIC,0.7750714981036202
-repair all except TTL and TCP window,Deakin -> CIC,0.9670491444514275
-repair only TCP flags and protocol,Deakin -> CIC,0.7950203712886017
-repair all except TCP flags and protocol,Deakin -> CIC,0.9937478578023767
-only HTTPS flows (3 types),Deakin -> CIC,0.5984574952887407
-only DNS flows (3 types),Deakin -> CIC,0.9216896311947584
-training flows resampled to the target service mix,Deakin -> CIC,0.8082776626886998
-across networks,CIC -> Deakin,0.724666014518415
-repair only packet size,CIC -> Deakin,0.7102832156749247
-repair all except packet size,CIC -> Deakin,0.9798753591043965
-repair only volume,CIC -> Deakin,0.7335964588906323
-repair all except volume,CIC -> Deakin,0.9811370320608848
-repair only timing,CIC -> Deakin,0.7459240116011233
-repair all except timing,CIC -> Deakin,0.819449059031692
-repair only TTL and TCP window,CIC -> Deakin,0.758055068874703
-repair all except TTL and TCP window,CIC -> Deakin,0.9680014058357557
-repair only TCP flags and protocol,CIC -> Deakin,0.7243724143923743
-repair all except TCP flags and protocol,CIC -> Deakin,0.9944995084527725
-only HTTPS flows (3 types),CIC -> Deakin,0.9584059866317931
-only DNS flows (3 types),CIC -> Deakin,0.9636456085416186
-training flows resampled to the target service mix,CIC -> Deakin,0.9492050808400255
+"within network, later days",CIC,0.8989031399717218
+across networks,Deakin -> CIC,0.8019218730154631
+repair only packet size,Deakin -> CIC,0.789159294022026
+repair all except packet size,Deakin -> CIC,0.994584705999106
+repair only volume,Deakin -> CIC,0.9509095431452399
+repair all except volume,Deakin -> CIC,0.9949978507453827
+repair only timing,Deakin -> CIC,0.8018267425643948
+repair all except timing,Deakin -> CIC,0.9583134244961115
+repair only TTL and TCP window,Deakin -> CIC,0.7803601240531353
+repair all except TTL and TCP window,Deakin -> CIC,0.9837586187493123
+repair only TCP flags and protocol,Deakin -> CIC,0.7996632761497235
+repair all except TCP flags and protocol,Deakin -> CIC,0.9949910499266245
+only HTTPS flows (3 types),Deakin -> CIC,0.5906965339539448
+only DNS flows (3 types),Deakin -> CIC,0.9443645890693718
+training flows resampled to the target service mix,Deakin -> CIC,0.7873294059309329
+across networks,CIC -> Deakin,0.688384754708197
+repair only packet size,CIC -> Deakin,0.6859045212008497
+repair all except packet size,CIC -> Deakin,0.9827818342104331
+repair only volume,CIC -> Deakin,0.7049920945273759
+repair all except volume,CIC -> Deakin,0.9807302860116119
+repair only timing,CIC -> Deakin,0.7134256119493765
+repair all except timing,CIC -> Deakin,0.8763051963581887
+repair only TTL and TCP window,CIC -> Deakin,0.7187175814581243
+repair all except TTL and TCP window,CIC -> Deakin,0.9644481365108895
+repair only TCP flags and protocol,CIC -> Deakin,0.6888808185599341
+repair all except TCP flags and protocol,CIC -> Deakin,0.9876783942955188
+only HTTPS flows (3 types),CIC -> Deakin,0.9623981445372632
+only DNS flows (3 types),CIC -> Deakin,0.965120191126383
+training flows resampled to the target service mix,CIC -> Deakin,0.9285627968950987
 "within network, later days",Deakin,0.9772157076291901
-"within network, later days",CIC,0.9086857281522074
-across networks,Deakin -> CIC,0.7699691409752105
-repair only packet size,Deakin -> CIC,0.7780308152088293
-repair all except packet size,Deakin -> CIC,0.993858052502537
-repair only volume,Deakin -> CIC,0.9106242993699691
-repair all except volume,Deakin -> CIC,0.9866498905685797
-repair only timing,Deakin -> CIC,0.7746756166130311
-repair all except timing,Deakin -> CIC,0.934395949052958
-repair only TTL and TCP window,Deakin -> CIC,0.7491354102363278
-repair all except TTL and TCP window,Deakin -> CIC,0.9916610638846454
-repair only TCP flags and protocol,Deakin -> CIC,0.7648551790892916
-repair all except TCP flags and protocol,Deakin -> CIC,0.9934694330194482
-only HTTPS flows (3 types),Deakin -> CIC,0.6109355626782919
-only DNS flows (3 types),Deakin -> CIC,0.9188050170664024
-training flows resampled to the target service mix,Deakin -> CIC,0.7930584758022639
-across networks,CIC -> Deakin,0.7449016262775273
-repair only packet size,CIC -> Deakin,0.7717308767493923
-repair all except packet size,CIC -> Deakin,0.9782317329080139
-repair only volume,CIC -> Deakin,0.8210420948202148
-repair all except volume,CIC -> Deakin,0.9780877964553901
-repair only timing,CIC -> Deakin,0.7454907832179931
-repair all except timing,CIC -> Deakin,0.8626995822210805
-repair only TTL and TCP window,CIC -> Deakin,0.7653338434086427
-repair all except TTL and TCP window,CIC -> Deakin,0.9528391961496518
-repair only TCP flags and protocol,CIC -> Deakin,0.7439367663344183
-repair all except TCP flags and protocol,CIC -> Deakin,0.9888452466388808
+"within network, later days",CIC,0.8997967014990987
+across networks,Deakin -> CIC,0.7681005815181008
+repair only packet size,Deakin -> CIC,0.7795648574753854
+repair all except packet size,Deakin -> CIC,0.9937497768998446
+repair only volume,Deakin -> CIC,0.93569416796675
+repair all except volume,Deakin -> CIC,0.9912482609941627
+repair only timing,Deakin -> CIC,0.7611857408014553
+repair all except timing,Deakin -> CIC,0.9404716314641046
+repair only TTL and TCP window,Deakin -> CIC,0.753992534249109
+repair all except TTL and TCP window,Deakin -> CIC,0.9929130827414699
+repair only TCP flags and protocol,Deakin -> CIC,0.7705951850034589
+repair all except TCP flags and protocol,Deakin -> CIC,0.9945782765988435
+only HTTPS flows (3 types),Deakin -> CIC,0.5952789906930491
+only DNS flows (3 types),Deakin -> CIC,0.9405182300029113
+training flows resampled to the target service mix,Deakin -> CIC,0.7735569967521629
+across networks,CIC -> Deakin,0.6885735064343161
+repair only packet size,CIC -> Deakin,0.6788041345941268
+repair all except packet size,CIC -> Deakin,0.9715180320857446
+repair only volume,CIC -> Deakin,0.7726007368109994
+repair all except volume,CIC -> Deakin,0.9684437715342397
+repair only timing,CIC -> Deakin,0.6722223352966308
+repair all except timing,CIC -> Deakin,0.8991119705242057
+repair only TTL and TCP window,CIC -> Deakin,0.7410294783030694
+repair all except TTL and TCP window,CIC -> Deakin,0.9660991304199401
+repair only TCP flags and protocol,CIC -> Deakin,0.7036572709383367
+repair all except TCP flags and protocol,CIC -> Deakin,0.9875616460506105
 only HTTPS flows (3 types),CIC -> Deakin,0.9623981445372632
-only DNS flows (3 types),CIC -> Deakin,0.972542503049889
-training flows resampled to the target service mix,CIC -> Deakin,0.9466242285067058
+only DNS flows (3 types),CIC -> Deakin,0.9816270912124768
+training flows resampled to the target service mix,CIC -> Deakin,0.8998995024536816
 "within network, later days",Deakin,0.9799757171143256
-"within network, later days",CIC,0.9060102384995421
-across networks,Deakin -> CIC,0.8002715236474008
-repair only packet size,Deakin -> CIC,0.7841245606480387
-repair all except packet size,Deakin -> CIC,0.9917985482177111
-repair only volume,Deakin -> CIC,0.8541546341143664
-repair all except volume,Deakin -> CIC,0.990693528671528
-repair only timing,Deakin -> CIC,0.8019876050608546
-repair all except timing,Deakin -> CIC,0.9521107761281136
-repair only TTL and TCP window,Deakin -> CIC,0.7625719671706626
-repair all except TTL and TCP window,Deakin -> CIC,0.9871042821582229
-repair only TCP flags and protocol,Deakin -> CIC,0.8112473346665795
-repair all except TCP flags and protocol,Deakin -> CIC,0.9897455024058995
-only HTTPS flows (3 types),Deakin -> CIC,0.6505735432722474
-only DNS flows (3 types),Deakin -> CIC,0.9211405411779491
-training flows resampled to the target service mix,Deakin -> CIC,0.8062662586879713
-across networks,CIC -> Deakin,0.7086172940936153
-repair only packet size,CIC -> Deakin,0.7341160395170782
-repair all except packet size,CIC -> Deakin,0.976382879547672
-repair only volume,CIC -> Deakin,0.732722847786091
-repair all except volume,CIC -> Deakin,0.9779989110189026
-repair only timing,CIC -> Deakin,0.7280766574031434
-repair all except timing,CIC -> Deakin,0.8557572674142487
-repair only TTL and TCP window,CIC -> Deakin,0.7633572707515773
-repair all except TTL and TCP window,CIC -> Deakin,0.9334400732684711
-repair only TCP flags and protocol,CIC -> Deakin,0.7085955951997722
-repair all except TCP flags and protocol,CIC -> Deakin,0.9940726270969361
+"within network, later days",CIC,0.8970066787828492
+across networks,Deakin -> CIC,0.7821130748405196
+repair only packet size,Deakin -> CIC,0.7708684682702193
+repair all except packet size,Deakin -> CIC,0.9920826143049671
+repair only volume,Deakin -> CIC,0.8656011540332582
+repair all except volume,Deakin -> CIC,0.9920829183932302
+repair only timing,Deakin -> CIC,0.7792318689062406
+repair all except timing,Deakin -> CIC,0.9532587436041917
+repair only TTL and TCP window,Deakin -> CIC,0.7577215894218817
+repair all except TTL and TCP window,Deakin -> CIC,0.992915800791371
+repair only TCP flags and protocol,Deakin -> CIC,0.7882660022853459
+repair all except TCP flags and protocol,Deakin -> CIC,0.9937496102106786
+only HTTPS flows (3 types),Deakin -> CIC,0.6212892790678255
+only DNS flows (3 types),Deakin -> CIC,0.9378443993219717
+training flows resampled to the target service mix,Deakin -> CIC,0.772639398366428
+across networks,CIC -> Deakin,0.6780998710591735
+repair only packet size,CIC -> Deakin,0.6918764390869484
+repair all except packet size,CIC -> Deakin,0.9744983262881728
+repair only volume,CIC -> Deakin,0.733655107293341
+repair all except volume,CIC -> Deakin,0.9769531917856042
+repair only timing,CIC -> Deakin,0.7507018272705368
+repair all except timing,CIC -> Deakin,0.8405522582536139
+repair only TTL and TCP window,CIC -> Deakin,0.7246931241507836
+repair all except TTL and TCP window,CIC -> Deakin,0.9665821576572589
+repair only TCP flags and protocol,CIC -> Deakin,0.6946261650032055
+repair all except TCP flags and protocol,CIC -> Deakin,0.9881033159262886
 only HTTPS flows (3 types),CIC -> Deakin,0.9623981445372632
-only DNS flows (3 types),CIC -> Deakin,0.9666144929313493
-training flows resampled to the target service mix,CIC -> Deakin,0.8666193426943483
+only DNS flows (3 types),CIC -> Deakin,0.9565929919540787
+training flows resampled to the target service mix,CIC -> Deakin,0.9103908780539366

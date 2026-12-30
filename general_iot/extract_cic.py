@@ -8,7 +8,8 @@ out.mkdir(parents=True, exist_ok=True); files = [f for f in sorted(src.rglob('*'
 if not files: sys.exit(f'no .pcap or .pcapng files under {src}')
 bad = 0
 for f in files:
-    name = re.sub(r'[^A-Za-z0-9]+', '-', str(f.relative_to(src).with_suffix(''))); o = out / f'CIC_{name}.parquet'
+    name = re.sub(r'[^A-Za-z0-9]+', '-', str(f.relative_to(src).with_suffix(''))); idle = 'idle' in name.lower()
+    o = out / f"CIC_{name}{'-idle' if idle and not name.endswith('-idle') else ''}.parquet"      # cross_network.py knows idle nights by this ending
     if o.exists(): print('already done', o.name); continue
     bad += subprocess.run([sys.executable, '-I', str(here / 'extract_packets.py'), str(f), 'CIC', 'auto', str(o)]).returncode != 0
 sys.exit(f'{bad} of {len(files)} captures failed' if bad else 0)

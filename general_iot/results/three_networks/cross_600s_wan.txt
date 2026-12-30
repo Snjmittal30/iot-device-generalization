@@ -1,35 +1,35 @@
 window 600.0 s; windows and devices per network
         windows  devices  days
 ds                            
-CIC       13240       39     7
+CIC       37652       40    12
 Deakin    12508       18     8
 UNSW      17445       21     8
 type                     ds      device                      
-Amazon Echo family       CIC     CIC Amazon Alexa Echo Dot 1      359
-                                 CIC Amazon Alexa Echo Dot 2      359
-                                 CIC Amazon Alexa Echo Spot       359
-                                 CIC Amazon Alexa Echo Studio     359
+Amazon Echo family       CIC     CIC Amazon Alexa Echo Dot 1     1020
+                                 CIC Amazon Alexa Echo Dot 2     1021
+                                 CIC Amazon Alexa Echo Spot      1020
+                                 CIC Amazon Alexa Echo Studio    1020
                          Deakin  Echo Show A                     1152
                                  Echo Show B                      432
                          UNSW    Amazon Echo                     1152
-Netatmo indoor camera    CIC     CIC Netatmo Camera               359
+Netatmo indoor camera    CIC     CIC Netatmo Camera              1021
                          Deakin  Netatmo indoor camera           1152
                          UNSW    Netatmo Welcome                 1152
-Netatmo weather station  CIC     CIC Netatmo Weather Station      359
+Netatmo weather station  CIC     CIC Netatmo Weather Station     1020
                          Deakin  Netatmo weather                 1152
                          UNSW    Netatmo weather                  902
-Smart plug               CIC     CIC Amazon Plug                  312
-                                 CIC Gosund ESP_032979 Plug       359
-                                 CIC Gosund ESP_039AAF Socket     359
-                                 CIC Gosund ESP_0C3994 Plug       359
-                                 CIC Gosund ESP_10098F Socket     261
-                                 CIC Gosund ESP_10ACD8 Plug       359
-                                 CIC Gosund ESP_147FF9 Plug       310
-                                 CIC Gosund ESP_1ACEE1 Socket     359
-                                 CIC Teckin Plug 1                359
-                                 CIC Teckin Plug 2                359
-                                 CIC Yutron Plug 1                359
-                                 CIC Yutron Plug 2                359
+Smart plug               CIC     CIC Amazon Plug                  906
+                                 CIC Gosund ESP_032979 Plug      1020
+                                 CIC Gosund ESP_039AAF Socket    1020
+                                 CIC Gosund ESP_0C3994 Plug      1020
+                                 CIC Gosund ESP_10098F Socket     790
+                                 CIC Gosund ESP_10ACD8 Plug      1020
+                                 CIC Gosund ESP_147FF9 Plug       971
+                                 CIC Gosund ESP_1ACEE1 Socket    1020
+                                 CIC Teckin Plug 1               1020
+                                 CIC Teckin Plug 2               1020
+                                 CIC Yutron Plug 1               1020
+                                 CIC Yutron Plug 2               1020
                          Deakin  Topersun plug A                 1152
                                  Topersun plug B                 1152
                          UNSW    Belkin Wemo switch              1152
@@ -40,54 +40,54 @@ Smart plug               CIC     CIC Amazon Plug                  312
 types in every network: ['Amazon Echo family', 'Netatmo indoor camera', 'Netatmo weather station', 'Smart plug'] chance 0.25
                                       mean   std
 tested_on trained_on                            
-CIC       Deakin                      0.95  0.04
+CIC       Deakin                      0.97  0.01
           Deakin + UNSW               0.97  0.01
           UNSW                        0.74  0.06
           same network, earlier days  1.00  0.00
 Deakin    CIC                         1.00  0.00
-          CIC + UNSW                  0.99  0.01
+          CIC + UNSW                  0.98  0.01
           UNSW                        0.69  0.01
           same network, earlier days  1.00  0.00
 UNSW      CIC                         0.66  0.01
-          CIC + Deakin                0.48  0.16
+          CIC + Deakin                0.43  0.13
           Deakin                      0.96  0.01
           same network, earlier days  1.00  0.00
 type                     Amazon Echo family  Netatmo indoor camera  Netatmo weather station  Smart plug
 tested_on trained_on                                                                                   
-CIC       Deakin                       1.00                   0.89                     1.00        0.93
+CIC       Deakin                       1.00                   0.96                     1.00        0.93
           Deakin + UNSW                0.93                   1.00                     1.00        0.93
-          UNSW                         0.20                   1.00                     0.99        0.95
+          UNSW                         0.20                   1.00                     0.99        0.94
 Deakin    CIC                          1.00                   1.00                     1.00        0.99
-          CIC + UNSW                   0.97                   1.00                     0.99        0.98
+          CIC + UNSW                   0.96                   1.00                     0.99        0.98
           UNSW                         0.07                   1.00                     0.96        1.00
 UNSW      CIC                          0.00                   1.00                     0.96        1.00
-          CIC + Deakin                 0.00                   1.00                     0.40        1.00
+          CIC + Deakin                 0.00                   1.00                     0.25        1.00
           Deakin                       0.98                   0.90                     0.94        1.00
 
 2. CAMERA / PLUG / SPEAKER, unseen network, all devices (constant answer 0.33)
 category                 camera  plug  speaker  balanced
 tested_on trained_on                                    
-CIC       Deakin           0.84  0.99     0.78      0.87
-          Deakin + UNSW    1.00  0.93     0.70      0.88
-          UNSW             0.99  0.84     0.65      0.83
-Deakin    CIC              0.57  1.00     1.00      0.86
-          CIC + UNSW       0.80  0.99     1.00      0.93
+CIC       Deakin           0.89  0.99     0.78      0.89
+          Deakin + UNSW    1.00  0.93     0.69      0.87
+          UNSW             0.99  0.84     0.66      0.83
+Deakin    CIC              0.40  1.00     1.00      0.80
+          CIC + UNSW       0.83  0.98     1.00      0.94
           UNSW             0.84  0.35     0.44      0.55
-UNSW      CIC              0.87  0.83     0.82      0.84
-          CIC + Deakin     1.00  0.33     0.76      0.70
+UNSW      CIC              0.88  0.83     0.59      0.77
+          CIC + Deakin     1.00  0.33     0.84      0.72
           Deakin           0.79  0.37     0.45      0.54
 
 3. FALSE ALARMS of a normal-only detector (kNN, 1% target) on types present in every network
                          mean  median   min   max  count
 tested_on trained_on                                    
-CIC       Deakin         0.01    0.00  0.00  0.04     18
-          Deakin + UNSW  0.08    0.00  0.00  0.71     18
-          UNSW           0.89    1.00  0.72  1.00     18
-Deakin    CIC            0.19    0.04  0.00  1.00      6
-          CIC + UNSW     0.19    0.03  0.00  1.00      6
+CIC       Deakin         0.00    0.00  0.00  0.05     18
+          Deakin + UNSW  0.08    0.00  0.00  0.89     18
+          UNSW           0.89    1.00  0.70  1.00     18
+Deakin    CIC            0.18    0.02  0.00  1.00      6
+          CIC + UNSW     0.18    0.02  0.00  1.00      6
           UNSW           0.97    1.00  0.90  1.00      6
-UNSW      CIC            0.88    1.00  0.37  1.00      6
-          CIC + Deakin   0.55    0.58  0.07  1.00      6
+UNSW      CIC            0.84    1.00  0.21  1.00      6
+          CIC + Deakin   0.59    0.57  0.06  1.00      6
           Deakin         0.40    0.32  0.00  1.00      6
 
 4. SECOND UNIT OF A MODEL, same network: one unit in training, the other held out; recall of the category
@@ -109,3 +109,20 @@ network       product                held_out_unit  recall
  Deakin     Echo Show                  Echo Show B     1.0
  Deakin Topersun plug              Topersun plug A     1.0
  Deakin Topersun plug              Topersun plug B     1.0
+
+5. ACTIVE DAYS AGAINST IDLE NIGHTS, same network: camera / plug / speaker recall and false alarms (1% target)
+                                     mean  median   min   max  count
+network direction      measure                                      
+CIC     active -> idle false alarms  0.03    0.00  0.00  0.31     38
+                       recall        1.00    1.00  0.98  1.00     28
+        idle -> active false alarms  0.06    0.01  0.00  0.43     38
+                       recall        0.98    1.00  0.74  1.00     28
+network      direction      measure                   device  value
+    CIC active -> idle false alarms      CIC Home Eye Camera   0.31
+    CIC active -> idle false alarms   CIC Nest Indoor Camera   0.31
+    CIC active -> idle false alarms          CIC Smart Board   0.25
+    CIC idle -> active false alarms        CIC Arlo Q Camera   0.22
+    CIC idle -> active false alarms      CIC Home Eye Camera   0.28
+    CIC idle -> active false alarms       CIC Netatmo Camera   0.29
+    CIC idle -> active false alarms CIC SIMCAM 1S (AMPAKTec)   0.21
+    CIC idle -> active false alarms          CIC Smart Board   0.43

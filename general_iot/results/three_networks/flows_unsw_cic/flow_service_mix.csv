@@ -1,11 +1,11 @@
 type,ds,DHCP,DNS,HTTP,HTTPS,NTP,discovery,internet TCP app,internet UDP app,local TCP app,local UDP app,multicast control,ping/ICMP
-Amazon Echo,CIC,0,29,12,35,2,1,0,0,14,1,0,6
+Amazon Echo,CIC,0,29,12,34,2,1,0,0,15,1,0,6
 Amazon Echo,UNSW,0,25,21,7,23,0,0,2,0,0,0,21
-Nest camera,CIC,0,0,0,98,0,1,0,0,0,0,0,1
+Nest camera,CIC,0,4,0,88,6,0,0,0,2,0,0,0
 Nest camera,UNSW,8,2,0,86,3,0,0,0,1,0,0,0
-Netatmo camera,CIC,0,2,0,18,69,5,0,3,0,0,0,3
+Netatmo camera,CIC,0,2,0,10,74,7,0,3,0,0,0,4
 Netatmo camera,UNSW,0,2,0,13,4,0,0,2,0,0,58,20
-Netatmo weather station,CIC,0,1,0,0,0,64,33,0,0,0,0,2
+Netatmo weather station,CIC,0,1,0,0,0,64,34,0,0,0,0,1
 Netatmo weather station,UNSW,42,20,0,0,0,0,20,0,0,0,0,17
-Smart plug,CIC,1,16,0,20,0,0,31,0,0,31,0,2
+Smart plug,CIC,1,16,0,20,0,0,31,0,0,31,0,1
 Smart plug,UNSW,0,1,0,0,0,0,9,0,51,10,27,1
